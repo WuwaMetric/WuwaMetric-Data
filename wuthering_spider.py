@@ -9,7 +9,7 @@ from typing import List, Any, Optional, Set
 import httpx
 from tqdm import tqdm
 
-BASE_URL = "https://api-v2.encore.moe"
+BASE_URL = "https://api-v2.encore.moe/api"
 API_VER_PARAM_KEY = "ver"
 API_VER_PARAM_VALUE = "latest"
 HTTP_TIMEOUT = 30.0
