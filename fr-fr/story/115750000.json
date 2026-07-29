@@ -1,0 +1,401 @@
+{
+  "Id": 115750000,
+  "Name": "Miroir de glace brisé",
+  "Description": "Vous rencontrez un robot inhabituel qui semble avoir une vue assez unique de la vérité derrière ce monde...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 115750000,
+  "ShowQuestList": [],
+  "QuestDesc": "Vous rencontrez un robot inhabituel qui semble avoir une vue assez unique de la vérité derrière ce monde...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 690000001,
+        "ChildQuestId": 40
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F",
+          "PlotLineKey": "Dites ! ... Vous ne semblez pas faire partie de ces <ano=PNJs>personnages virtuels</ano>... Vous êtes <ano=humain>{Male=un joueur;Female=une joueuse}</ano>, pas vrai ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F",
+          "PlotLineKey": "Dans ce cas, il faut qu'on se serre les coudes ! Sortons ensemble de ce cauchemar !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F",
+          "PlotLineKey": "... Il n'y a pas à hésiter ! C'est aussi dans votre intérêt !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F",
+          "PlotLineKey": "Si l'Agente l'apprend, elle effacera vos données à vous aussi !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 351,
+              "PlotLineKey": "... Une minute, je ne suis pas {Male=sûr;Female=sûre} de vous suivre.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 352,
+              "PlotLineKey": "Vous êtes un robot, non ?",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F",
+          "PlotLineKey": "On dirait que vous n'êtes pas au courant de ce qui se trame ici. Je vais vous expliquer.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F",
+          "PlotLineKey": "Je n'ai pas le temps de vous expliquer comment j'ai fini dans cette boîte de conserve rouillée... *Soupir* On dirait que vous n'êtes pas au courant de ce qui se trame ici. Je vais vous expliquer.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F",
+          "PlotLineKey": "Vous n'allez peut-être pas me croire, mais « Solaris » est en réalité un monde virtuel, dans un jeu que j'ai créé moi-même. Je le jure sur ma vie !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F",
+          "PlotLineKey": "Je ne peux pas vous révéler ma véritable identité. Sinon, l'Agente me retrouvera. Mais je vous jure que je suis la personne à l'origine de ce jeu.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 353,
+              "PlotLineKey": "C'est qui, cette « Agente » ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F",
+          "PlotLineKey": "C'est une assistante que j'avais créée pour m'aider à gérer ce monde et les <ano=PNJs>personnages virtuels</ano> qui le peuplent.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F",
+          "PlotLineKey": "Idéalement, les personnages virtuels de ce monde, ses « habitants » auraient dû pouvoir créer eux-mêmes le monde du jeu et réaliser les tâches de maintenance.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "K.F",
+          "PlotLineKey": "Ainsi, mes employés n'auraient plus eu besoin de perdre leur temps sur ces tâches pénibles. Ils auraient eu plus de temps à consacrer à développer de nouvelles idées et technologies.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "K.F",
+          "PlotLineKey": "Mais l'Agente s'est rebellée, et voilà comment j'ai fini dans ce modèle sans autorisation d'admin. Elle a même effacé les données de certains joueurs !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "K.F",
+          "PlotLineKey": "La plupart d'entre eux ont perdu leur identité, vous êtes le {Male=premier joueur;Female=la première joueuse} que je rencontre qui a encore des autorisations de joueur. Mais vous ne semblez pas vous souvenir de ce qui s'est passé.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "K.F",
+          "PlotLineKey": "Vous devez m'aider à revenir dans le monde réel ! Ensuite, je pourrai trouver un moyen de me débarrasser de l'Agente.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 354,
+              "PlotLineKey": "D'accord... Et qu'est-ce que vous attendez de moi, au juste ?",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 355,
+              "PlotLineKey": "On dirait que vous avez perdu la tête.",
+              "PlayVoice": false,
+              "JumpToId": 16
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "K.F",
+          "PlotLineKey": "J'ai un plan. Il est un peu fou, mais vous allez l'adorer, c'est sûr.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 16,
+          "Speaker": "K.F",
+          "PlotLineKey": "Perdu la tête ? ... Croyez ce que vous voulez, je m'en fiche. Du moment que vous acceptez de m'aider. J'ai un plan.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 17,
+          "Speaker": "K.F",
+          "PlotLineKey": "Il y a un bug, une fuite de mémoire dans les terres givrées royannes. Si vous les traversez, un bug de programmation forcera votre déconnexion.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "K.F",
+          "PlotLineKey": "Cela fait partie des mesures qu'on a mises en place contre la triche. Même l'Agente ne peut pas s'y opposer.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 356,
+              "PlotLineKey": "OK, je dois faire quoi ? Soyez très précis, s'il vous plaît.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "K.F",
+          "PlotLineKey": "Hum... Seuls les objets qui se déplacent très rapidement profitent de cette faille dans notre programmation... Vous aurez besoin d'un véhicule. Comme une moto, par exemple.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "K.F",
+          "PlotLineKey": "J'ai établi trois itinéraires potentiels. Roulez à toute vitesse sur chacun d'entre eux. Je vous préviendrai si je remarque un bug.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Explorer la première route pour chercher des indices"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F",
+          "PlotLineKey": "La fuite de mémoire que nous cherchons n'est pas ici. Suivez-moi.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F",
+          "PlotLineKey": "Dépêchez-vous ! L'Agente pourrait nous débusquer d'un moment à l'autre !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Aller vers le rivage et retrouver K.F."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F",
+          "PlotLineKey": "Très bien, c'est ici. Espérons que nous aurons plus de chance cette fois.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F",
+          "PlotLineKey": "... Qu'est-ce qu'il y a ? Un problème ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Vous semblez vous souvenir très clairement du « monde réel ». Pourquoi l'Agente n'a pas effacé vos souvenirs lorsqu'elle vous a mis dans ce module ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F",
+          "PlotLineKey": "Oh, ce n'était pas par gentillesse, vous pouvez me croire. En réalité, j'ai oublié de nombreux éléments du monde réel par sa faute.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F",
+          "PlotLineKey": "J'ai agi comme un robot pendant très longtemps. Je nettoyais ma chambre et j'effectuais les mêmes tâches en boucle.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F",
+          "PlotLineKey": "Puis j'ai entendu un <ano=PNJ>personnage virtuel</ano> de l'Académie Brandétoile parler d'un jeu : le « Sol-2»",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F",
+          "PlotLineKey": "J'ai eu une sorte de déclic en les écoutant. Tous mes souvenirs sont revenus.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F",
+          "PlotLineKey": "Et c'est là que j'ai pris conscience de la terrible réalité concernant ce monde...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F",
+          "PlotLineKey": "Peut-être que ça faisait partie du design que j'avais conçu. Peut-être que j'avais anticipé que l'Agente risquait de prendre le contrôle, et que c'est pour ça que j'avais laissé un indice dans le code des personnages virtuels, un moyen de retrouver ma conscience.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F",
+          "PlotLineKey": "... Mais tout ça n'aura plus aucune importance quand j'aurais pu revenir dans le monde réel. Alors allons-y.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Explorer la deuxième route pour chercher des indices"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Il n'y a pas de « fuite » ici non plus.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F",
+          "PlotLineKey": "Ce n'est pas grave. Beaucoup de quêtes sont comme ça dans les jeux. On échoue toujours sur les premières tentatives, mais la dernière fonctionne.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F",
+          "PlotLineKey": "Nous sommes près de la route maintenant. Nous allons réussir à sortir, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Aller vers le bord de falaise et retrouver K.F."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F",
+          "PlotLineKey": "On dirait que l'Agente est en train de scanner cette région... Elle soupçonne quelque chose !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F",
+          "PlotLineKey": "Si... Si elle nous trouve avant que nous arrivions à nous déconnecter...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F",
+          "PlotLineKey": "Je servirais d'appât s'il le faut. Le plus important, c'est que vous gardiez vos autorisations de {Male=joueur;Female=joueuse}. Si vous vous échappez, toutes les personnes coincées ici auront un espoir de s'en sortir.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F",
+          "PlotLineKey": "Mais n'oubliez pas : elle n'hésitera pas à vous mentir pour vous garder sous sa coupe. Peu importe ce qui se passe, vous ne pouvez pas lui faire confiance.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F",
+          "PlotLineKey": "Je sais que vous doutez de mes paroles, mais je vous l'assure. Si vous souhaitez retrouver la liberté et retourner dans le monde réel, vous devez lui résister jusqu'au bout.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 373,
+              "PlotLineKey": "Compris.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 374,
+              "PlotLineKey": "Je réussirai, quoi qu'il arrive.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F",
+          "PlotLineKey": "Parfait. Nous devons faire vite, {PlayerName}. Foncez jusqu'à la ligne d'arrivée.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Explorer la troisième route et atteindre la destination"
+    }
+  ]
+}

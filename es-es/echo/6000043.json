@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1FerLianMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_996_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_996_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_996_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_996_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_996_UI.T_IconMonsterHead732_996_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_996_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_996_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -92,8 +93,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 20,
-    "DescriptionEx": "Se transforma en Beringal del Bosque para realizar una patada poderosa. Si la patada impacta en un enemigo, realizar inmediatamente un golpe de seguimiento. La patada inflige un 231.84% de Daño Aero, y el golpe de seguimiento inflige un 283.36% de Daño Aero.<br>Después de que el golpe de seguimiento impacta, el Daño Aero del personaje actual aumenta en un 12.00%, y el daño del ataque cargado aumenta en un 12.00% durante 15 s<br>REU: 20 s",
-    "SimplyDescription": "Se transforma en Beringal del Bosque para atacar continuamente a los enemigos, causando Daño Aero. Aumentar el Daño Aero y el daño de ataque cargado del personaje actual.",
+    "DescriptionEx": "Transfórmate en Beringal del Bosque para realizar una patada poderosa. Si la patada impacta en un enemigo, realizar inmediatamente un golpe de seguimiento. La patada inflige un 231.84% de Daño Aero, y el golpe de seguimiento inflige un 283.36% de Daño Aero.<br>Después de que el golpe de seguimiento impacta, el Daño Aero del personaje actual aumenta en un 12.00%, y el daño del ataque cargado aumenta en un 12.00% durante 15 s<br>REU: 20 s",
+    "SimplyDescription": "Se transforma en Beringal del Bosque para atacar continuamente a los enemigos, causando Daño Aero. Aumentar el Daño Aero y el daño de Ataque cargado del personaje actual.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [
       "205",
@@ -152,15 +153,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_996_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_996_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_996_UI.T_Mstskil_996_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28000601,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "144.9%",
+          "166.63%",
+          "188.37%",
+          "210.1%",
+          "231.84%"
+        ],
+        "Energy": [
+          3.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.449
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28000602,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "177.1%",
+          "203.66%",
+          "230.23%",
+          "256.79%",
+          "283.36%"
+        ],
+        "Energy": [
+          4.42
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.771
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp",
   "Element": {
     "Id": 4,
     "Name": "Aero",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -180,8 +243,10 @@
         "FetterGroupName": "Ventisca de sierra",
         "AccessId": 202012,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 4,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Wind.T_IconElementAttri128_Wind"
       },
       "Fetter": {
         "Id": 4,
@@ -210,6 +275,10 @@
       "DefineDescriptions": [
         "Una Sonata conmovedora, que evoca la tristeza, pertenece a los solitarios en duelo. Cuando la llamada nunca es respondida, incluso las alas que una vez surcaron el cielo tendrían que caer al suelo.",
         "Una Sonata esquiva y tenue que pertenece a aquellos perdidos en la niebla de la escarcha. Los paisajes de ensueño ilusorios son mucho más fríos que la realidad. Un toque descuidado puede atrapar a uno en un sueño del que nunca despertará."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

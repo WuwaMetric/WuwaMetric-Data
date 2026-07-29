@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1LinrenMd00301/CommonAnim/Stand2_yingzi.Stand2_yingzi",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_YZ_33017_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_YZ_33017_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_YZ_33017_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_YZ_33017_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_YZ_33017_UI.T_IconMonsterHead732_YZ_33017_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_YZ_33017_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_YZ_33017_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -83,7 +84,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 25,
-    "DescriptionEx": "Se transforma en Pesadilla: Mephis Tempestad y ataca a los enemigos cercanos, infligiendo un 405.00% de Daño Electro.<br>El personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Electro en un 12.00% y la Bonif. de Habilidad de resonancia en un 12.00%.<br>REU: 25 s",
+    "DescriptionEx": "Transfórmate en Pesadilla: Mephis Tempestad y ataca a los enemigos cercanos, infligiendo un 405.00% de Daño Electro.<br>El personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Electro en un 12.00% y la Bonif. de Habilidad de resonancia en un 12.00%.<br>REU: 25 s",
     "SimplyDescription": "Se transforma en Pesadilla: Mephis Tempestad y ataca a los enemigos cercanos, infligiendo Daño Electro. El personaje con este Eco equipado en su ranura principal aumenta las Bonif. de Daño Electro y de Habilidad de resonancia.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
@@ -129,15 +130,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B3_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B3_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B3_UI.T_MstSkil_Z_B3_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28002101,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          5.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "Electro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -157,8 +190,10 @@
         "FetterGroupName": "Trueno vacío",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -198,8 +233,10 @@
         "FetterGroupName": "Himno empíreo",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 13,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cooperate.T_IconElementAttri128_Cooperate"
       },
       "Fetter": {
         "Id": 13,
@@ -232,6 +269,10 @@
       "DefineDescriptions": [
         "Una Sonata de una era perdida que pertenece al rey sin corona. Algunas voces parecen ser olvidadas, pero su despertar a menudo requiere de un corto segmento de una melodía familiar.",
         "Una Sonata ruidosa, salvaje pero vibrante que pertenece a las vidas siempre florecientes. Aquellos que se proclaman extraordinarios a menudo muestran poca paciencia para escuchar el llamado de lo salvaje, hasta que esa voz está cerca de su oído."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Himno empíreo": {
@@ -242,6 +283,10 @@
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

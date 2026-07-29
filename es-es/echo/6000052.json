@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1WuChangluMd00601/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_995_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_995_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_995_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_995_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_995_UI.T_IconMonsterHead732_995_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_995_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_995_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -80,8 +81,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 20,
-    "DescriptionEx": "Se transforma en Garza Impermanencia para volar y golpear hacia abajo, causando un 310.56% de Daño Destrucción.<br>Mantén pulsado para permanecer como Garza Impermanencia y escupir llamas continuamente, cada ATQ causa un 55.73% de Daño Destrucción.<br>Una vez que el ATQ inicial impacta en cualquier enemigo, el personaje actual recupera 10 de de Energía de resonancia. Si el personaje actual usa su Habilidad Outro en los próximos 15 s, el daño causado por el siguiente personaje se incrementará en un 12% durante 15 s.<br>REU: 20 s",
-    "SimplyDescription": "Se transforma en Garza Impermanencia para infligir Daño Destrucción. Mantén pulsado para escupir llamas e infligir Daño Destrucción de manera continua.\nUna vez que los ataques golpean a cualquier enemigo, restaura la Energía de Resonancia del personaje actual. Aumenta el daño infligido por el siguiente personaje.",
+    "DescriptionEx": "Transfórmate en Garza Impermanencia para volar y golpear hacia abajo, causando un 310.56% de Daño Destrucción.<br>Mantén pulsado para permanecer como Garza Impermanencia y escupir llamas continuamente, cada ATQ causa un 55.73% de Daño Destrucción.<br>Una vez que el ATQ inicial impacta en cualquier enemigo, el personaje actual recupera 10 de de Energía de resonancia. Si el personaje actual usa su Habilidad Outro en los próximos 15 s, el daño causado por el siguiente personaje se incrementará en un 12% durante 15 s.<br>REU: 20 s",
+    "SimplyDescription": "Se transforma en Garza Impermanencia para infligir Daño Destrucción. Mantén pulsado para escupir llamas e infligir Daño Destrucción de manera continua.\nUna vez que los ataques golpean a cualquier enemigo, restaura la Energía de resonancia del personaje actual. Aumenta el daño infligido por el siguiente personaje.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -121,15 +122,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_995_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_995_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_995_UI.T_MstSkil_995_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28001001,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "34.83%",
+          "40.05%",
+          "45.27%",
+          "50.5%",
+          "55.72%"
+        ],
+        "Energy": [
+          0.87
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.3483
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28001002,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "194.1%",
+          "223.21%",
+          "252.33%",
+          "281.44%",
+          "310.56%"
+        ],
+        "Energy": [
+          4.85
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.941
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp",
   "Element": {
     "Id": 6,
     "Name": "Destrucción",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -149,8 +212,10 @@
         "FetterGroupName": "Nubes iluminadas",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 8,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cloud.T_IconElementAttri128_Cloud"
       },
       "Fetter": {
         "Id": 8,
@@ -179,6 +244,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

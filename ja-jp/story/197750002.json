@@ -11,32 +11,177 @@
   "Conditions": [],
   "Chapters": [
     {
+      "Title": "通信で伝えられた座標に向かう"
+    },
+    {
+      "Title": "キノウと話す"
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "？？？",
-          "PlotLineKey": "Event_BCJSYJQ_1_1",
+          "Speaker": "キノウ",
+          "PlotLineKey": "こんにちは！ヴォイドワームライダーの{PlayerName}！このあいだ連絡した、バイオメカ研のキノウだよ！",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "？？？",
-          "PlotLineKey": "Event_BCJSYJQ_1_2",
+          "Speaker": "キノウ",
+          "PlotLineKey": "隣にあるのが、私たちが開発した「ヒューリスティックエクスペディションバイク――内蔵型知覚ユニット・二型」。人工知能とVR技術を搭載した、訓練用のエクスペディションバイクなの。",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "？？？",
-          "PlotLineKey": "Event_BCJSYJQ_1_3",
+          "Speaker": "キノウ",
+          "PlotLineKey": "普段は略して「ヘルメス」って呼んでる。正式名称の頭文字を取って、H.E.R.M.E.S.！",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "？？？",
-          "PlotLineKey": "Event_BCJSYJQ_1_4",
+          "Speaker": "キノウ",
+          "PlotLineKey": "恥ずかしい話……渾身の一台ではあるんだけど、学習データに学生サンプルを使いすぎたせいか、相当な気分屋で、普通のライダーは受け付けなくなっちゃったみたい。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 25,
+              "PlotLineKey": "{Male=どうして俺なんだ？;Female=どうして私なの？}",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 26,
+              "PlotLineKey": "{Male=俺はただの学生だ。;Female=私はただの学生よ。}",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "キノウ",
+          "PlotLineKey": "君とリンネーの活躍は、もう学園中に知れ渡ってるよ！名高いヴォイドワームライダーでも無理なら、もう誰にも乗りこなせない！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "キノウ",
+          "PlotLineKey": "またまた～、君とリンネーの偉業は学園中で話題になってるし、ヴォイドワームライダーがダメなら、他に誰がいるっていうの！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "キノウ",
+          "PlotLineKey": "あとは最後の仕上げだけだから、手伝ってくれないかな？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 27,
+              "PlotLineKey": "{Male=具体的に何をすればいいんだ？;Female=具体的に何をすればいいの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 28,
+              "PlotLineKey": "{Male=ルールを教えてくれ。;Female=ルールを教えて。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "キノウ",
+          "PlotLineKey": "やることは簡単！シミュレーションでレースを完走するだけ。どんな状況にも対応できるよう、安全な環境で訓練するために作ったんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "キノウ",
+          "PlotLineKey": "ヘルメスはね、ライダーと一緒に風を感じるのが何よりの望みなんだ。だから、ずっと最強の相棒が現れるのを待ってるんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "キノウ",
+          "PlotLineKey": "それと、レース中には多少の妨害が入るかも。どうやら、訓練中に生まれた余剰データが具現化してるみたい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "キノウ",
+          "PlotLineKey": "でも心配いらないよ。ヘルメスはライダーごとに専用スキルを用意してくれるし、攻撃モジュールを組み合わせて、思いきり吹き飛ばせる！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 29,
+              "PlotLineKey": "{Male=他にもライダーがいたのか？;Female=他にもライダーがいたの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "キノウ",
+          "PlotLineKey": "その通り！負荷テストの時、まだここまで気難しくなかった頃、学園で有名なライダーを何人か招いたんだ。君の知り合いもいるかも。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "キノウ",
+          "PlotLineKey": "完走率が高いほど、ヘルメスの好感度も上がる。そうすれば、他のライダーのスキルデータが解放されて、新しい体験ができるよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "キノウ",
+          "PlotLineKey": "安心して。ライダー選びが激しい以外は、機能は万全。心理閾値拡張セラピー研究会とも協力してるから、体験の安全性も保証する！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "キノウ",
+          "PlotLineKey": "私が入手できるラハイロイの地形データは、全部収録済み。超リアルな仮想コースを生成可能！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "キノウ",
+          "PlotLineKey": "それに何より、完全な仮想走行だから、どれだけ加速しても、S.I.G.M.A.さんから罰則を受けることはないよ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 30,
+              "PlotLineKey": "{Male=面白そうだな。;Female=面白そう。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 31,
+              "PlotLineKey": "{Male=やってみる。;Female=試してみる。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "キノウ",
+          "PlotLineKey": "ありがとう！バイオメカ研を代表して、心から感謝するよ！さあ、ヘルメスに乗って、この特別な旅を始めよう！",
           "PlayVoice": false,
           "Options": []
         }
@@ -46,168 +191,61 @@
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_1",
+          "Speaker": "？？？",
+          "PlotLineKey": "{PlayerName}さん、こんにちは！スピード感あふれる、安心安全なシミュレーションバイクを試してみない？",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_2",
+          "Speaker": "？？？",
+          "PlotLineKey": "私たちバイオメカ研と、心理閾値拡張セラピー研究会が協力して開発した、新しいインテリジェント訓練用バイクなの。今ちょうどテスターを探していたところ！",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_3",
+          "Speaker": "？？？",
+          "PlotLineKey": "ただ、ちょっと反抗期というか……やけにライダーを選ぶんだよね。だから、あなたみたいな強い人に、調整を手伝ってほしくて！",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_4",
+          "Speaker": "？？？",
+          "PlotLineKey": "座標はもう送ってあるよ。外部には一切公開していない最新バージョンだから、今までにない感覚を体験できるはず！",
           "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 25,
-              "PlotLineKey": "Event_BCJSYJQ_3_5",
-              "PlayVoice": false,
-              "JumpToId": 5
-            },
-            {
-              "TextId": 26,
-              "PlotLineKey": "Event_BCJSYJQ_3_6",
-              "PlayVoice": false,
-              "JumpToId": 6
-            }
-          ]
-        },
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
         {
-          "Id": 5,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_7",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 6,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_8",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 7,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_9",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 27,
-              "PlotLineKey": "Event_BCJSYJQ_3_10",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 28,
-              "PlotLineKey": "Event_BCJSYJQ_3_11",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 8,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_12",
+          "Id": 1,
+          "Speaker": "？？？",
+          "PlotLineKey": "{PlayerName}さん、こんにちは！スピード感あふれる、安心安全なシミュレーションバイクを試してみない？",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 9,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_13",
+          "Id": 2,
+          "Speaker": "？？？",
+          "PlotLineKey": "私たちバイオメカ研と、心理閾値拡張セラピー研究会が協力して開発した、新しいインテリジェント訓練用バイクなの。今ちょうどテスターを探していたところ！",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 10,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_14",
+          "Id": 3,
+          "Speaker": "？？？",
+          "PlotLineKey": "ただ、ちょっと反抗期というか……やけにライダーを選ぶんだよね。だから、あなたみたいな強い人に、調整を手伝ってほしくて！",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 11,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_15",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 29,
-              "PlotLineKey": "Event_BCJSYJQ_3_16",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 12,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_17",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 13,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_18",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 14,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_19",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 15,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_20",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 16,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_21",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 30,
-              "PlotLineKey": "Event_BCJSYJQ_3_22",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 31,
-              "PlotLineKey": "Event_BCJSYJQ_3_23",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 17,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_24",
+          "Id": 4,
+          "Speaker": "？？？",
+          "PlotLineKey": "座標はもう送ってあるよ。外部には一切公開していない最新バージョンだから、今までにない感覚を体験できるはず！",
           "PlayVoice": false,
           "Options": []
         }

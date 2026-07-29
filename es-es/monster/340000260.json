@@ -1,17 +1,17 @@
 {
   "Id": 340000260,
-  "Name": "Stay tuned",
+  "Name": "Explorador Sin Nombre",
   "RarityId": 3,
   "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34026_UI.png",
-  "BigIcon": "0",
+  "BigIcon": "/Game/Aki/UI/UIResources/Common/Image/ImgBoss/T_Boss_34260_1.T_Boss_34260_1",
   "Tachine": "/Game/Aki/UI/UIResources/UiSingleTower/Image/T_UiSingleTowerMonster1_UI.T_UiSingleTowerMonster1_UI",
   "ElementIdArray": [
     4
   ],
   "MonsterEntityID": "branch3.1_670_Monster_Branch3.1_003",
   "MonsterPose": "0",
-  "UndiscoveredDes": "Stay tuned",
-  "DiscoveredDes": "Stay tuned",
+  "UndiscoveredDes": "Un antiguo resto sepultado y sellado bajo la tierra helada. Prisionero por elección propia.",
+  "DiscoveredDes": "Este enemigo presenta una <span style=\"color:#ffd12f;\" class=\"font-bold\">elevada RES</span> a <span style=\"color:#c7ffed\";>Daño Aero</span>.<br>El máximo de acumulaciones de Tensión de Tonalidad: Interferencia que pueden depositarse sobre el Explorador Sin Nombre aumenta en 2.<br>Cuando el Explorador Sin Nombre se encuentre en estado Tensión de Tonalidad: Transición y es alcanzado por una Ruptura de Tonalidad, se depositará sobre él una acumulación extra de Tensión de Tonalidad: Interferencia.<br>Cada acumulación de Tensión de Tonalidad: Interferencia depositada sobre el Explorador Sin Nombre provocará que el daño final que reciba aumente en un 4%.<br>La estación espacial cayó como una estrella fugaz, quedando sepultado bajo una capa de hielo y tierra el sueño de toda una era.<br>Hubo un tiempo en que también este explorador soñaba, mientras se movía entre los astros. Ahora, corrupto por el Vacío, se oculta en las tinieblas.<br>Antes de perder el último atisbo de cordura y firmeza que le quedaba, decidió sellar la cabina en la que quedó definitivamente aislado.",
   "PerchId": [
     13
   ],
@@ -920,14 +920,19 @@
     }
   },
   "Rarity": "Clase de marea ",
+  "Element": {
+    "Id": 4,
+    "Name": "Aero",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+  },
   "Detection": {
     "Id": 340000260,
-    "BlueprintType": "branch3.1_670_Monster_Branch3.1_003",
-    "MarkId": 380102,
+    "BlueprintType": "branch3.1_670_Monster_Branch3.1_004",
+    "MarkId": 5042,
     "Name": "MonsterInfo_340000260_Name",
     "ShowReward": 7130,
     "BlueprintTypeList": [
-      "branch3.1_670_Monster_Branch3.1_003"
+      "branch3.1_670_Monster_Branch3.1_004"
     ],
     "EntityConfigId": 0,
     "DangerType": 2,
@@ -954,6 +959,20 @@
       "WorldLevelBonusId": 201001
     },
     "MonsterPropExtraRateId": 0,
-    "MonsterPropGrowthId": 3001
+    "MonsterPropGrowthId": 3001,
+    "FightMusics": {
+      "Type": "SwitchByTag",
+      "Element": [
+        {
+          "FightMusic": "boss_spaceman_p1",
+          "ActivateTag": "怪物.c230fb21.a64d95de"
+        },
+        {
+          "FightMusic": "boss_spaceman_p2",
+          "ActivateTag": "怪物.c230fb21.c123e67f"
+        }
+      ]
+    },
+    "FightMusicBanRadioMusic": true
   }
 }

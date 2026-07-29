@@ -1,17 +1,17 @@
 {
   "Id": 340000260,
-  "Name": "敬请期待",
+  "Name": "无铭探索者",
   "RarityId": 3,
   "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34026_UI.png",
-  "BigIcon": "0",
+  "BigIcon": "/Game/Aki/UI/UIResources/Common/Image/ImgBoss/T_Boss_34260_1.T_Boss_34260_1",
   "Tachine": "/Game/Aki/UI/UIResources/UiSingleTower/Image/T_UiSingleTowerMonster1_UI.T_UiSingleTowerMonster1_UI",
   "ElementIdArray": [
     4
   ],
   "MonsterEntityID": "branch3.1_670_Monster_Branch3.1_003",
   "MonsterPose": "0",
-  "UndiscoveredDes": "敬请期待",
-  "DiscoveredDes": "敬请期待",
+  "UndiscoveredDes": "封存于冻土之下的旧日残骸，自我封闭的囚徒。",
+  "DiscoveredDes": "该敌人<span style=\"color:#c7ffed\";>气动伤害</span><span style=\"color:#ffd12f;\" class=\"font-bold\">抗性提高</span>。<br>无铭探索者的受到【集谐·干涉】效果的层数上限增加2层。<br>当无铭探索者处于集谐·偏移的状态时被谐度破坏命中，将被额外附加1层【集谐·干涉】。<br>每层【集谐·干涉】将使无铭探索者受到的最终伤害额外提升4%。<br>空间站如流星般坠落，连同那个时代的梦想一同深埋大地。<br>探索者也是怀抱着那梦想中的一员，曾将脚步踏至天外，于星海漫步。如今却已被虚质浸染，栖身黑暗。<br>在最后的力量与理智流逝前，他颤抖着手，将舱体永远封锁。",
   "PerchId": [
     13
   ],
@@ -38,7 +38,7 @@
     },
     "RageMax": {
       "Value": 155890,
-      "Name": "Stay tuned",
+      "Name": "dnt/狂暴上限",
       "Icon": ""
     },
     "DamageResistancePhys": {
@@ -920,14 +920,19 @@
     }
   },
   "Rarity": "怒涛级",
+  "Element": {
+    "Id": 4,
+    "Name": "气动",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+  },
   "Detection": {
     "Id": 340000260,
-    "BlueprintType": "branch3.1_670_Monster_Branch3.1_003",
-    "MarkId": 380102,
+    "BlueprintType": "branch3.1_670_Monster_Branch3.1_004",
+    "MarkId": 5042,
     "Name": "MonsterInfo_340000260_Name",
     "ShowReward": 7130,
     "BlueprintTypeList": [
-      "branch3.1_670_Monster_Branch3.1_003"
+      "branch3.1_670_Monster_Branch3.1_004"
     ],
     "EntityConfigId": 0,
     "DangerType": 2,
@@ -954,6 +959,20 @@
       "WorldLevelBonusId": 201001
     },
     "MonsterPropExtraRateId": 0,
-    "MonsterPropGrowthId": 3001
+    "MonsterPropGrowthId": 3001,
+    "FightMusics": {
+      "Type": "SwitchByTag",
+      "Element": [
+        {
+          "FightMusic": "boss_spaceman_p1",
+          "ActivateTag": "怪物.c230fb21.a64d95de"
+        },
+        {
+          "FightMusic": "boss_spaceman_p2",
+          "ActivateTag": "怪物.c230fb21.c123e67f"
+        }
+      ]
+    },
+    "FightMusicBanRadioMusic": true
   }
 }

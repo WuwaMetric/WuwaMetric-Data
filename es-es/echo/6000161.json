@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1JingNiaoMd00301/CommonAnim/Stand2_yingzi.Stand2_yingzi",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32045_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32045_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32045_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32045_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32045_UI.T_IconMonsterHead732_32045_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32045_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32045_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -65,7 +66,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "Se transforma en Garza Plumavioleta y entra en una postura de desvío. Contraataca cuando la postura de desvío termine, infligiendo un 288.00% de Daño Electro. Si se ataca durante la postura de desvío, puedes contraatacar de antemano y adicionalmente recuperar 5 de Energía de Concierto.<br>REU: 15 s",
+    "DescriptionEx": "Transfórmate en Garza Plumavioleta y entra en una postura de desvío. Contraataca cuando la postura de desvío termine, infligiendo un 288.00% de Daño Electro. Si se ataca durante la postura de desvío, puedes contraatacar de antemano y adicionalmente recuperar 5 de Energía de Concierto.<br>REU: 15 s",
     "SimplyDescription": "Se transforma en Garza Plumavioleta para bloquear los ataques enemigos. Contraataque para infligir Daño Electro y recuperar Energía de Concierto.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [
@@ -110,15 +111,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B2_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B2_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B2_UI.T_MstSkil_Z_B2_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20001701,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "180%",
+          "207%",
+          "234%",
+          "261%",
+          "288%"
+        ],
+        "Energy": [
+          4.5
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.8
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -134,8 +167,10 @@
         "FetterGroupName": "Corona del valor",
         "AccessId": 202024,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 20,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriShield.T_IconElementAttriShield"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriShield.T_IconElementAttriShield",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Shield.T_IconElementAttri128_Shield"
       },
       "Fetter": null
     }
@@ -147,6 +182,9 @@
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        3
       ]
     }
   }

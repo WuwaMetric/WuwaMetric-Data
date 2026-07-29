@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1FengrenlianMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "音骸",
   "AttributesDescription": "装備することでステータスにボーナスが入り、音骸スキルも使用可能になりあらゆる能力が強化される。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_970_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_970_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_970_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_970_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_970_UI.T_IconMonsterHead732_970_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_970_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_970_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -139,15 +140,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_970_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_970_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_970_UI.T_MstSkil_970_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20004701,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "70%",
+          "80.5%",
+          "91%",
+          "101.5%",
+          "112%"
+        ],
+        "Energy": [
+          1.75
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.7
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20004702,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "105%",
+          "120.75%",
+          "136.5%",
+          "152.25%",
+          "168%"
+        ],
+        "Energy": [
+          2.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.05
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp",
   "Element": {
     "Id": 4,
     "Name": "気動",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -167,8 +230,10 @@
         "FetterGroupName": "月を窺う軽雲",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 8,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cloud.T_IconElementAttri128_Cloud"
       },
       "Fetter": {
         "Id": 8,
@@ -204,8 +269,10 @@
         "FetterGroupName": "谷を突き抜ける長風",
         "AccessId": 202012,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 4,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Wind.T_IconElementAttri128_Wind"
       },
       "Fetter": {
         "Id": 4,
@@ -234,6 +301,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "谷を突き抜ける長風": {
@@ -244,6 +315,10 @@
       "DefineDescriptions": [
         "悲しみが心から溢れる程のハーモニー。配偶を失った孤独者に属する。その呼びかけに応える相手が無ければ、かつて空高く飛んでいた翼も地に落ちるしかない。",
         "とらえどころのないハーモニー。冷たい霧の中の迷子に属する。虚無の幻は現実より遥かに冷たい。気軽く幻に触れると、幻に閉じ込められ、永遠に離れないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

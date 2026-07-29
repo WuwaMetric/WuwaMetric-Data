@@ -1,0 +1,103 @@
+{
+  "Id": 211850005,
+  "Name": "樹と精霊",
+  "Description": "「光路開拓計画」が進むにつれて、ヴォイドマターに侵食された古代樹も徐々に調子を取り戻している。太陽の精霊たちは、これらの木々に興味を引かれたようだ。",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850005,
+  "ShowQuestList": [],
+  "QuestDesc": "「光路開拓計画」が進むにつれて、ヴォイドマターに侵食された古代樹も徐々に調子を取り戻している。太陽の精霊たちは、これらの木々に興味を引かれたようだ。",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 184850008,
+        "ChildQuestId": 2
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "学生と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "1番演者",
+          "PlotLineKey": "本当に、不思議な光景ですね……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ナビー",
+          "PlotLineKey": "本当に、不思議な光景ですね……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 8,
+              "PlotLineKey": "{Male=何を見つけたんだ？;Female=何を見つけたの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "ナビー",
+          "PlotLineKey": "「光路開拓計画」の進行により、ヴォイド侵食を受けた古代樹が元の姿を取り戻しました。太陽の精霊たちは、その木をとても気に入ったみたいです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "ナビー",
+          "PlotLineKey": "あの子たちがビヤートル・ウーズの巨木以外の植物に、これほど興味を示すのは初めてです。十分に記録する価値がありますね！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ナビー",
+          "PlotLineKey": "もし回復した古代樹の近くで太陽の精霊を見かけたら、写真を撮って送ってもらえませんか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 9,
+              "PlotLineKey": "{Male=写真撮影なら得意だ。;Female=写真撮影なら得意よ。}",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 10,
+              "PlotLineKey": "{Male=一枚いくらだ？;Female=一枚いくら？}",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "ナビー",
+          "PlotLineKey": "もちろん、十分な枚数を撮っていただければ、報酬もお支払いしますよ！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "ナビー",
+          "PlotLineKey": "ありがとうございます。写真素材がたくさんあれば、私の生態観察も大いに捗ります。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

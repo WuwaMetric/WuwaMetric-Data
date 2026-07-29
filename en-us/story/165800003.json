@@ -1,0 +1,302 @@
+{
+  "Id": 165800003,
+  "Name": "Energy Supplement Trial Report",
+  "Description": "While the students immerse themselves fully in the Celebration, the faculty are run ragged keeping the gears turning. Even with thirteen different projects juggling for her attention, Mornye still finds a spare second to send a message checking in on you.<br>To return the favor and help the ever-restless Mornye finally catch her breath, bring her the specific food she requested.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800003,
+  "ShowQuestList": [],
+  "QuestDesc": "A new flavor of energy supplement... Preliminary feedback from the trial team remains within expected parameters.",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 166
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Head to Mornye's desk at the Agronomy Wing"
+    },
+    {
+      "Title": "Take the Super Cubic Energy Supplement"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Super Cubic Energy Supplement: Experimental Samples.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "This must be the new-flavor supplement Mornye mentioned.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 43,
+              "PlotLineKey": "Take it.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "But why is there a fish cutaway illustration on the package?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "…Anyway. I'll grab two packs as she requested.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Talk to Mornye"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Here, your Super Cubic Energy Supplement.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Thank you.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "She finishes one pack quickly, then hesitates with the second.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Mornye",
+          "PlotLineKey": "...Are you hungry?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 73,
+              "PlotLineKey": "Yes.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 74,
+              "PlotLineKey": "Not yet.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Wonderful. Would you like to try it?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 6,
+          "Speaker": "Mornye",
+          "PlotLineKey": "I see...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Mornye",
+          "PlotLineKey": "But it's fine to have supplements between meals.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Mornye",
+          "PlotLineKey": "The Agronomy Wing developed this new product. As their regular user, I was consulted on its nutritional components.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Mornye",
+          "PlotLineKey": "It has a more complex flavor profile, increased metabolic efficiency, and contains cognitive-enhancing compounds that make it ideal to counter work fatigue.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Mornye",
+          "PlotLineKey": "The flavor is called \"Dusk Honeypot Skelecanth.\" Shall I open it for you?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 75,
+              "PlotLineKey": "NO THANKS!!",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 76,
+              "PlotLineKey": "Sure.",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Um, do you not like it?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Mornye",
+          "PlotLineKey": "It's okay. If there are other flavors you'd like to try later, please tell me. I will do my best to create them.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "You drink the supplement. The amber liquid, faintly iridescent, slides down your throat.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "You taste a smoky, sweetness before a raw, fishy taste floods your mouth. Instinctively, you try to chew, but the cold liquid has already gone down, leaving rich taste of Skelecanth lingering on your palate.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "...It's surprisingly good.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Mornye",
+          "PlotLineKey": "How is it?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "At first, it's sweet, like Dusk Honeypot… then smoky fish, followed by a greasy Skelecanth aroma. It's a creative flavor.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Mornye",
+          "PlotLineKey": "That's a relief…!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Mornye",
+          "PlotLineKey": "My apologies for getting carried away... I mean, if you like this, I can reserve a box for you when the development finishes.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 20,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Thank you for your insight. After replenishing energy, my mind feels sharper.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Mornye",
+          "PlotLineKey": "And... I'm feeling more relaxed. Resuming work in this state should be more productive.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 77,
+              "PlotLineKey": "That's great.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Mornye",
+          "PlotLineKey": "I'll return to work, then.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Mornye",
+          "PlotLineKey": "This should allow me to make progress on the design blueprint for Sylph…",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 78,
+              "PlotLineKey": "Sylph?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 79,
+              "PlotLineKey": "Is that a project name like Helios?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Oh, about that... I'll explain when it reaches a presentable stage.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 25,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Until next time.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Read Mornye's WavesLine message"
+    }
+  ]
+}

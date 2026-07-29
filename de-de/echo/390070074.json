@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1YouyidieMd00501/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Echo",
   "AttributesDescription": "Nach dem Ausrüsten werden Attribute, aktive Skills und spezifische Effektboni erhalten.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_251_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_251_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_251_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_251_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_255_UI.T_IconMonsterHead732_255_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_251_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_251_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -141,15 +142,45 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_255_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_255_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_255_UI.T_MstSkil_255_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20014501,
+        "Type": "Echo-Skill",
+        "DmgType": "Heal",
+        "PropertyName": "LP",
+        "RateLv": [
+          "1%",
+          "1.2%",
+          "1.4%",
+          "1.6%",
+          "1.8%"
+        ],
+        "Energy": [],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          0
+        ],
+        "ToughLv": [
+          0
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Spectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -169,8 +200,10 @@
         "FetterGroupName": "Verjüngendes Leuchten",
         "AccessId": 202015,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 7,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cure.T_IconElementAttri128_Cure"
       },
       "Fetter": {
         "Id": 7,
@@ -210,8 +243,10 @@
         "FetterGroupName": "Mondlichtwolken",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 8,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cloud.T_IconElementAttri128_Cloud"
       },
       "Fetter": {
         "Id": 8,
@@ -247,8 +282,10 @@
         "FetterGroupName": "Himmlisches Licht",
         "AccessId": 202014,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 5,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Light.T_IconElementAttri128_Light"
       },
       "Fetter": {
         "Id": 5,
@@ -281,16 +318,24 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Mondlichtwolken": {
       "EffectDescriptions": [
         "Energieregeneration wird um 10% erhöht.",
-        "Nach dem Einsatz des Outro-Skills wird ANG des als Nächstes einzuwechselnden Resonators um 22,5 % für 15s erhöht."
+        "Nach dem Einsatz des Outro-Skills wird ANG des als Nächstes eingewechselten Resonators um 22,5 % für 15s erhöht."
       ],
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Himmlisches Licht": {
@@ -301,6 +346,10 @@
       "DefineDescriptions": [
         "Eine Sonate mit einer einfachen, harmonischen Melodie. Für den Rover, der auf der Reise zurück ist, ist es am angemessensten, den Rhythmus des Kampfes anzupassen.",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

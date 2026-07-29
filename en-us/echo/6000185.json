@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1ZhuiLieZheMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Echo",
   "AttributesDescription": "Equip to gain attributes, active skills, and specific effect bonuses.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32055_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32055_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32055_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32055_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32055_UI.T_IconMonsterHead732_32055_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32055_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32055_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -52,7 +53,8 @@
   "RedDotDisableRule": 0,
   "FetterGroup": [
     24,
-    25
+    25,
+    29
   ],
   "PhantomType": 1,
   "Skill": {
@@ -102,15 +104,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32055_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32055_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32055_UI.T_MstSkil_32055_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012201,
+        "Type": "Echo Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "107%",
+          "128.4%",
+          "149.8%",
+          "171.2%",
+          "192.6%"
+        ],
+        "Energy": [
+          2.67
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.07
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Spectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -128,10 +162,12 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Pact of Neonlight Leap",
-        "AccessId": 202028,
+        "AccessId": 202029,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 24,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_LightWeakness.T_IconElementAttri128_LightWeakness"
       },
       "Fetter": null
     },
@@ -150,10 +186,36 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Halo of Starry Radiance",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 29,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 292
+          },
+          {
+            "Key": 5,
+            "Value": 295
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Sound of True Name",
+        "AccessId": 202031,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 29,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindVision.T_IconElementAttriWindVision",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindVision.T_IconElementAttri128_WindVision"
       },
       "Fetter": null
     }
@@ -162,11 +224,15 @@
     "Pact of Neonlight Leap": {
       "EffectDescriptions": [
         "Spectro DMG + 10%",
-        "Casting Outro Skill increases the ATK of the incoming Resonator by 15%, with each point of Tune Break Boost additionally increasing ATK by 0.3%, up to 15%. This effect lasts for 15s, or until the Resonator is switched out."
+        "Casting Outro Skill increases the ATK of the incoming Resonator who casts Intro Skill by 15%. Each point of Tune Break Boost the incoming Resonator has additionally increases their ATK by 0.3%, up to 15%. This effect lasts for 15s, or until the Resonator is switched out."
       ],
       "DefineDescriptions": [
         "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen.",
         "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Halo of Starry Radiance": {
@@ -177,6 +243,24 @@
       "DefineDescriptions": [
         "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen.",
         "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Sound of True Name": {
+      "EffectDescriptions": [
+        "Aero DMG + 10%",
+        "Dealing Echo Skill DMG to enemies increases the Resonator's Echo Skill Crit. Rate by 20%, and grants 15% Aero DMG Bonus for 5s."
+      ],
+      "DefineDescriptions": [
+        "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen.",
+        "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

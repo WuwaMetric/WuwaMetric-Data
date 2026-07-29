@@ -1,0 +1,302 @@
+{
+  "Id": 165800003,
+  "Name": "栄養剤体験レポート",
+  "Description": "学生たちが祝典を楽しむ中、教師たちはそれぞれの仕事に追われていた。同じ時間帯に並行してこなさなければならない業務は13項目もある。そんな中でも、モーニエは気遣いのメッセージを送ってくれた。<br>その優しさと、休憩を取ろうとしないモーニエのために、美味しいものを届けてあげよう。",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800003,
+  "ShowQuestList": [],
+  "QuestDesc": "新しい栄養剤……試食チームのフィードバックデータは予想通りですね。",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 166
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "農学部にあるモーニエの仕事場に向かう"
+    },
+    {
+      "Title": "「超立方ハイエネルギー栄養剤」を手に入れる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "「<ano=ちょうりっぽう>超立方</ano>ハイエネルギー栄養剤」、研究開発中の試作品。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=モーニエが言ってた新しい味の栄養剤は、これのことだな。;Female=モーニエが言ってた新しい味の栄養剤って、これのことだよね。}",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 43,
+              "PlotLineKey": "持っていく。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "栄養剤のパッケージに、{Male=なぜ魚の<ano=だんめんず>断面図</ano>が描かれてるんだ？;Female=どうして魚の<ano=だんめんず>断面図</ano>が描かれてるの？}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "……とにかく、モーニエに言われた通り二袋持っていこう。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "モーニエと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "「<ano=ちょうりっぽう>超立方</ano>ハイエネルギー栄養剤」、{Male=持ってきたぞ。;Female=持ってきたよ。}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "ありがとうございます。助かりました、先輩。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "モーニエは、あっという間に一袋飲み干した。しかし、二袋目はすぐには飲まずに、少しためらっている。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "……先輩はお腹が空いてませんか？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 73,
+              "PlotLineKey": "空いてる。",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 74,
+              "PlotLineKey": "空いてない。",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "良かったです。では、これを試してみませんか？",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 6,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "そうですか……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "でしたら、おやつとして試してみるのはどうでしょう。栄養にはなるはずです。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "この「<ano=ちょうりっぽう>超立方</ano>ハイエネルギー栄養剤」は、農学部が新たに開発しました。常連客である私に、栄養成分について意見を聞いてきたのです。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "さらに複合的な味になったうえに、エネルギー効率も上がりました。それだけでなく、特別に目覚ましの効能を持つものも入れたおかげで、仕事の疲れを取るには最適です。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "味の名前は、「スケルカンスのトワイライトハニー漬け」です。食べてみませんか？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 75,
+              "PlotLineKey": "遠慮する！",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 76,
+              "PlotLineKey": "いいよ。",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "えっ、苦手な味でしたか……？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "大丈夫です。ほかに試したい味があれば教えてください。全力で作りますので。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "あなたは栄養剤を飲んだ。虹色に<ano=にじ>滲</ano>む<ano=こはく>琥珀</ano>色の液体が、口の中に滑り込んでいく。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "最初に感じたのは、煙のような甘さ。次は<ano=のうしゅく>濃縮</ano>された魚の<ano=なまぐさ>生臭</ano>さが口の中に広がった。あなたは本能的に噛んでみたが、<ano=しめ>湿</ano>り<ano=け>気</ano>を帯びた<ano=ねばねば>粘々</ano>した液体は喉を通り、スケルカンスならではの脂の匂いだけが<ano=こうがい>口蓋</ano>に残ったまま、なかなか消えようとしない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "……意外と悪くない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "先輩、どうでしたか？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "トップノートはトワイライトハニーの甘さ、ミドルノートは<ano=くんせい>燻製</ano>した魚類の匂い、ラストノートはスケルカンスならではの脂の香り。なかなか<ano=よいん>余韻</ano>深くて、{Male=味わい深いな。;Female=味わい深いね。}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "良かったです……！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "すみません、はしゃぎすぎました……その、先輩が好きでしたら、開発が終わり次第、先輩の分も確保しておきますね。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 20,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "アドバイスもありがとうございました。エネルギーを補充したら、頭もすっきりしたような気がします。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "それと……気分も楽になりました。この状態で仕事を再開すれば、効率も上がるはずです。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 77,
+              "PlotLineKey": "{Male=それは何よりだ。;Female=それは何よりだね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "そろそろ仕事に戻りますね。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "これで、「シルフ」の設計図も<ano=はかど>捗</ano> るはずです……",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 78,
+              "PlotLineKey": "「シルフ」？",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 79,
+              "PlotLineKey": "{Male=ヘリオスのようなプロジェクトか？;Female=ヘリオスみたいなプロジェクト？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "いえ、それは……共有できる段階まで進んだら、あらためて教えましょう。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 25,
+          "Speaker": "モーニエ",
+          "PlotLineKey": "では先輩、また会いましょう。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "モーニエからのメッセージを見る"
+    }
+  ]
+}

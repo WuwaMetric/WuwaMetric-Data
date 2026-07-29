@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1LuXinJiHaiMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "에코",
   "AttributesDescription": "장착 후 속성, 액티브 스킬 및 특정 효과 보너스를 얻을 수 있다",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34022_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34022_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_34022_UI.T_IconMonsterHead732_34022_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34022_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34022_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,8 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    25
+    25,
+    28
   ],
   "PhantomType": 1,
   "Skill": {
@@ -68,7 +70,7 @@
     "SkillGroupId": 200001,
     "SkillCD": 20,
     "DescriptionEx": "에코 어빌리티를 사용하여 리액터 허스크로 변신한 후, 공중으로 뛰어올라 중참을 가하여 적에게 351.00%의 용융 피해를 입힌다.<br>메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 공명 효율이 10.00% 증가된다.<br>스킬 쿨타임: 20초",
-    "SimplyDescription": "리액터 허스크로 변신한 후, 적에게 용융 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 공명 효율이 증가된다",
+    "SimplyDescription": "리액터 허스크로 변신한 후, 적에게 용융 피해를 입힌다.\n메인 슬롯에 장착 시, 자신의 공명 효율이 증가된다",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -118,15 +120,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34022_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34022_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34022_UI.T_MstSkil_34022_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28003401,
+        "Type": "에코 어빌리티",
+        "DmgType": "Damage",
+        "PropertyName": "공격력",
+        "RateLv": [
+          "195%",
+          "234%",
+          "273%",
+          "312%",
+          "351%"
+        ],
+        "Energy": [
+          4.87
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.95
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "회절",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -144,10 +178,36 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "빛을 쫓는 별의 고리",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 28,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 282
+          },
+          {
+            "Key": 5,
+            "Value": 285
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "오색찬란한 거품",
+        "AccessId": 202030,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 28,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA2.T_IconElementAttriFireA2",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA2.T_IconElementAttri128_FireA2"
       },
       "Fetter": null
     }
@@ -161,6 +221,24 @@
       "DefineDescriptions": [
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "오색찬란한 거품": {
+      "EffectDescriptions": [
+        "용융 피해가 10% 증가된다",
+        "캐릭터가 적에게 「불꽃 효과」 추가 시, 자신은 다음과 같은 효과를 획득한다.<br>용융 피해가 10% 증가되고, 15초간 지속된다. 지속 시간 내에 반주 스킬 발동 후, 다음 변주 스킬을 발동하여 등장하는 캐릭터의 용융 피해를 25% 증가시키고, 15초간 지속된다"
+      ],
+      "DefineDescriptions": [
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

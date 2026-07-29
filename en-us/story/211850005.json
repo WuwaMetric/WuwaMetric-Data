@@ -1,0 +1,103 @@
+{
+  "Id": 211850005,
+  "Name": "Sol et Arbor",
+  "Description": "As the Lumen Initiative progresses, the Voidbane Eldertrees have returned to normal, and the Soliskin seem to have taken an interest in them as well...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850005,
+  "ShowQuestList": [],
+  "QuestDesc": "As the Lumen Initiative progresses, the Voidbane Eldertrees have returned to normal, and the Soliskin seem to have taken an interest in them as well...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 184850008,
+        "ChildQuestId": 2
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Talk to the student"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Actor No. 1",
+          "PlotLineKey": "I have never seen anything like this...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Nabby",
+          "PlotLineKey": "I have never seen anything like this...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 8,
+              "PlotLineKey": "Did you find something?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nabby",
+          "PlotLineKey": "With the progress of the Lumen Initiative, the Voidbane Eldertrees are beginning to recover. The Soliskin seem to love them.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Nabby",
+          "PlotLineKey": "I have never observed them showing this much interest in any plant other than the Solistrees in Bjartr Woods. This is definitely worth documenting!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Nabby",
+          "PlotLineKey": "If you happen to spot any Soliskin near Voidbane Eldertrees, would you be willing to take a few photographs and send them to me?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 9,
+              "PlotLineKey": "Photography is my thing. Sure.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 10,
+              "PlotLineKey": "How much are you paying per photo?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Nabby",
+          "PlotLineKey": "If you gather enough photos, of course I'll pay you!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Thank you. Having enough photographic material would be a great help to my ecological research.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

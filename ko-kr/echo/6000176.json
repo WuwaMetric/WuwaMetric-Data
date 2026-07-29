@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1XiongFeng2Md00601/CommonAnim/Stand02.Stand02",
   "TypeDescription": "에코",
   "AttributesDescription": "장착 후 속성, 액티브 스킬 및 특정 효과 보너스를 얻을 수 있다",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31078_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31078_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31078_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31078_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31078_UI.T_IconMonsterHead732_31078_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31078_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31078_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -52,7 +53,9 @@
   "RedDotDisableRule": 0,
   "FetterGroup": [
     25,
-    26
+    26,
+    29,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -66,7 +69,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 8,
-    "DescriptionEx": "에코 어빌리티를 사용하여 바위 호박벌로 변신한 후, 적에게 102.60%의 인멸 피해 2단을 입힌다.<br>스킬 쿨타임: 8초",
+    "DescriptionEx": "에코 어빌리티를 사용하여 바위 호박벌로 변신한 후, 적에게 2단 102.60%의 인멸 피해를 입힌다.<br>스킬 쿨타임: 8초",
     "SimplyDescription": "바위 호박벌로 변신한 후, 적에게 인멸 피해를 입힌다",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
@@ -102,15 +105,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31078_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31078_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31078_UI.T_MstSkil_31078_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012701,
+        "Type": "에코 어빌리티",
+        "DmgType": "Damage",
+        "PropertyName": "공격력",
+        "RateLv": [
+          "57%",
+          "68.4%",
+          "79.8%",
+          "91.2%",
+          "102.6%"
+        ],
+        "Energy": [
+          0.71
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.57
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "회절",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -128,10 +163,12 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "빛을 쫓는 별의 고리",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
       },
       "Fetter": null
     },
@@ -152,8 +189,58 @@
         "FetterGroupName": "흐르는 금빛 속 진리의 답",
         "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 26,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttackWeakness.T_IconElementAttriAttackWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttackWeakness.T_IconElementAttriAttackWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_AttackWeakness.T_IconElementAttri128_AttackWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 29,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 292
+          },
+          {
+            "Key": 5,
+            "Value": 295
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "함의의 소리를 따라",
+        "AccessId": 202031,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 29,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindVision.T_IconElementAttriWindVision",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindVision.T_IconElementAttri128_WindVision"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "마음을 엮은 꿈의 그림자",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
@@ -167,16 +254,52 @@
       "DefineDescriptions": [
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "흐르는 금빛 속 진리의 답": {
       "EffectDescriptions": [
         "회절 피해가 10% 증가된다",
-        "캐릭터가 일반 공격으로 피해를 입힐 시, 자신의 회절 피해가 10% 증가되고, 해당 효과는 3스택 중첩이 가능하며, 5초간 지속된다. 3스택 중첩 시, 공명 해방을 발동하면 일반 공격 피해 보너스가 40% 증가된다"
+        "캐릭터가 일반 공격으로 피해를 입힐 시, 자신의 회절 피해가 10% 증가되고, 해당 효과는 3스택 중첩이 가능하며, 5초간 지속된다. 3스택까지 중첩 시, 공명 해방을 발동할 경우 일반 공격 피해 보너스가 40% 증가된다"
       ],
       "DefineDescriptions": [
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "함의의 소리를 따라": {
+      "EffectDescriptions": [
+        "기류 피해가 10% 증가된다",
+        "캐릭터가 에코 어빌리티 피해를 입힐 시, 에코 어빌리티 피해의 크리티컬이 20% 증가되고 자신의 기류 피해가 15% 증가되며 5초간 지속된다"
+      ],
+      "DefineDescriptions": [
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "마음을 엮은 꿈의 그림자": {
+      "EffectDescriptions": [
+        "공격력이 10% 증가된다",
+        "캐릭터가 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」 추가 시, 파티 내 캐릭터의 조화도 파괴 증폭이 20 증가되고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+      ],
+      "DefineDescriptions": [
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

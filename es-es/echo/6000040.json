@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1DaodanyuanMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_989_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_989_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_989_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_989_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_989_UI.T_IconMonsterHead732_989_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_989_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_989_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -92,7 +93,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "Se transforma en Jefemico Ciclón y golpea a los enemigos, infligiendo un 268.20% de Daño Aero.<br>REU: 15 s",
+    "DescriptionEx": "Transfórmate en Jefemico Ciclón y golpea a los enemigos, infligiendo un 268.20% de Daño Aero.<br>REU: 15 s",
     "SimplyDescription": "Se transforma en Jefemico Ciclón para infligir Daño Aero.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [
@@ -132,15 +133,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_989_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_989_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_989_UI.T_MstSkil_989_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20004601,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "149%",
+          "178.8%",
+          "208.6%",
+          "238.4%",
+          "268.2%"
+        ],
+        "Energy": [
+          3.72
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.49
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp",
   "Element": {
     "Id": 4,
     "Name": "Aero",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -160,8 +193,10 @@
         "FetterGroupName": "Rejuvenecedor brillante",
         "AccessId": 202015,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 7,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cure.T_IconElementAttri128_Cure"
       },
       "Fetter": {
         "Id": 7,
@@ -201,8 +236,10 @@
         "FetterGroupName": "Ventisca de sierra",
         "AccessId": 202012,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 4,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Wind.T_IconElementAttri128_Wind"
       },
       "Fetter": {
         "Id": 4,
@@ -231,6 +268,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Ventisca de sierra": {
@@ -241,6 +282,10 @@
       "DefineDescriptions": [
         "Una Sonata conmovedora, que evoca la tristeza, pertenece a los solitarios en duelo. Cuando la llamada nunca es respondida, incluso las alas que una vez surcaron el cielo tendrían que caer al suelo.",
         "Una Sonata esquiva y tenue que pertenece a aquellos perdidos en la niebla de la escarcha. Los paisajes de ensueño ilusorios son mucho más fríos que la realidad. Un toque descuidado puede atrapar a uno en un sueño del que nunca despertará."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

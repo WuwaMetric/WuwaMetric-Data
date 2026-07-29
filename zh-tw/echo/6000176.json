@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1XiongFeng2Md00601/CommonAnim/Stand02.Stand02",
   "TypeDescription": "聲骸",
   "AttributesDescription": "裝備後可以獲得屬性、主動技能和特定效果加成。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31078_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31078_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31078_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31078_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31078_UI.T_IconMonsterHead732_31078_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31078_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31078_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -52,7 +53,9 @@
   "RedDotDisableRule": 0,
   "FetterGroup": [
     25,
-    26
+    26,
+    29,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -102,15 +105,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31078_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31078_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31078_UI.T_MstSkil_31078_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012701,
+        "Type": "聲骸技能",
+        "DmgType": "Damage",
+        "PropertyName": "攻擊",
+        "RateLv": [
+          "57%",
+          "68.4%",
+          "79.8%",
+          "91.2%",
+          "102.6%"
+        ],
+        "Energy": [
+          0.71
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.57
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "衍射",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -128,10 +163,12 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "星構尋輝之環",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
       },
       "Fetter": null
     },
@@ -152,8 +189,58 @@
         "FetterGroupName": "流金溯真之式",
         "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 26,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttackWeakness.T_IconElementAttriAttackWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttackWeakness.T_IconElementAttriAttackWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_AttackWeakness.T_IconElementAttri128_AttackWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 29,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 292
+          },
+          {
+            "Key": 5,
+            "Value": 295
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "聽喚語義之願",
+        "AccessId": 202031,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 29,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindVision.T_IconElementAttriWindVision",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindVision.T_IconElementAttri128_WindVision"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "剪心輯夢之影",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
@@ -167,6 +254,10 @@
       "DefineDescriptions": [
         "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。",
         "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "流金溯真之式": {
@@ -177,6 +268,38 @@
       "DefineDescriptions": [
         "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。",
         "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "聽喚語義之願": {
+      "EffectDescriptions": [
+        "氣動傷害提升10%",
+        "角色造成聲骸技能傷害時，聲骸技能傷害的暴擊提升20%，自身氣動傷害提升15%，持續5秒。"
+      ],
+      "DefineDescriptions": [
+        "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。",
+        "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "剪心輯夢之影": {
+      "EffectDescriptions": [
+        "攻擊提升10%",
+        "角色為敵人添加【震諧·偏移】或【集諧·偏移】時，隊伍中角色諧度破壞增幅提升20點，持續30秒，同名效果之間不可疊加。"
+      ],
+      "DefineDescriptions": [
+        "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。",
+        "看似平靜卻暗藏力量的和鳴，屬於能執掌雷電的強者。風暴不會發出警告，但沒人能忽視它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

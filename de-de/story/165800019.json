@@ -1,0 +1,349 @@
+{
+  "Id": 165800019,
+  "Name": "Waffel-Therapie",
+  "Description": "Angesichts der festlichen Atmosphäre und der allseits guten Laune hat Luuk Herssen zur Sonnenwendfeier einen Teller frische Waffeln gebacken. Eine Einladung, so weich wie eine Waffel und so anregend wie ein Café Latte, landet auf deinem Terminal und wird von einem Sonnenstrahl getragen.<br>Es ist ein herrlicher Sonnentag. Also geh zur Krankenstation und probiere Luuk Herssens neueste Kreation aus.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800019,
+  "ShowQuestList": [],
+  "QuestDesc": "Mach eine Pause, wenn du die Gelegenheit hast. Ein Tee am Nachmittag tut jedem gut.",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 209
+      }
+    },
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 304
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Lies Luuk Herssens Nachricht."
+    },
+    {
+      "Title": "Begib dich zur Krankenstation und finde Luuk Herssen."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Da bist du ja, {PlayerName}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "War der Campus auf deinem Weg hierher voller Leute? Ich habe gehört, dass der Studentenrat einen riesigen Ballonbogen aufgestellt hat, der dann vom Wind weggeweht wurde, woraufhin die Studenten ihm quer über den Campus hinterhergerannt sind. Ach, die Jugendzeit …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Auf der Krankenstation gab es in den letzten Tagen auch viel zu tun. Es kamen ständig Patienten mit Ohnmachtsanfällen, Schnittwunden und Prellungen rein. Wenn ich heute Morgen keine Snacks vorbereitet hätte, würde ich wahrscheinlich das Mittagessen ausfallen lassen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Hier, frisch gebackene Waffeln.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ich habe das Rezept leicht abgeändert, damit sie ein bisschen erfrischender sind: etwas weniger Zucker und dafür etwas mehr geriebene Zitronenschale und Butter. Willst du mal probieren?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Luuk Herssen stellt die Waffeln und eine Tasse Latte vor dir ab. Du kannst die goldenen Waffelstreifen leicht glänzen sehen. Puderzucker schmilzt entlang der knusprigen Ränder allmählich in der Hitze und verströmt einen leichten Karamellduft.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 730,
+              "PlotLineKey": "Schmeckt toll!",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 731,
+              "PlotLineKey": "Scheint … als gäbe es noch Verbesserungspotenzial.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ach ja? Das freut mich zu hören. Mein kleines Experiment scheint funktioniert zu haben.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ich war mir ziemlich sicher, was den Zitronensaft angeht. Schließlich kenne ich diesen goldenen Farbton nur zu gut. Man erkennt die Balance zwischen süß und sauer sofort.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Hmm, vielleicht kann ich diesen Ansatz auch bei anderen Desserts und Gerichten ausprobieren. Möchtest du {Male=mein offizieller Geschmackstester;Female=meine offizielle Geschmackstesterin} sein?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 10,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "… Ach, wirklich?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Scheint, als wäre die zuckerarme Variante nicht wirklich was für mich. Ich werde es einfach als spaßiges Experiment betrachten.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Nächstes Mal werde ich einen anderen Ansatz versuchen. Wenn du nichts dagegen hast, wieder {Male=mein Geschmackstester;Female=meine Geschmackstesterin} zu sein, wirst du sicher eine echte Verbesserung feststellen.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 732,
+              "PlotLineKey": "Aber …",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 733,
+              "PlotLineKey": "Hast du nicht noch Arbeit zu erledigen?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Natürlich. Die Akademie steht wegen der Vorbereitungen für die Feierlichkeiten Kopf. Eine ganze Schlange von Studierenden mit Beulen und blauen Flecken wartete bis zur Treppe …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Und dann gibt es noch die, denen gar nichts fehlt. Sie kommen nur auf einen Plausch, einen Snack oder ein paar aufmunternde Worte vorbei. Und da stehe ich dann, verbinde auf der einen Seite Patienten und überrede auf der anderen Seite behutsam Studenten, zurück in den Unterricht zu gehen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Sogar N.A.N.A. ist so beschäftigt, dass ihre Reaktionen etwas langsamer geworden sind. Ich muss gelegentlich eingreifen und ihr System rekalibrieren. Hm, wenn ich nicht Arzt geworden wäre, hätte ich vielleicht einen ziemlich guten Ingenieur abgeben können.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Aber zur Abwechslung mal so beschäftigt zu sein, macht die ganze Sache interessant.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ich war schon einmal so beschäftigt – so sehr, dass man einen Termin vereinbaren musste, um mich überhaupt zu sehen. Damals, als die Arbeit und die Jagd nach dem Fractisidus jede freie Stunde in Anspruch nahmen … Das ist jetzt nicht mehr der Fall.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "… Letztlich stehe ich in deiner Schuld. Hättest du mir nicht Lahai-Roi gezeigt, würde ich vielleicht immer noch vor einem sterilen Operationssaal stehen und gähnend trockene Berichte lesen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Was siehst du mich denn so an? Fragst du dich, ob mich das Leben an der Akademie für sich eingenommen hat?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 734,
+              "PlotLineKey": "Du scheinst perfekt hierherzupassen.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Auf jeden Fall. Oh, ich muss dir von dem Studenten erzählen, der gestern vorbeigekommen ist. Er schwor, dass er von einem schwebenden Geist besessen sei und dass er die ganze Nacht lang jemanden singen hören könne, manchmal weit entfernt, manchmal von ganz nah. Er konnte diesem Geräusch einfach nicht entfliehen …",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 735,
+              "PlotLineKey": "… Gibt es in der Akademie wirklich Geister?",
+              "PlayVoice": false,
+              "JumpToId": 23
+            },
+            {
+              "TextId": 736,
+              "PlotLineKey": "Das kann doch nicht stimmen.",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 23,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Wer weiß? Der Junge behauptete, er habe das Lied auch in der Nähe des Sendemasts außerhalb des Wohnheims gehört. Er hatte die ganze Nacht zu viel Angst, um einen Mucks von sich zu geben, und kam am nächsten Tag sogar zu mir, um mich um einen Exorzismus zu bitten. Leider habe ich nur Tabletten, keine Talismane …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 24,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Tja, wie sich herausstellte, hatte er einfach seine Einschlafmusik angelassen, und diese hatte sich in seine Träume eingeschlichen.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ah, wieder das Übliche. Ich schaffe es nicht mal, dich ein bisschen zu erschrecken. Es stellte sich heraus, dass er einfach seine Einschlafmusik angelassen hatte, und diese hatte sich in seine Träume eingeschlichen.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Okay, das reicht für heute mit den Geistergeschichten. Möchtest du noch etwas essen? Ein Steak? Gegrillten Kabeljau? Oder vielleicht ein Gericht aus Huanglong?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ich würde wirklich gerne mehr über die Küche von Huanglong erfahren. Da du so viel Zeit dort verbracht hast, kennst du dich bestimmt gut mit der lokalen Küche aus.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 737,
+              "PlotLineKey": "Ein bisschen.",
+              "PlayVoice": false,
+              "JumpToId": 28
+            },
+            {
+              "TextId": 738,
+              "PlotLineKey": "Du machst aus der Krankenstation ja ein Restaurant!",
+              "PlayVoice": false,
+              "JumpToId": 29
+            }
+          ]
+        },
+        {
+          "Id": 28,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Perfekt. Kannst du mir ein paar Tipps geben? Ich möchte meine Kochkünste weiter ausbauen. Mir wäre es schließlich lieber, dass die Leute wegen einer guten Mahlzeit vorbeikämen statt zum Bandagieren.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 30
+        },
+        {
+          "Id": 29,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Das wäre eigentlich gar nicht so schlecht. Mir wäre es lieber, wenn alle nur wegen einer guten Mahlzeit herkämen.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 30
+        },
+        {
+          "Id": 30,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Wie auch immer, ich werde die Waffeln weiter verbessern. Vielleicht mache ich sie etwas süßer und knuspriger und garniere sie dann mit etwas Ahornsirup und frischen Obststücken. Ich glaube, sie könnten dann besser schmecken. Beim nächsten Mal kannst du …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 31,
+          "Speaker": "Freiwilliger",
+          "PlotLineKey": "Dr. Herssen! Jemand ist gerade bei der Feier ohnmächtig geworden!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 32,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Sieht so aus, als müssten wir unsere Teestunde heute verkürzen. Das tut mir sehr leid, vor allem, weil ich ja dich eingeladen habe.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 739,
+              "PlotLineKey": "Du solltest dich zuerst um die Studierenden kümmern.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 740,
+              "PlotLineKey": "Es gibt immer ein nächstes Mal.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 33,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Mm-hmm. Dann bis zum nächsten Mal. Sobald ich fertig bin, lade ich dich zu einem richtigen Abendessen ein.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

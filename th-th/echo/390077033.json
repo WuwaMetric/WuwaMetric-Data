@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1BinlangMd00601/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_984_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_984_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_984_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_984_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_984_UI.T_IconMonsterHead732_984_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_984_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_984_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -57,14 +58,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 390077033,
-    "Name": "หมาป่าเดรดเมนฮาว็อค",
+    "Name": "Havoc Dreadmane",
     "TypeDescrtption": "พฤกษากลายพันธุ์",
     "Intensity": "ระดับอีลีท",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [ดาเมจคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจฟิวชัน]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. DMG] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายฟิวชัน]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เปลี่ยนร่างเป็นหมาป่าเดรดเมนฮาว็อค ใช้หางโจมตีทำดาเมจฮาว็อค แล้วซัดคมอากาศไปข้างหน้าพร้อมกัน ทำดาเมจฮาว็อค",
+    "Descrtption2": "เปลี่ยนร่างเป็น Havoc Dreadmane ใช้หางโจมตีสร้างความเสียหายฮาวอค แล้วซัดคมอากาศไปข้างหน้าพร้อมกัน สร้างความเสียหายฮาวอค",
     "Scale": [
       0.8500000238418579,
       0.8500000238418579,
@@ -141,15 +142,137 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_984_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_984_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_984_UI.T_MstSkil_984_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20003701,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "72.9%",
+          "83.83%",
+          "94.77%",
+          "105.7%",
+          "116.64%"
+        ],
+        "Energy": [
+          1.82
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.729
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20003702,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "48.6%",
+          "55.89%",
+          "63.18%",
+          "70.47%",
+          "77.76%"
+        ],
+        "Energy": [
+          1.21
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.486
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 20003703,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "72.9%",
+          "83.83%",
+          "94.77%",
+          "105.7%",
+          "116.64%"
+        ],
+        "Energy": [
+          1.82
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.729
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 4,
+        "Id": 20003704,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "48.6%",
+          "55.89%",
+          "63.18%",
+          "70.47%",
+          "77.76%"
+        ],
+        "Energy": [
+          1.21
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.486
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp",
   "Element": {
     "Id": 6,
-    "Name": "ฮาว็อค",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png"
+    "Name": "ฮาวอค",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -169,8 +292,10 @@
         "FetterGroupName": "รอยแยกหลอมเหลว",
         "AccessId": 202016,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 2,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Fire.T_IconElementAttri128_Fire"
       },
       "Fetter": {
         "Id": 2,
@@ -207,8 +332,10 @@
         "FetterGroupName": "สุริยคราสพลิกหายนะ",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 6,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Dark.T_IconElementAttri128_Dark"
       },
       "Fetter": {
         "Id": 6,
@@ -239,6 +366,10 @@
       "DefineDescriptions": [
         "โซนาตาที่สงบใจและมั่นคง เป็นของผู้มีเมตตาที่ยึดมั่นในตนเองและหลักแห่งความถูกต้อง ระฆังและฆ้องมิใช่เพียงเครื่องดนตรี แต่ยังเป็นสัญลักษณ์แห่งพิธีและระเบียบ ผู้ที่ปฏิบัติตามมารยาทและกฎแห่งธรรม ย่อมหลีกพ้นจากภัยพิบัติทั้งปวง",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "สุริยคราสพลิกหายนะ": {
@@ -249,6 +380,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

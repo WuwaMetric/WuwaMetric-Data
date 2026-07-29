@@ -1,0 +1,103 @@
+{
+  "Id": 211850005,
+  "Name": "Sol et Arbor",
+  "Description": "Tandis que l'Initiative Lumen progresse, les Arbres anciens d'Antinéant ont été sauvés, éveillant ainsi l'intérêt des Solisiens...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850005,
+  "ShowQuestList": [],
+  "QuestDesc": "Tandis que l'Initiative Lumen progresse, les Arbres anciens d'Antinéant ont été sauvés, éveillant ainsi l'intérêt des Solisiens...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 184850008,
+        "ChildQuestId": 2
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Parler à l'élève"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Acteur No. 1",
+          "PlotLineKey": "Je n'ai jamais rien vu de tel...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Je n'ai jamais rien vu de tel...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 8,
+              "PlotLineKey": "Quelque chose d'intéressant ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Avec les progrès de l'Initiative Lumineuse, les Arbres anciens d'Antinéant commencent à se rétablir, et les Solisiens semblent les adorer.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Je ne les ai jamais vus s'intéresser autant aux plantes, à part aux arbres de Solis dans les Bois de Bjartr... Ça mérite vraiment d'être documenté !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Si jamais tu aperçois des Solisiens près des Arbres anciens d'Antinéant, tu pourrais prendre quelques photos et me les envoyer ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 9,
+              "PlotLineKey": "La photo, c'est mon truc.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 10,
+              "PlotLineKey": "Combien tu paies par photo ?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Bien sûr, si tu peux prendre assez de photos, je te paierai !",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Merci beaucoup. Tes photos m'aiderait énormément dans mes recherches écologiques.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1ShiXiangGuiMd00201/CommonAnim/Stand3_1.Stand3_1",
   "TypeDescription": "Echo",
   "AttributesDescription": "Equip to gain attributes, active skills, and specific effect bonuses.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33012_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_33012_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_33012_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33012_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_33012_UI.T_IconMonsterHead732_33012_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_33012_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_33012_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -136,15 +137,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_33012_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_33012_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_33012_UI.MstSkil_33012_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28001401,
+        "Type": "Echo Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          5.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28001402,
+        "Type": "Echo Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          5.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "Electro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -164,8 +227,10 @@
         "FetterGroupName": "Frosty Resolve",
         "AccessId": 202018,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 10,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceUltimateSkill.T_IconElementAttriIceUltimateSkill"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceUltimateSkill.T_IconElementAttriIceUltimateSkill",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceUltimateSkill.T_IconElementAttri128_IceUltimateSkill"
       },
       "Fetter": {
         "Id": 10,
@@ -194,6 +259,10 @@
       "DefineDescriptions": [
         "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen.",
         "A seemingly calm but powerful Sonata that belongs to the powerful who can manipulate the thunder. Storms do not issue a warning, but no one can ignore their omen."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

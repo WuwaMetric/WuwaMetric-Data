@@ -2,7 +2,7 @@
   "ItemId": 60000425,
   "MonsterId": 6000042,
   "ParentMonsterId": 0,
-  "MonsterName": "ราชันไร้มงกุฎ",
+  "MonsterName": "Crownless",
   "ElementType": [
     6
   ],
@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Boss/MB1Wuguanzhe00601/CommonAnim/Layer3/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_9991_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_9991_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_9991_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_9991_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_999_UI.T_IconMonsterHead732_999_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_9991_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_9991_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -56,14 +57,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 6000042,
-    "Name": "ราชันไร้มงกุฎ (ร่างโคลน)",
+    "Name": "Crownless (ร่างโคลน)",
     "TypeDescrtption": "ทาเซ็ตดิสคอร์ด - สายพันธุ์เธรโนเดียน",
     "Intensity": "ระดับคาลามิตี",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [อัตราคริติคัล] [ดาเมจคริติคัล] [โบนัสดาเมจอิเล็กโทร]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. Rate] [Crit. DMG] [โบนัสความเสียหายอิเล็กโทร]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เปลี่ยนร่างเป็นร่างโคลนของราชันไร้มงกุฎ ฟาดฟันรุนแรงเป็นดาเมจฮาว็อค",
+    "Descrtption2": "เปลี่ยนร่างเป็นร่างโคลนของ Crownless ฟาดฟันรุนแรงเป็นความเสียหายฮาวอค",
     "Scale": [
       1,
       1,
@@ -159,15 +160,107 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_UI.T_MstSkil_Z_B8_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28000501,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "83.8%",
+          "96.37%",
+          "108.94%",
+          "121.51%",
+          "134.08%"
+        ],
+        "Energy": [
+          2.09
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.838
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28000502,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "62.85%",
+          "72.27%",
+          "81.7%",
+          "91.13%",
+          "100.56%"
+        ],
+        "Energy": [
+          1.57
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.6285
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 28000503,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "41.9%",
+          "48.18%",
+          "54.47%",
+          "60.75%",
+          "67.04%"
+        ],
+        "Energy": [
+          1.04
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.419
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp",
   "Element": {
     "Id": 6,
-    "Name": "ฮาว็อค",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png"
+    "Name": "ฮาวอค",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -187,8 +280,10 @@
         "FetterGroupName": "สุริยคราสพลิกหายนะ",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 6,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Dark.T_IconElementAttri128_Dark"
       },
       "Fetter": {
         "Id": 6,
@@ -219,6 +314,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

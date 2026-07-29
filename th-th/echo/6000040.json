@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1DaodanyuanMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_989_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_989_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_989_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_989_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_989_UI.T_IconMonsterHead732_989_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_989_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_989_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -62,9 +63,9 @@
     "Intensity": "ระดับอีลีท",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [อัตราคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจแอโร]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. Rate] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายแอโร]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เปลี่ยนร่างเป็นฮูชีฟโตเต็มวัย โจมตีโดยเอามือฟาดเป็นดาเมจแอโร",
+    "Descrtption2": "เปลี่ยนร่างเป็นฮูชีฟโตเต็มวัย โจมตีโดยเอามือฟาดเป็นความเสียหายแอโร",
     "Scale": [
       0.8999999761581421,
       0.8999999761581421,
@@ -132,15 +133,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_989_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_989_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_989_UI.T_MstSkil_989_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20004601,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "149%",
+          "178.8%",
+          "208.6%",
+          "238.4%",
+          "268.2%"
+        ],
+        "Energy": [
+          3.72
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.49
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp",
   "Element": {
     "Id": 4,
     "Name": "แอโร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -160,8 +193,10 @@
         "FetterGroupName": "แสงเรืองรองฟื้นฟู",
         "AccessId": 202015,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 7,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cure.T_IconElementAttri128_Cure"
       },
       "Fetter": {
         "Id": 7,
@@ -201,8 +236,10 @@
         "FetterGroupName": "วาโยคำรามหุบผา",
         "AccessId": 202012,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 4,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Wind.T_IconElementAttri128_Wind"
       },
       "Fetter": {
         "Id": 4,
@@ -231,6 +268,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "วาโยคำรามหุบผา": {
@@ -240,7 +281,11 @@
       ],
       "DefineDescriptions": [
         "โซนาตาแห่งความโศกเศร้า เป็นของผู้โดดเดี่ยวที่สูญเสียคู่ครอง เมื่อเสียงเรียกหามิได้รับการตอบสนอง ปีกที่เคยโบยบินบนท้องฟ้าก็ร่วงหล่นสู่พื้นดิน",
-        "โซนาตาที่เลือนลางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์"
+        "โซนาตาที่เลือนรางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

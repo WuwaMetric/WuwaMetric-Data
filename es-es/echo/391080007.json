@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1QishiMd00001/CommonAnim/Walk_F_Test.Walk_F_Test",
   "TypeDescription": "Apariencia Fantasma",
   "AttributesDescription": "Desbloquea la Apariencia Fantasma del Eco correspondiente.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_325_1_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_321_1_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_321_1_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_325_1_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_325_1_UI.T_IconMonsterHead732_325_1_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_321_1_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_321_1_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -70,7 +71,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 20,
-    "DescriptionEx": "Se transforma en Jinete Infernal para lanzar hasta 3 tajos consecutivos en fila, cada tajo inflige un 242.40%, 282.80%, y 282.80% de Daño Fusión respectivamente.<br>Después del golpe final, aumentar el Daño Fusión del personaje actual en un 12.00% y el daño de ataque básico en un 12.00% durante 15 s.<br>Mantén presionada la Habilidad de Eco para transformarte en Jinete Infernal y entrar en el Modo de Jinete. Al salir del Modo de Jinete, inflige un 12.00% de Daño Fusión a los enemigos en frente.<br>REU: 20 s.",
+    "DescriptionEx": "Se transforma en Jinete Infernal para lanzar hasta 3 tajos consecutivos en fila, cada tajo inflige un 242.40%, 282.80%, y 282.80% de Daño Fusión respectivamente.<br>Después del golpe final, aumentar el Daño Fusión del personaje actual en un 12.00% y el daño de Ataque básico en un 12.00% durante 15 s.<br>Mantén presionada la Habilidad de Eco para transformarte en Jinete Infernal y entrar en el Modo de Jinete. Al salir del Modo de Jinete, inflige un 12.00% de Daño Fusión a los enemigos en frente.<br>REU: 20 s.",
     "SimplyDescription": "Se transforma en el Jinete Infernal para realizar ataques consecutivos, infligiendo Daño Fusión. Aumenta el Daño Fusión y el daño de Ataque básico del personaje actual. Mantén presionada la Habilidad de Eco para entrar en el Modo de Jinete.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [
@@ -137,15 +138,137 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_325_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_325_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_325_UI.T_MstSkil_325_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28000201,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "151.5%",
+          "174.22%",
+          "196.95%",
+          "219.67%",
+          "242.4%"
+        ],
+        "Energy": [
+          3.78
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.515
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28000202,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "176.75%",
+          "203.26%",
+          "229.77%",
+          "256.28%",
+          "282.8%"
+        ],
+        "Energy": [
+          4.41
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.7675
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 28000203,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "176.75%",
+          "203.26%",
+          "229.77%",
+          "256.28%",
+          "282.8%"
+        ],
+        "Energy": [
+          4.41
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.7675
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 4,
+        "Id": 28000266,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "176.75%",
+          "203.26%",
+          "229.77%",
+          "256.28%",
+          "282.8%"
+        ],
+        "Energy": [
+          4.41
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.7675
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.webp",
   "Element": {
     "Id": 2,
     "Name": "Fusión",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -165,8 +288,10 @@
         "FetterGroupName": "Grieta fundida",
         "AccessId": 202016,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 2,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Fire.T_IconElementAttri128_Fire"
       },
       "Fetter": {
         "Id": 2,
@@ -196,6 +321,10 @@
       "DefineDescriptions": [
         "Una Sonata calmante de la mente que pertenece a los benevolentes que pueden apegarse a sí mismos. La campana es un instrumento musical así como un instrumento ritual. Aquellos que siguen las reglas naturalmente se mantendrán alejados de los desastres.",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

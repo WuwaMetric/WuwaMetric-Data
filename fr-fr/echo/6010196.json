@@ -2,7 +2,7 @@
   "ItemId": 60101965,
   "MonsterId": 6010196,
   "ParentMonsterId": 6000196,
-  "MonsterName": "Stay tuned",
+  "MonsterName": "Variante : Danseuse des glaces",
   "ElementType": [
     5
   ],
@@ -35,13 +35,16 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1BingJinZhanMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Écho",
   "AttributesDescription": "Après l'équipement, vous obtenez les bonus des statistiques, des compétences actives et d'effets particuliers.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31083_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_31083_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_31083_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31083_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_SG_31083_UI.T_IconMonsterHead732_SG_31083_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_31083_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_31083_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
-  "ItemAccess": [],
+  "ItemAccess": [
+    604001
+  ],
   "ObtainedShow": 1,
   "ObtainedShowDescription": "Écho obtenu",
   "NumLimit": 0,
@@ -51,7 +54,7 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    18
+    27
   ],
   "PhantomType": 1,
   "Skill": {
@@ -65,8 +68,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 8,
-    "DescriptionEx": "Stay tuned",
-    "SimplyDescription": "Stay tuned",
+    "DescriptionEx": "Lance la Compétence d'Écho pour se transformer en Danseuse des glaces et infliger 205.20% de Dégâts Glacio.<br>Temps de recharge : 8 secondes",
+    "SimplyDescription": "Se transformer en Danseuse des glaces et infliger des Dégâts Glacio.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -101,70 +104,87 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.png",
-    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.T_MstSkil_34020_UI",
-    "SpecialViewIcon": ""
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31083_UI.webp",
+    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31083_UI.T_MstSkil_31083_UI",
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20013201,
+        "Type": "Compétence d'Écho",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "114%",
+          "136.8%",
+          "159.6%",
+          "182.4%",
+          "205.2%"
+        ],
+        "Energy": [
+          2.85
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.14
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Spectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
       "Group": {
-        "Id": 18,
+        "Id": 27,
         "FetterMap": [
           {
             "Key": 2,
-            "Value": 182
+            "Value": 272
           },
           {
             "Key": 5,
-            "Value": 185
+            "Value": 275
           }
         ],
         "FetterType": 0,
-        "FetterGroupName": "Griffe enflammée",
-        "AccessId": 202022,
+        "FetterGroupName": "Étoile novatrice",
+        "AccessId": 202030,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
-        "SortId": 18,
+        "SortId": 27,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireUltimateSkill.T_IconElementAttriFireUltimateSkill",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireUltimateSkill.T_IconElementAttri128_FireUltimateSkill"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA1.T_IconElementAttriFireA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA1.T_IconElementAttri128_FireA1"
       },
-      "Fetter": {
-        "Id": 18,
-        "Name": "Resonance sans fin",
-        "BuffIds": [
-          30000009001,
-          30000009003
-        ],
-        "AddProp": [],
-        "EffectDescription": "Quand ce personnage est le membre actif, l'ATQ est augmenté de 5% toutes les 1,5 secondes, cet effet peut se cumuler jusqu'à quatre fois. Le dégât de la Compétence d'Outro est augmenté de 60%.",
-        "FetterIcon": "/Game/Aki/UI/UIResources/Common/Image/IconElement/T_IconElementIce1.T_IconElementIce1",
-        "SimplyEffectDesc": "Quand ce personnage est le membre actif, l'ATQ est augmenté, le dégât de la Compétence d'Outro est augmenté.",
-        "EffectDescriptionParam": [
-          "1.5",
-          "5%",
-          "20%",
-          "60%"
-        ],
-        "EffectDefineDescription": "PhantomFetter_18_EffectDefineDescription",
-        "Priority": 18
-      }
+      "Fetter": null
     }
   ],
   "FetterDetails": {
-    "Griffe enflammée": {
+    "Étoile novatrice": {
       "EffectDescriptions": [
         "Les Dégâts Fusion sont augmentés de 10%.",
-        "Quand la Libération résonatrice est lancée, les Dégâts Fusion des membres de l'équipe sont augmentés de 15%. Les Dégâts de Libération résonatrice du personnage sont augmentés de 20% pendant 35 secondes."
+        "Quand le personnage applique l'Effet de l'explosion fusion ou la Rupture d'accord - Basculement à une cible, son Taux critique augmente de 20%, ses dégâts Fusion augmentent de 20% pendant 8 secondes."
       ],
       "DefineDescriptions": [
         "Une Sonata apparemment calme mais puissante appartient à une personne qui peut manipuler le tonnerre. Les tempêtes n'émettent pas d'avertissement, mais personne ne peut ignorer leur présage.",
         "Une Sonata apparemment calme mais puissante appartient à une personne qui peut manipuler le tonnerre. Les tempêtes n'émettent pas d'avertissement, mais personne ne peut ignorer leur présage."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

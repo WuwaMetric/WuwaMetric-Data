@@ -1,0 +1,763 @@
+{
+  "Id": 237850001,
+  "Name": "Viagem de Formatura",
+  "Description": "A reitora Lucilla apresenta você a um estudante chamado Grahame. Ela o encarrega de se juntar a ele em uma \"viagem de formatura\" às Planícies de Dimmr...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 237850001,
+  "ShowQuestList": [],
+  "QuestDesc": "A reitora Lucilla apresenta você a um estudante chamado Grahame. Ela o encarrega de se juntar a ele em uma \"viagem de formatura\" às Planícies de Dimmr...",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100040,
+      "PreQuestName": "Esteluzes de Ontens"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Fale com Grahame"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Olá, {PlayerName}, muito prazer. Sou Grahame, aluno do quarto ano do Departamento de Engenharia. Ou, se preferir, pode me chamar de... o inventor mais genial da Academia.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Então... me disseram que você é {Male=o;Female=a} Sincronista que pilotou o Exotitã. Mas você não parece nada diferente do resto de nós.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 248,
+              "PlotLineKey": "Não posso dizer que já ouvi esse título genial antes.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 249,
+              "PlotLineKey": "Então, para que precisa da minha ajuda?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Isso provavelmente é porque vivo grudado na cadeira do laboratório o tempo todo. A vida social do campus não é muito a minha praia. Olha só, já registrei mais de quatrocentas patentes desde que entrei na Academia.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Mas a formatura está chegando, e ainda não decidi muito bem que carreira seguir. A Academia tem tido algumas \"conversinhas\" comigo sobre isso.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Já registrei mais de quatrocentas patentes desde que me matriculei.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Mas a formatura está chegando, e ainda não defini bem um caminho profissional. A Academia tem tido algumas \"conversas\" comigo sobre isso.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Sério, por que não me deixam simplesmente viver no laboratório pelo resto da minha vida?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Enfim, o que acontece é o seguinte. A reitora Lucilla sugeriu uma \"viagem de formatura\". Ela prometeu me poupar das tediosas sessões de orientação profissional se eu sobreviver a ela.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Quanto ao destino, ela recomendou as Planícies de Dimmr.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 250,
+              "PlotLineKey": "Mas aquele lugar não é perigoso demais?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 251,
+              "PlotLineKey": "Bem, esse é exatamente o tipo de conselho que ela daria.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Exato. Por isso ela insistiu que eu encontrasse um companheiro confiável. Como passo a vida conversando com engrenagens em vez de pessoas, meu círculo social é... limitado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Então, ela me passou seu nome. Disse que nada poderia dar errado com você ao meu lado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Olha, eu não sou um mero rato de laboratório indefeso. Enquanto você estava lutando nas Planícies de Dimmr, eu estava processando dados no Instituto para te manter viv{Male=o;Female=a}.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Além disso, para esta excursão, trouxe meus melhores protótipos: um rifle eletromagnético de cano curvo, patins anfíbios e um canhão de mão mímico de Eco…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 252,
+              "PlotLineKey": "Parecem poderosos.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 253,
+              "PlotLineKey": "Não tenho certeza de como isso vai nos ajudar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Bem, você sabia que o abridor de latas só foi inventado um século depois da lata de conserva? O mundo simplesmente ainda não está pronto para a pura genialidade do meu trabalho.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Além disso, tenho esta \"Câmera OlhoEmpático\". Ela rastreia o ambiente e as emoções do usuário para encontrar automaticamente o melhor local e capturar a foto perfeita. Revolucionário, não é?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Aqui, pegue este folheto. A reitora Lucilla quer que preenchamos este \"livro de memórias\" com nossa jornada. Há uma recompensa nos esperando no final.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Grahame",
+          "PlotLineKey": "É basicamente isso. Se você topar a aventura, me encontre na entrada das Planícies de Dimmr.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Verificar WavesLine"
+    },
+    {
+      "Title": "Verificar WavesLine"
+    },
+    {
+      "Title": "Encontre-se com Grahame nas Planícies de Dimmr"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Então, estas são as Planícies de Dimmr... Ver com meus próprios olhos é bem diferente das imagens de drone do Instituto de Pesquisa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "E lá está ele. O gigante no centro. Coração de Solvein...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Li os relatórios. Dizem que os Solispíritos convergem para o Coração no final de seu ciclo. Eles reforçam o selo do Portão dos Titãs com suas frequências para manter os invasores longe de Solaris.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Isso significa que toda a existência de um Solispírito é dedicada à segurança de terceiros?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 131,
+              "PlotLineKey": "É a missão deles.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 132,
+              "PlotLineKey": "É o que eles querem.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "...Suponho que sim. Mas ainda é uma lógica que foge à minha compreensão.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Pelo menos o Coração está estável novamente, e o ambiente agora está melhor do que antes, graças a eles... Vamos documentar essa vista primeiro.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Fotografe o Coração de Solvein"
+    },
+    {
+      "Title": "Continue em frente"
+    },
+    {
+      "Title": "Derrote os inimigos"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "...Ainda bem que você estava aqui, {PlayerName}. Te devo essa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Não entendo a falha. Minhas armas estavam completamente inertes...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Todos os indicadores estavam perfeitos durante os testes de laboratório... e confrontei a teoria com os dados de DT das Planícies de Dimmr...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 145,
+              "PlotLineKey": "A teoria é uma coisa, e o combate real é outra.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 146,
+              "PlotLineKey": "Você tem faltado muito aos treinamentos de combate?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Foi só no calor da batalha que percebi como a estrutura dessa arma realmente é desajeitada...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Não precisa passar a mão na minha cabeça, {PlayerName}. Meu orgulho não me impede de admitir quando falho.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Vou contar com sua lâmina por um tempo... Vamos seguir em frente.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Fale com Grahame"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Hm? O ambiente ao redor dessas ruínas parece diferente do resto das Planícies.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "...Está sendo protegido. O Poder de Ressonância de alguém está contendo a contaminação de Matéria do Vazio.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Mesmo com essa proteção, a extrema densidade da contaminação ao redor é assustadora...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Então, você realmente lutou aqui? Não, em condições ainda mais infernais que essas?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Preciso registrar cada byte de dados. Comparado a isso, os ambientes simulados da Academia parecem uma estufa para flores mimadas...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Fotografe a área contaminada por Matéria do Vazio e as estruturas ao redor"
+    },
+    {
+      "Title": "Continue em frente"
+    },
+    {
+      "Title": "Use o Sensor para investigar a frequência"
+    },
+    {
+      "Title": "Continue em frente"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "\"Só mais um segundo seria o suficiente...\"",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "\"Preciso manter a posição... pelo nosso futuro...\"",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "\"Mesmo que eu tenha que queimar... o resto da minha frequência... eu vou...\"",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Estas são as Reverberações dos caídos... Seus desejos não realizados…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Vamos ver a correspondência de frequência... Andrei, Annelia, Petri. Reconheço esses nomes. Eles eram os prodígios em seus departamentos. Todo mundo dizia que o futuro estava ao alcance deles...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Mas depois da formatura, eles simplesmente sumiram. Ninguém sabia para onde tinham ido. Então é este o lugar... mas por quê?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 160,
+              "PlotLineKey": "Eles fizeram isso pelo futuro de Lahai-Roi.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 161,
+              "PlotLineKey": "Algumas pessoas encontram um propósito maior que elas mesmas.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Grahame",
+          "PlotLineKey": "...Pelo menos, alguém deveria lembrar dos sacrifícios deles e de tudo o que suportaram.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Tire uma foto do lago congelado e das árvores na Fissura Selada"
+    },
+    {
+      "Title": "Fale com Grahame"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Essas estruturas flutuantes... Espera, esse campo de energia é nauseante. Será que foram geradas usando partículas de Matéria do Vazio?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Olha esse design intrincado... Concebido meticulosamente, mas completamente distorcido. Alguém deve ter construído isso com pura malícia.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Tecnologias capazes de moldar mundos, e é assim que escolhem usá-las...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Vamos documentar tudo para a Academia. Pode ser um bom aviso, por via das dúvidas.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Tire uma foto da estrutura suspensa"
+    },
+    {
+      "Title": "Continue em frente"
+    },
+    {
+      "Title": "Fale com Grahame"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "E-essa fenda... foi aberta manualmente? Incrível...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Você está me dizendo que uma mulher chamada Hiyuki fez isso com um único golpe? Imagino que essa seja a \"Miko Lendária\" de quem meus colegas sempre falam?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Meu mentor mencionou que ocasionalmente aceitava encomendas junto do Sr. Chase para forjar \"lâminas especiais\"... Esse poder veio de uma arma desse calibre?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 184,
+              "PlotLineKey": "Veio da própria vontade dela e do desejo de todos.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "",
+          "PlotLineKey": "Você conta a história de Hiyuki para Grahame.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Salvar o mundo carregando o peso de incontáveis desejos... Não é uma forma exaustiva de viver?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "É \"o desejo de todos\" e também \"o desejo dela\".",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Grahame",
+          "PlotLineKey": "...Acho que estou começando a entender.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Tire uma foto do Horizonte de Amanhã"
+    },
+    {
+      "Title": "Fale com Grahame"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Então, é isso. A Pedra-chave...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Li milhares de relatórios sobre ela. Sempre a considerei apenas uma peça de tecnologia primorosamente desenvolvida...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Mas estando aqui, vendo com meus próprios olhos... tudo o que sinto é...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Na presença de algo tão grandioso... me sinto pequeno. Meu trabalho parece pequeno. Que direito tinha eu de ser tão arrogante?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Eu posso sentir. As batidas do coração do Exotitã. Ele bate por causa de Lahai-Roi. Por Lahai-Roi...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Se deuses existissem... será que eles realmente estariam dispostos a pagar tal preço pelos desejos da humanidade?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Grahame",
+          "PlotLineKey": "...{PlayerName}, o que te dá força para seguir em frente?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 229,
+              "PlotLineKey": "Meu sonho.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 230,
+              "PlotLineKey": "O sonho que todos compartilhamos.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Bem, se eu tivesse que colocar em palavras...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Quero estar presente para todos e seguir em direção ao nosso futuro compartilhado, deixando o passado para trás.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Esse é... um objetivo verdadeiramente magnífico.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Este é o fim da nossa jornada. Vamos tirar a última foto aqui.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Tire uma foto da Pedra-chave"
+    },
+    {
+      "Title": "Fale com Grahame"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Então, você finalmente decidiu que carreira seguir?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Sinceramente? Não exatamente. Suspeito que vou continuar sendo a maior dor de cabeça da reitora Lucilla por mais um tempo, haha...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Mas pela primeira vez, acho que vejo... uma fraca luz no horizonte do meu futuro.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Quero me esforçar por algo diferente desta vez. Quero ajudar a tornar os desejos de outras pessoas realidade.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Quando eu estava trancado no meu laboratório, me escondendo do mundo e me recusando a me conectar... de que serviam minhas invenções? Para quem elas eram, afinal?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Quero dedicar minha vida a uma visão. Uma visão para toda a humanidade. Além da raça, além das fronteiras.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Uma visão forjada a partir das incontáveis orações ao redor do mundo. Uma visão pela qual tantos derramaram sangue... E-eu quero fazer parte disso.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Tal como os Solispíritos que passam suas vidas apenas para retornar às \"raízes entrelaçadas de incontáveis desejos\"...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 204,
+              "PlotLineKey": "Esse é um caminho nobre.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 205,
+              "PlotLineKey": "Acho que essa é exatamente a resposta que a reitora Lucilla esperava que você encontrasse.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Soa um pouco grandioso demais, não é? Ainda não é específico o suficiente. Vou ter que dar um passo de cada vez...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Grahame",
+          "PlotLineKey": "{PlayerName}, obrigado por me acompanhar nesta aventura. Já enviei todas as nossas fotos para você.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Grahame",
+          "PlotLineKey": "A reitora Lucilla estava certa. Por mais breve que tenha sido, essa viagem mudou completamente a trajetória da minha vida.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Grahame",
+          "PlotLineKey": "Mas minha jornada ainda não acabou. A sua também não. Espero que nossos caminhos se cruzem novamente algum dia.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Continue em frente"
+    },
+    {
+      "Title": "Vá para o próximo local"
+    }
+  ]
+}

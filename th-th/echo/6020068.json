@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1BaoxiangguaiMd00501/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31048_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31048_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31048_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31048_UI.webp",
+  "IconBig": "",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31048_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31048_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04BS.SM_Pro_Roc_04BS",
   "QualityId": 2,
   "MaxCapcity": 999999999,
@@ -65,7 +66,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200002,
     "SkillCD": 35,
-    "DescriptionEx": "อัญเชิญหีบเลียนแบบที่คอยพ่นเหรียญทองออกมาอย่างต่อเนื่อง  เมื่อมีค่า<color=#ffd12f>ความศรัทธา</color>เกิน 6 สแต็ก จะเพิ่มพลังโจมตี 40.00%, ความเร็วเคลื่อนที่ 25.00% และความเสียหายที่ทำต่อเป้าหมายที่ติดสถานะตรึง 100.00% <br>คูลดาวน์: 35วินาที",
+    "DescriptionEx": "ใช้สกิลเอคโค่เพื่ออัญเชิญ Chest Mimic ที่คอยพ่นเหรียญทองออกมาอย่างต่อเนื่อง เมื่อเรโซเนเตอร์ในทีมใกล้เคียงเก็บเหรียญ จะ<color=#ffd12f>ฟื้นฟู</color> HP 8.00% และความทนทาน 40 ของตน และเพิ่มสถานะ <color=#ffd12f>[เร่าร้อน]</color> ให้กับเรโซเนเตอร์ในทีมใกล้เคียงทั้งหมด เป็นเวลา 20 วินาที<br>เมื่อมีสถานะ <color=#ffd12f>[เร่าร้อน]</color> จะเพิ่ม ATK 40.00% และความเร็วในการเคลื่อนไหว 25.00% เมื่อสถานะ <color=#ffd12f>[เร่าร้อน]</color> เกิน 6 ชั้น พลังโจมตีจะเพิ่มขึ้นอีก 40.00% โบนัสความเร็วเคลื่อนที่จะเพิ่มขึ้นอีก 25.00% และสร้างความเสียหายต่อเป้าหมายที่ติดสถานะอัมพาตเพิ่มขึ้น 100.00% <br>คูลดาวน์: 35 วินาที",
     "SimplyDescription": "",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
@@ -136,15 +137,16 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31048_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31048_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31048_UI.MstSkil_31048_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": []
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "สเปกโตร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -164,8 +166,10 @@
         "FetterGroupName": "ม่านแห่งรัตติกาล",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 12,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_DarkAssist.T_IconElementAttri128_DarkAssist"
       },
       "Fetter": {
         "Id": 12,
@@ -203,8 +207,10 @@
         "FetterGroupName": "เพลงสดุดีงามเลิศ",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 13,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cooperate.T_IconElementAttri128_Cooperate"
       },
       "Fetter": {
         "Id": 13,
@@ -244,8 +250,10 @@
         "FetterGroupName": "ใจแน่วแน่แห่งเหมันต์",
         "AccessId": 202018,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 10,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceUltimateSkill.T_IconElementAttriIceUltimateSkill"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceUltimateSkill.T_IconElementAttriIceUltimateSkill",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceUltimateSkill.T_IconElementAttri128_IceUltimateSkill"
       },
       "Fetter": {
         "Id": 10,
@@ -269,21 +277,29 @@
     "ม่านแห่งรัตติกาล": {
       "EffectDescriptions": [
         "ความเสียหายฮาวอคเพิ่มขึ้น 10%",
-        "เมื่อเรโซเนเตอร์ใช้สกิลเอาต์โทรออกจากสนามต่อสู้ จะสร้างความเสียหายฮาวอค 480% เพิ่มเติมให้กับศัตรูที่อยู่รอบๆ ซึ่งความเสียหายนี้นับเป็นความเสียหายสกิลเอาต์โทร และจะทำให้เรโซเนเตอร์ที่กำลังจะลงสนามได้รับโบนัสความเสียหายฮาวอคเพิ่มขึ้น 15% เป็นเวลา 15 วินาที"
+        "เมื่อเรโซเนเตอร์ใช้สกิลเอาท์โทรออกจากสนามต่อสู้ จะสร้างความเสียหายฮาวอค 480% เพิ่มเติมให้กับศัตรูที่อยู่รอบๆ ซึ่งความเสียหายนี้นับเป็นความเสียหายสกิลเอาท์โทร และจะทำให้เรโซเนเตอร์ที่กำลังจะลงสนามได้รับโบนัสความเสียหายฮาวอคเพิ่มขึ้น 15% เป็นเวลา 15 วินาที"
       ],
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "เพลงสดุดีงามเลิศ": {
       "EffectDescriptions": [
         "การฟื้นฟูพลังงานเพิ่มขึ้น 10%",
-        "ความเสียหายที่เกิดจากการโจมตีประสานของเรโซเนเตอร์ปัจจุบันจะเพิ่มขึ้น 80%; เมื่อโจมตีประสานโดนศัตรูและเกิด Crit. พลังโจมตีของเรโซเนเตอร์ที่ควบคุมอยู่จะเพิ่มขึ้น 20% เป็นเวลา 4 วินาที"
+        "ความเสียหายที่เกิดจากการโจมตีประสานของเรโซเนเตอร์ปัจจุบันจะเพิ่มขึ้น 80%; เมื่อโจมตีประสานโดนศัตรูและเกิด Crit. จะทำให้ ATK ของเรโซเนเตอร์ที่ควบคุมอยู่เพิ่มขึ้น 20% เป็นเวลา 4 วินาที"
       ],
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "ใจแน่วแน่แห่งเหมันต์": {
@@ -294,6 +310,10 @@
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

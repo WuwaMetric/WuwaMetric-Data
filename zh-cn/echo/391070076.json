@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1GuguhetunMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "声骸异相",
   "AttributesDescription": "获得后可以解锁对应残象的声骸异相，使声骸获得不同的外观。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_115_1_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_111_1_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_111_1_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_115_1_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_115_1_UI.T_IconMonsterHead732_115_1_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_111_1_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_111_1_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -114,15 +115,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_115_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_115_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_115_UI.T_MstSkil_115_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20002601,
+        "Type": "声骸技能",
+        "DmgType": "Damage",
+        "PropertyName": "攻击",
+        "RateLv": [
+          "14.4%",
+          "16.56%",
+          "18.72%",
+          "20.88%",
+          "23.04%"
+        ],
+        "Energy": [
+          0.36
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.144
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp",
   "Element": {
     "Id": 1,
     "Name": "冷凝",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -142,8 +175,10 @@
         "FetterGroupName": "浮星祛暗",
         "AccessId": 202014,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 5,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Light.T_IconElementAttri128_Light"
       },
       "Fetter": {
         "Id": 5,
@@ -183,8 +218,10 @@
         "FetterGroupName": "凝夜白霜",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 1,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice"
       },
       "Fetter": {
         "Id": 1,
@@ -217,6 +254,10 @@
       "DefineDescriptions": [
         "旋律简单而美妙的和鸣。对于重新踏上旅途的漂泊者而言，用来调整战斗节奏再合适不过了。",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "凝夜白霜": {
@@ -227,6 +268,10 @@
       "DefineDescriptions": [
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。",
         "昂扬激烈，鼓舞士气的和鸣，属于能征服战场的勇士。燃烧的火焰是行进的鼓点，凯旋者足踏烈焰，战意燎原。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1YouLinJiShuMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Phantomerscheinung",
   "AttributesDescription": "Schaltet die Phantomerscheinung des entsprechenden Echos frei.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_329_1_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_325_1_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_325_1_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_329_1_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_329_1_UI.T_IconMonsterHead732_329_1_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_325_1_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_325_1_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -110,15 +111,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_330_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_330_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_330_UI.T_MstSkil_330_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20005301,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "173%",
+          "198.95%",
+          "224.9%",
+          "250.85%",
+          "276.8%"
+        ],
+        "Energy": [
+          4.32
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.73
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20005302,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "346%",
+          "397.9%",
+          "449.8%",
+          "501.7%",
+          "553.6%"
+        ],
+        "Energy": [
+          8.65
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          3.46
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp",
   "Element": {
     "Id": 1,
     "Name": "Glacio",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -138,8 +201,10 @@
         "FetterGroupName": "Leerdonner",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -179,8 +244,10 @@
         "FetterGroupName": "Eisiger Frost",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 1,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice"
       },
       "Fetter": {
         "Id": 1,
@@ -208,11 +275,15 @@
     "Leerdonner": {
       "EffectDescriptions": [
         "Electro-SCH wird um 10 % erhöht.",
-        "Beim Einsatz vom Schweren Angriff oder Resonanz-Skill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal."
+        "Beim Einsatz vom Schweren Angriff oder Resonanzskill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal."
       ],
       "DefineDescriptions": [
         "Eine Sonate aus einem verlorenen Zeitalter, die dem ungekrönten König gehört. Einige Stimmen scheinen vergessen zu sein, aber ihr Erwachen erfordert oft nur einen kurzen Abschnitt einer vertrauten Melodie.",
         "Eine laute, wilde, aber lebendige Sonate, die dem immer blühenden Leben gehört. Diejenigen, die behaupten, außergewöhnlich zu sein, zeigen oft wenig Geduld, um dem Ruf der Wildnis zu lauschen, bis diese Stimme nahe an ihrem Ohr ist."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Eisiger Frost": {
@@ -223,6 +294,10 @@
       "DefineDescriptions": [
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
         "Eine lebhafte und intensive Sonate, die den Kriegern gehört, die das Schlachtfeld erobern können. Die brennende Flamme ist der Takt des Marsches, die triumphierenden Schritte auf der Flamme mit brennenden Überzeugungen."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

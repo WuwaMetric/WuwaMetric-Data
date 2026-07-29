@@ -1,0 +1,254 @@
+{
+  "Id": 139700002,
+  "Name": "Quebra-cabeça Máximo",
+  "Description": "A Associação dos Pioneiros está oferecendo prêmios generosos para “Sorteio de Hsin”, entre eles está o prêmio surpresa, e Changli consegue sorteá-lo. Para tornar as coisas mais dramáticas, o prêmio é um mapa do tesouro sobre um legado da Fundação Jiting…\n\nDesbloqueie um novo Companheiro após concluir esta missão.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 139700002,
+  "ShowQuestList": [],
+  "QuestDesc": "A Associação dos Pioneiros está oferecendo prêmios generosos para “Sorteio de Hsin”, entre eles está o prêmio surpresa, e Changli consegue sorteá-lo. Para tornar as coisas mais dramáticas, o prêmio é um mapa do tesouro sobre um legado da Fundação Jiting…\n\nDesbloqueie um novo Companheiro após concluir esta missão.",
+  "Conditions": [
+    {
+      "Type": "SystemState",
+      "Config": {
+        "Type": "TrackMoonBuilding",
+        "BuildingId": 7,
+        "IsBuilt": true
+      }
+    },
+    {
+      "Type": "OpenDate",
+      "DateId": 1810,
+      "OpenType": "InTimeRange"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Fale com Changli"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Ator Nº 1",
+          "PlotLineKey": "Como isso pode ser? Eu estava tão perto…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Ator Nº 1",
+          "PlotLineKey": "Vou conseguir na próxima vez!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Ator Nº 2",
+          "PlotLineKey": "Hmpf. Saia do caminho, é a minha vez! Minha sorte não me abandona!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Chegue à plataforma mencionada por Xianchen"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Changli",
+          "PlotLineKey": "Hmm, esses mecanismos me lembram a técnica da Fundação Jiting.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Changli",
+          "PlotLineKey": "Interessante. Eles usaram camadas sobrepostas em vez de seus designs usuais.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 519,
+              "PlotLineKey": "Camadas sobrepostas?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Changli",
+          "PlotLineKey": "Ele tem quatro mecanismos que precisam ser resolvidos na ordem correta dentro do limite de tempo.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 520,
+              "PlotLineKey": "E se falharmos?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Changli",
+          "PlotLineKey": "No pior dos casos, esta plataforma poderia acionar seu mecanismo de autodestruição e as coisas podem não ficar tão boas para nós.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Changli",
+          "PlotLineKey": "Estou brincando. Aposto que a Associação dos Pioneiros tentou resolver este enigma inúmeras vezes.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Changli",
+          "PlotLineKey": "Se eles soubessem que havia um mecanismo de segurança, não teriam feito deste lugar um prêmio.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Changli",
+          "PlotLineKey": "Acho que ele apenas reverterá para seu estado inicial.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 521,
+              "PlotLineKey": "Bem, isso facilita as coisas. Vamos testar as combinações uma por uma.",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 522,
+              "PlotLineKey": "Devemos procurar pistas ao redor…",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Changli",
+          "PlotLineKey": "Uma abordagem viável. Estimo um total de 24 combinações… Se você não se importar, {PlayerName}, certamente podemos testá-las uma de cada vez.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 10,
+          "Speaker": "Changli",
+          "PlotLineKey": "De fato, devemos.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Investigue as pistas do quebra-cabeça"
+    },
+    {
+      "Title": "Encontre o tesouro"
+    },
+    {
+      "Title": "Volte para a barraca e fale com Xianchen"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Changli",
+          "PlotLineKey": "O que é isso, {PlayerName}?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 578,
+              "PlotLineKey": "Gostaria de dar outra olhada nas dicas.",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 580,
+              "PlotLineKey": "Apenas me diga a resposta.",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 579,
+              "PlotLineKey": "Vou tentar novamente.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 581,
+              "PlotLineKey": "Eu desisto. Ajude-me, Changli.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Changli",
+          "PlotLineKey": "Derrote as Dissonâncias Transgressoras na ordem de amarelo, azul, roxo, depois vermelho. Isso deve resolver o enigma.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 584,
+              "PlotLineKey": "Entendi.",
+              "PlayVoice": false,
+              "JumpToId": 4
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Changli",
+          "PlotLineKey": "Hmm. Gostaria que eu resolvesse para você?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 587,
+              "PlotLineKey": "Sim, por favor!",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 586,
+              "PlotLineKey": "Talvez eu tente novamente.",
+              "PlayVoice": false,
+              "JumpToId": 4
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Changli resolve o enigma para você.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

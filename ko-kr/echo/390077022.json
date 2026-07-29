@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1LeiFaMd00301/CommonAnim/Stand2.Stand2",
   "TypeDescription": "에코",
   "AttributesDescription": "장착 후 속성, 액티브 스킬 및 특정 효과 보너스를 얻을 수 있다",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_191_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_191_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_191_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_191_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_195_UI.T_IconMonsterHead732_195_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_191_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_191_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -92,7 +93,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "에코 어빌리티를 사용하여 마접의 악사로 변신한 후 전도 레이저를 지속적으로 발사하여 53.28%의 전도 피해를 10회 입힌다. 매회 피해를 입힐 시 협주 에너지 1pt를 획득한다.<br>스킬 쿨타임: 15초",
+    "DescriptionEx": "에코 어빌리티를 길게 누르면 마접의 악사로 변신한 후 전도 레이저를 지속적으로 발사하여 53.28%의 전도 피해를 10회 입힌다. 매회 피해를 입힐 시 협주 에너지 1pt를 획득한다.<br>스킬 쿨타임: 15초",
     "SimplyDescription": "마접의 악사로 변신하여 전도 레이저를 발사하며 피해를 입힐 시 협주 에너지를 획득한다",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [
@@ -138,15 +139,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B6_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B6_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B6_UI.T_MstSkil_Z_B6_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20001901,
+        "Type": "에코 어빌리티",
+        "DmgType": "Damage",
+        "PropertyName": "공격력",
+        "RateLv": [
+          "33.3%",
+          "38.29%",
+          "43.29%",
+          "48.28%",
+          "53.28%"
+        ],
+        "Energy": [
+          0.83
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.333
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "전도",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -166,8 +199,10 @@
         "FetterGroupName": "끊임없는 잔향",
         "AccessId": 202011,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 9,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttack.T_IconElementAttriAttack"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttack.T_IconElementAttriAttack",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Attack.T_IconElementAttri128_Attack"
       },
       "Fetter": {
         "Id": 9,
@@ -207,8 +242,10 @@
         "FetterGroupName": "울려퍼지는 뇌음",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -241,6 +278,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "울려퍼지는 뇌음": {
@@ -251,6 +292,10 @@
       "DefineDescriptions": [
         "어떤 잃어버린 시대에서 온 화명으로 아직 왕관을 쓰지 않은 왕과 같습니다. 어떤 소리는 잊혀진 듯 합니다. 그것을 깨우려면 익숙한 멜로디면 충분합니다",
         "시끌벅적하고 야생적이며 생기가 넘치는 화명으로 끊임없이 번식하는 생명과 같습니다. 고상하다고 자부하는 사람은 그 소리가 귓가에 들릴 때까지 황야의 부름에 인내심을 갖고 귀를 기울이기가 어렵습니다"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

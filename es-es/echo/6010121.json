@@ -33,19 +33,20 @@
     0
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1WeiZuoShenWangMd00601/CommonAnim/Stand2.Stand2",
-  "TypeDescription": "Eco",
-  "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34017_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_34017_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_34017_UI.png",
+  "TypeDescription": "Apariencia Fantasma",
+  "AttributesDescription": "Desbloquea la Apariencia Fantasma del Eco correspondiente.",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34017_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_SG_34017_UI.T_IconMonsterHead732_SG_34017_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_34017_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_34017_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
   "ItemAccess": [
-    902401
+    859307
   ],
   "ObtainedShow": 1,
-  "ObtainedShowDescription": "Desbloquear Eco",
+  "ObtainedShowDescription": "Desbloquear Apariencia Fantasma",
   "NumLimit": 0,
   "ShowInBag": true,
   "SortIndex": 0,
@@ -72,8 +73,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 8,
-    "DescriptionEx": "Se transforma en el Falso Soberano y se lanza hacia delante con un golpe giratorio que inflige 4 veces un 55.35% de Daño Electro.<br>Cuando está equipado en la primera ranura, la Bonif. de Daño Electro del portador aumenta un 12.00% y la Bonif. de daño de ataque cargado, un 12.00%. Al lanzar la Habilidad Intro, invoca al Falso Soberano e inflige un 405.00% de Daño Electro.<br>Comienza con 2 cargas y gana 1 carga cada 8 s, hasta un máximo de 2.<br>REU: 8 s",
-    "SimplyDescription": "Se transforma en el Falso Soberano e inflige Daño Electro.\nCuando está equipado en la primera ranura, el Daño Electro y el daño de ataque cargado aumentan. Al lanzar la Habilidad Intro, invoca al Falso Soberano e inflige Daño Electro.",
+    "DescriptionEx": "Transfórmate en el Falso Soberano y se lanza hacia delante con un golpe giratorio que inflige 4 veces un 55.35% de Daño Electro.<br>Cuando está equipado en la primera ranura, la Bonif. de Daño Electro del portador aumenta un 12.00% y la Bonif. de daño de Ataque cargado, un 12.00%. Al lanzar la Habilidad Intro, invoca al Falso Soberano e inflige un 405.00% de Daño Electro.<br>Comienza con 2 cargas y gana 1 carga cada 8 s, hasta un máximo de 2.<br>REU: 8 s",
+    "SimplyDescription": "Se transforma en el Falso Soberano e inflige Daño Electro.\nCuando está equipado en la primera ranura, el Daño Electro y el daño de Ataque cargado aumentan. Al lanzar la Habilidad Intro, invoca al Falso Soberano e inflige Daño Electro.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -138,15 +139,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34017_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34017_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34017_UI.T_MstSkil_34017_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28003101,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "30.75%",
+          "36.9%",
+          "43.05%",
+          "49.2%",
+          "55.35%"
+        ],
+        "Energy": [
+          0.76
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.3075
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28003102,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          0
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -162,8 +225,10 @@
         "FetterGroupName": "Corona del valor",
         "AccessId": 202024,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 20,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriShield.T_IconElementAttriShield"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriShield.T_IconElementAttriShield",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Shield.T_IconElementAttri128_Shield"
       },
       "Fetter": null
     }
@@ -175,6 +240,9 @@
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        3
       ]
     }
   }

@@ -1,52 +1,553 @@
 {
   "Id": 100032,
   "Name": "Quand l'inconnu palpite",
-  "Description": "Stay tuned",
-  "MaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "FemaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "AreaIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.png",
-  "QuestId": "",
+  "Description": "Acte III - Prologue",
+  "MaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "FemaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "AreaIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.webp",
   "ShowQuestList": [
     915700000
   ],
-  "QuestDesc": "",
-  "Unlock": [],
+  "QuestDesc": "Le chemin vers Lahai-Roi est désormais accessible ! Ce qui brûle sous les terres givrées attend votre retour.",
+  "Unlock": [
+    {
+      "Id": 100033,
+      "Name": "Ce qui brûle sous les terres givrées",
+      "Type": 1
+    }
+  ],
   "Chapters": [
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_26"
+      "Title": "Quitter la ville d'Honami et attendre la réponse de la Gardienne du Littoral"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_4"
+      "Title": "Se rendre à Honami par la fissure du Littoral noir"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_5"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "{PlayerName}… Comment te sens-tu ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Le tunnel spatial vers Lahai-Roi s'est stabilisé. Tu pourras partir dès que tu seras {Male=prêt;Female=prête}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Retrouve-moi au café Shashou quand tu auras terminé tes préparatifs.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Je t'attendrai ici.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_13"
+      "Title": "Se rendre à Honami par la fissure du Littoral noir"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_14"
+      "Title": "Parler à Gardienne du littoral"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_16"
+      "Title": "Parler à Gardienne du littoral"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_6"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Ah, te voilà {PlayerName}.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2415,
+              "PlotLineKey": "Puis-je visiter Lahai-Roi maintenant ?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Oui. Grâce au travail de Namipon, le Littoral noir a pu confirmer les coordonnées relatives de <te href=700030>Lahai-Roi</te> par rapport à Honami et stabiliser un tunnel à sens unique.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Tu peux te mettre en route quand tu le souhaites.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Que se passe-t-il ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Chisa m'a appris à faire cette boisson. Je trouve ça encore meilleur avec du lait et du sucre…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Je viens de me faire une tasse… Tu en veux ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2416,
+              "PlotLineKey": "Pourquoi pas ?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 2417,
+              "PlotLineKey": "Je voulais dire que quelque chose semble te perturber.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Hum, très bien.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(Le goût est prononcé… mais ça n'a rien à voir avec le café.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Y a-t-il quelque chose qui t'inquiète ?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Oui…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Ta fréquence fluctue encore. C'est à peine perceptible, mais c'est assez pour m'inquiéter.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Concernant Lahai-Roi… la <te href=700029>tempête de néant</te> en cours dure plus longtemps que d'habitude.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "C'est rare, et pour le moment, le Littoral noir ne peut guère obtenir plus d'informations sur ce qui se trouve au-delà de la faille.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2418,
+              "PlotLineKey": "Tu penses que quelque chose s'est passé là-bas ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Contrairement aux autres régions de Solaris, Lahai-Roi ne possède pas de Sentinelle pour guider sa civilisation. Autrefois perçue comme une terre désolée et glacée, elle est restée cachée jusqu'à sa découverte par l'organisation de recherche internationale « <te href=851071>collectif Trek-spatial</te> ».",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Mais le Réprimantum a toujours rôdé dans l'ombre de ces terres froides, causant des phénomènes d'érosion telles que les tempêtes de néant.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "En présence d'une tempête de néant, les fréquences humaines sont absorbées jusqu'à disparaître. Je pense que ta perte de fréquence est liée à ce cycle de tempête anormal.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Le collectif Trek-spatial est à l'avant-garde de la recherche sur la stabilisation de fréquence. Tu pourras y subir une série d'examen et y recevoir un traitement.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Si je comprends bien, la source et la solution de ce problème se trouvent là-bas.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Oui. Le passage vers Lahai-Roi est ouvert. Il est temps pour toi de rentrer.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2419,
+              "PlotLineKey": "C'est…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Les documents nécessaires pour intégrer l'<te href=700031>académie Brandétoile</te>. Tu ne peux pas pénétrer dans Lahai-Roi sans autorisation, le Littoral noir s'est arrangé pour t'y faire entrer en tant qu'{Male=étudiant;Female=étudiante}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Cette lettre d'admission appartenait à la personne que tu étais autrefois. Elle est encore valide et te permettra d'entrer. Garde-la précieusement.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2420,
+              "PlotLineKey": "Merci d'avoir tout préparé.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Donc le thème de ce voyage, c'est « retour à l'école » ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Une fois dans Lahai-Roi, je ne pourrai plus te contacter. Mais je resterai ici à attendre ton retour et tes histoires, comme toujours.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2421,
+              "PlotLineKey": "Ne t'en fais pas, tout ira bien.",
+              "PlayVoice": false,
+              "JumpToId": 24
+            },
+            {
+              "TextId": 2422,
+              "PlotLineKey": "Je trouverai peut-être le moyen de me téléporter ici.",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Oui… Prends soin de toi.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Si seulement c'était possible.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Pardon, je suis en retard…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Il est temps de se mettre en route.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 36,
+          "Speaker": "Narrator",
+          "PlotLineKey": "La Gardienne du littoral vous informe sur Lahai-Roi. Cette région est dépourvue de Sentinelle pour guider ses habitants, et votre perte de fréquence pourrait être liée à un phénomène d'érosion, appelé « tempête du néant », causé par le Reprimantum. Elle vous explique que le collectif Trek-spatial est à la pointe de la recherche mondiale en matière de stabilisation des fréquences, et que vous pourriez y trouver des réponses. Avant votre départ, elle vous remet une lettre d'admission. Cette fois, vous intégrerez l'Académie Brandétoile en tant qu'{Male=étudiant;Female=étudiante}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_9"
+      "Title": "Se rendre vers le tunnel avec la Gardienne du Littoral"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_27"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Oh là là, ça y est. Le grand jour est enfin arrivé.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Les coordonnées ont toutes été calibrées. Ça sera un atterrissage en douceur, promis !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Le tunnel est stable… mais seulement assez large pour une personne à la fois.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Je vois. Alors j'irai la première.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Namipon, Gardienne du littoral… Merci d'avoir pris soin de moi pendant tout ce temps.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Oh, ne commence pas avec tes grands discours ! Tu pourras revenir pendant les vacances.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Chisa",
+          "PlotLineKey": "D'accord… Je vous promets de revenir souvent.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Bon, {PlayerName}. On se voit à l'académie.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2462,
+              "PlotLineKey": "À tout de suite.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Le tunnel est stable. Elle arrivera sans problème.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2463,
+              "PlotLineKey": "Moi aussi, je suis {Male=prêt;Female=prête}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Tu es {Male=prêt;Female=prête}, à ce que je vois…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Gardienne du littoral",
+          "PlotLineKey": "Bon voyage… {PlayerName}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Bon. C'est l'heure.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 15,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Une seule personne à la fois peut traverser le tunnel spatial vers Lahai-Roi. Après avoir remercié Namipon et la Gardienne du littoral, Chisa passe la première. Vous faites vos adieux à la Gardienne du littoral et, sous son regard attentif, traversez à votre tour le tunnel.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_10"
+      "Title": "Se rendre à Lahai-Roi"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_11"
+      "Title": "S'échapper de l'attaque du Ver du néant"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_16"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "???",
+          "PlotLineKey": "Nous devons trouver un endroit où nous pourrons utiliser le terrain contre lui...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Pourquoi pas juste là ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "???",
+          "PlotLineKey": "Ah, facile ! Je m'en charge.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "???",
+          "PlotLineKey": "Parfait ! Maintenant, fonce !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "???",
+          "PlotLineKey": "Pfiou… On a réussi !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Ce bâtiment, là-bas…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "???",
+          "PlotLineKey": "Hum ? Oh, c'est l'académie Brandétoile, où nous allons. C'est beau, hein ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "C'est… Bien plus que ce que j'imaginais.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Je n'ai pas eu le temps de me présenter. Je m'appelle Lynae.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lynae",
+          "PlotLineKey": "J'ai vu ta lettre d'admission. Alors, c'est ta première année ? Comment tu t'appelles ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2511,
+              "PlotLineKey": "{PlayerName}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Oh, je vois…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Le coin n'est pas totalement sûr, continuons d'avancer pendant que nous discutons.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 14,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Alors que vous êtes {Male=poursuivi;Female=poursuivie} sans relâche par le ver du néant, une jeune fille aux cheveux blonds apparaît. En travaillant ensemble, vous parvenez à faire tomber des rochers, ralentissant ainsi la créature, puis vous vous échappez.<br>Chevauchant une moto, vous jaillissez hors de la grotte et pénétrez dans le vaste monde de Lahai-Roi. Avec la jeune fille, nommée Lynae, vous poursuivez votre route vers l'académie Brandétoile.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Se rendre à Lahai-Roi"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ItemId": 60101915,
   "MonsterId": 6010191,
   "ParentMonsterId": 6000191,
-  "MonsterName": "Stay tuned",
+  "MonsterName": "異相・シギルム",
   "ElementType": [
     5
   ],
@@ -11,16 +11,16 @@
     "RandNum": 1
   },
   "LevelUpGroupId": 4,
-  "SkillId": 280036,
+  "SkillId": 280037,
   "CalabashBuffs": [
     70046
   ],
   "Rarity": 3,
-  "MeshId": 200128,
+  "MeshId": 281037,
   "Zoom": [
-    1,
-    1,
-    1
+    0.75,
+    0.75,
+    0.75
   ],
   "Location": [
     0,
@@ -32,18 +32,21 @@
     0,
     0
   ],
-  "StandAnim": "/Game/Aki/Character/Monster/Boss/MB1XinjiLemuMd10011/CommonAnim/Stand2_Air.Stand2_Air",
-  "TypeDescription": "音骸",
-  "AttributesDescription": "装備することでステータスにボーナスが入り、音骸スキルも使用可能になりあらゆる能力が強化される。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34025_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_34025_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_34025_UI.png",
+  "StandAnim": "/Game/Aki/Character/Monster/Boss/MB1XinjiLemuMd10011/CommonAnim/Stand2_Ground_NoMask_SP1.Stand2_Ground_NoMask_SP1",
+  "TypeDescription": "音骸の異相",
+  "AttributesDescription": "獲得後、相応の音骸の異相を獲得でき、異なる外見に変更可能。",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_34025_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_SG_34025_UI.T_IconMonsterHead732_SG_34025_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_34025_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_34025_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
-  "ItemAccess": [],
+  "ItemAccess": [
+    859307
+  ],
   "ObtainedShow": 1,
-  "ObtainedShowDescription": "音骸解放",
+  "ObtainedShowDescription": "音骸の異相が解放されました。",
   "NumLimit": 0,
   "ShowInBag": true,
   "SortIndex": 0,
@@ -51,137 +54,181 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    18
+    27
   ],
   "PhantomType": 1,
   "Skill": {
-    "Id": 280036,
-    "PhantomSkillId": 280036,
+    "Id": 280037,
+    "PhantomSkillId": 280037,
     "BuffIds": [],
     "SettleIds": [
-      28003601
+      28003701,
+      28003702
     ],
     "BuffEffects": [
-      280036008
+      290001035,
+      80034052
     ],
     "ChargeEfficiency": 0,
     "SkillGroupId": 200002,
     "SkillCD": 20,
-    "DescriptionEx": "音骸スキルを発動すると、ハイヴェイシャを召喚し、空中からレーザー攻撃で敵に27.36%の回折ダメージを10段与える。<br>以降15秒以内に終奏スキルを発動すると、次に変奏スキルで登場するキャラの全属性ダメージが10.00%アップ、15秒間持続。<br>クールタイム：20秒",
-    "SimplyDescription": "ハイヴェイシャを召喚し、敵に回折ダメージを与える。さらに、次に変奏スキルで登場するキャラの全属性ダメージがアップ。",
+    "DescriptionEx": "音骸スキルを発動すると、シギルムを召喚し、敵に1段68.40%と1段205.20%の焦熱ダメージを与える。<br>メイン音骸スロットに装備時、装備キャラがエイメスの場合、自身の共鳴解放ダメージが25.00%アップ。<br>クールタイム：20秒",
+    "SimplyDescription": "シギルムを召喚し、敵に焦熱ダメージを与える。\nエイメスがメイン音骸スロットに装備時、自身の共鳴解放ダメージがアップ。",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
       {
         "ArrayString": [
-          "15.20%",
-          "15",
-          "10.00%",
-          "15",
+          "38.00%",
+          "114.00%",
+          "25.00%",
           "20"
         ]
       },
       {
         "ArrayString": [
-          "18.24%",
-          "15",
-          "10.00%",
-          "15",
+          "45.60%",
+          "136.80%",
+          "25.00%",
           "20"
         ]
       },
       {
         "ArrayString": [
-          "21.28%",
-          "15",
-          "10.00%",
-          "15",
+          "53.20%",
+          "159.60%",
+          "25.00%",
           "20"
         ]
       },
       {
         "ArrayString": [
-          "24.32%",
-          "15",
-          "10.00%",
-          "15",
+          "60.80%",
+          "182.40%",
+          "25.00%",
           "20"
         ]
       },
       {
         "ArrayString": [
-          "27.36%",
-          "15",
-          "10.00%",
-          "15",
+          "68.40%",
+          "205.20%",
+          "25.00%",
           "20"
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34021_UI.png",
-    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34021_UI.T_MstSkil_34021_UI",
-    "SpecialViewIcon": ""
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34025_UI.webp",
+    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34025_UI.T_MstSkil_34025_UI",
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28003701,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "38%",
+          "45.6%",
+          "53.2%",
+          "60.8%",
+          "68.4%"
+        ],
+        "Energy": [
+          0.23
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.38
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28003702,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "114%",
+          "136.8%",
+          "159.6%",
+          "182.4%",
+          "205.2%"
+        ],
+        "Energy": [
+          2.13
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.14
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "回折",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
       "Group": {
-        "Id": 18,
+        "Id": 27,
         "FetterMap": [
           {
             "Key": 2,
-            "Value": 182
+            "Value": 272
           },
           {
             "Key": 5,
-            "Value": 185
+            "Value": 275
           }
         ],
         "FetterType": 0,
-        "FetterGroupName": "ハウリング・フレイム",
-        "AccessId": 202022,
+        "FetterGroupName": "アストロ・ロード",
+        "AccessId": 202030,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
-        "SortId": 18,
+        "SortId": 27,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireUltimateSkill.T_IconElementAttriFireUltimateSkill",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireUltimateSkill.T_IconElementAttri128_FireUltimateSkill"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA1.T_IconElementAttriFireA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA1.T_IconElementAttri128_FireA1"
       },
-      "Fetter": {
-        "Id": 18,
-        "Name": "絶えない余韻",
-        "BuffIds": [
-          30000009001,
-          30000009003
-        ],
-        "AddProp": [],
-        "EffectDescription": "場にいる時、攻撃力が1.5秒度に5%アップ、この効果は最大4スタック。終奏スキルのダメージが60%アップ",
-        "FetterIcon": "/Game/Aki/UI/UIResources/Common/Image/IconElement/T_IconElementIce1.T_IconElementIce1",
-        "SimplyEffectDesc": "場にいる時、攻撃力アップ、終奏スキルのダメージアップ",
-        "EffectDescriptionParam": [
-          "1.5",
-          "5%",
-          "20%",
-          "60%"
-        ],
-        "EffectDefineDescription": "PhantomFetter_18_EffectDefineDescription",
-        "Priority": 18
-      }
+      "Fetter": null
     }
   ],
   "FetterDetails": {
-    "ハウリング・フレイム": {
+    "アストロ・ロード": {
       "EffectDescriptions": [
         "焦熱ダメージが10%アップ",
-        "共鳴解放発動時、チーム内全員の焦熱ダメージが15%アップ、自身の共鳴解放ダメージが20%アップ、35秒間持続。"
+        "キャラが敵に【斉爆効果】または【震撃協和・オフセット】を付与時、自身のクリティカル率が20%、焦熱ダメージが20%アップ、8秒間持続。"
       ],
       "DefineDescriptions": [
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

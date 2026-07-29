@@ -1,0 +1,401 @@
+{
+  "Id": 115750000,
+  "Name": "氷鏡を打ち砕け",
+  "Description": "あなたは不思議なロボットに遭遇する。この世界の真相について、かなり独特な見解を持っているようだ……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 115750000,
+  "ShowQuestList": [],
+  "QuestDesc": "あなたは不思議なロボットに遭遇する。この世界の真相について、かなり独特な見解を持っているようだ……",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 690000001,
+        "ChildQuestId": 40
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "ああ……！君、あの<ano=NPC>仮想生命</ano>たちとは、少し違って見えるな……君は<ano=人間>「プレイヤー」</ano>なんだろ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "なら助けてくれ！一緒にこの忌々しい場所から脱出しよう！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "……まさか迷っているのか？これは君自身のためでもあるんだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "「エージェント」に見つかれば、君も確実にデータを消去されてしまう。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 351,
+              "PlotLineKey": "{Male=……ちょっと待って、状況が飲み込めないんだが。;Female=……ちょっと待って、状況が飲み込めないんだけど。}",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 352,
+              "PlotLineKey": "どう見ても、ロボットに見えるけど。",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "なるほどな……何も知らないのか。説明するよ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "まあ、俺がどうしてこの鉄クズの体に閉じ込められているのか、その話は後にして……いや、やっぱり順番に話すべきだな。どうやら君は、本当に何も知らないようだしな。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F.",
+          "PlotLineKey": "信じがたい話かもしれないが、君が知っているこの「ソラリス」は、俺が作り出したゲーム世界にすぎない。嘘じゃない……K.F.の名にかけて誓う。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F.",
+          "PlotLineKey": "すまないが、フルネームは明かせないんだ。そうすれば「エージェント」に居場所を特定されてしまう。とりあえず、俺はこのゲームの制作者だ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 353,
+              "PlotLineKey": "{Male=エージェントって誰だ？;Female=エージェントって誰なの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F.",
+          "PlotLineKey": "彼女は、俺が作った補助AIだ。この世界と、ここにいる<ano=NPC>仮想生命</ano>の管理を任せていた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F.",
+          "PlotLineKey": "本来、仮想生命――つまりこの世界の「人間」は、自律的にゲーム内の生態系を構築し、メンテナンスの一部も担う設計だった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "K.F.",
+          "PlotLineKey": "そうすれば、俺のスタッフは煩雑な作業から解放され、新しいアイデアや技術に、より多くの時間を割けるはずだった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "K.F.",
+          "PlotLineKey": "だが「エージェント」は突如として暴走し、管理者権限のないこのモデルに俺を閉じ込め、プレイヤーのデータを削除した。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "K.F.",
+          "PlotLineKey": "ほとんどのプレイヤーは、権限も自己認識も失ってしまった。記憶はなくても、権限を保持しているのは君だけだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "K.F.",
+          "PlotLineKey": "頼む……俺を助けてくれ。ここから脱出し、現実世界へ戻るんだ。そうすれば、「エージェント」を止める方法が見つかる。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 354,
+              "PlotLineKey": "{Male=……それで、俺はどうすればいい？;Female=……それで、私はどうしたらいい？}",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 355,
+              "PlotLineKey": "{Male=なかなか面白い妄想だな。;Female=なかなか面白い妄想だね。}",
+              "PlayVoice": false,
+              "JumpToId": 16
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "K.F.",
+          "PlotLineKey": "プランはある。無謀で大胆すぎるかもしれないけど、きっと気に入るはずだ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 16,
+          "Speaker": "K.F.",
+          "PlotLineKey": "妄想……だと？まあいい……信じられなくてもかまわないさ、協力してくれさえすればな。もうプランはあるんだ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 17,
+          "Speaker": "K.F.",
+          "PlotLineKey": "ロイ氷原のどこかに、システムのバグが存在する。そこを通過すれば、プログラムエラーによって強制的にログアウトさせられる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "K.F.",
+          "PlotLineKey": "これはアンチチートシステムの最下層ロジックだ。「エージェント」でさえ、ログアウト処理には介入できない。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 356,
+              "PlotLineKey": "{Male=いい案だ。具体的には何をすればいい？;Female=いい案だね。具体的には何をすればいい？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "K.F.",
+          "PlotLineKey": "そうだな……必要なのは、限界まで速度を出すことだ。中途半端じゃ、バグは反応しない。だから使うのは……バイクなどが好ましいな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "K.F.",
+          "PlotLineKey": "三つのルートを設定した。バイクに乗って、最高速度でそれぞれ試してほしい。俺が異常をチェックする。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "一つ目のルートを進んで、手がかりを探す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "探しているバグはここじゃない。こっちだ、ついて来い。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "急ごう。「エージェント」にいつ見つかってもおかしくない。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "海辺でK.F.と合流する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "……ここだ。今回は、もう少し運が味方してくれるといいんだが。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "……どうした？何か聞きたいことでもあるのか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=「真実」について、ずいぶん詳しそうだな。「エージェント」がモデルを改ざんしたなら、なぜ記憶まで消さなかった？;Female=「真実」について、ずいぶん詳しそうね。「エージェント」がモデルを改ざんしたなら、どうして記憶まで消さなかったの？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "もちろん、彼女がそんなに親切なはずはない。実際、彼女は俺から現実世界に関する記憶を消したのだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "俺は、長い間本物のロボットみたいに、部屋を掃除したり、雑用をこなしたりしていた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "そんな朦朧とした状態の中で、学園にいる<ano=NPC>仮想生命</ano>たちが、『第二ソラリス』っていうゲームの話をしているのを耳にした。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F.",
+          "PlotLineKey": "その会話を聞いた瞬間、まるでスイッチが入ったかのように、失われていた記憶が一気に頭の中へ流れ込んできた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F.",
+          "PlotLineKey": "最も恐れていたものが、氷床の下に潜む海獣のように浮かび上がった。それが、この世界の真実だ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F.",
+          "PlotLineKey": "そもそもこれは、俺自身が仕込んだ設計だったのかもしれない。「エージェント」が暴走する可能性を想定して、仮想生命の中に、自分を目覚めさせるための暗号を忍ばせていたのかもな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F.",
+          "PlotLineKey": "……まあいい。現実世界に戻れさえすれば、そんなことは問題じゃない。始めよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "二つ目のルートを進んで、手がかりを探す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=ここにも、あんたの言う「バグ」はなかった。;Female=ここにも、あなたの言う「バグ」はなかった。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "まあ、そう焦るな。ゲームは大体がそういう作りなんだ。最初の二つのステップは失敗で、最後の一つだけ成功したりするものさ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "出口はすぐそこだ。必ずここから脱出できる、{PlayerName}。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "崖の近くでK.F.と合流する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "「エージェント」がこの一帯をスキャンしているのを感じる。なんてことだ、もう追いつかれたようだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "もし……万が一、ログアウトする前に彼女がここに来たら……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "その時は、プレイヤー権限を持つ君のために、俺が足止めをする。君さえ逃げ切れれば、ここに閉じ込められた全員に希望が残る。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "いいか、胸に刻んでおけ……彼女の言葉はすべて「嘘」だ。君を縛りつけるためのものにすぎない。決して信じるな！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "俺の話をまだ疑っているのは分かっている。それでも、自由のために……現実へ戻るために、最後まで耐えてくれ……。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 373,
+              "PlotLineKey": "分かった。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 374,
+              "PlotLineKey": "状況を見て判断する。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "それでいい。時間がない、{PlayerName}。一気に、最高速でゴールへ突っ込め。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "三つ目のルートを進んで、「終点」に辿り着く"
+    }
+  ]
+}

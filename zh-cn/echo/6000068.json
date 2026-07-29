@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1YunhaiyaojingMd00501/CommonAnim/Stand2.Stand2",
   "TypeDescription": "声骸",
   "AttributesDescription": "装备后可以获得属性、主动技能和特定效果加成。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31044_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31044_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31044_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31044_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31044_UI.T_IconMonsterHead732_31044_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31044_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31044_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -117,15 +118,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31044_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31044_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31044_UI.MstSkil_31044_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20006901,
+        "Type": "声骸技能",
+        "DmgType": "Heal",
+        "PropertyName": "生命",
+        "RateLv": [
+          "1.5%",
+          "1.8%",
+          "2.1%",
+          "2.4%",
+          "2.7%"
+        ],
+        "Energy": [
+          0
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          0
+        ],
+        "ToughLv": [
+          0
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "衍射",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -145,8 +178,10 @@
         "FetterGroupName": "高天共奏之曲",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 13,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cooperate.T_IconElementAttri128_Cooperate"
       },
       "Fetter": {
         "Id": 13,
@@ -186,8 +221,10 @@
         "FetterGroupName": "幽夜隐匿之帷",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 12,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_DarkAssist.T_IconElementAttri128_DarkAssist"
       },
       "Fetter": {
         "Id": 12,
@@ -221,8 +258,10 @@
         "FetterGroupName": "焚羽猎魔之影",
         "AccessId": 202026,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 22,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA.T_IconElementAttriFireA"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA.T_IconElementAttriFireA",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA.T_IconElementAttri128_FireA"
       },
       "Fetter": null
     }
@@ -236,6 +275,10 @@
       "DefineDescriptions": [
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。",
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "幽夜隐匿之帷": {
@@ -246,6 +289,10 @@
       "DefineDescriptions": [
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。",
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "焚羽猎魔之影": {
@@ -254,6 +301,9 @@
       ],
       "DefineDescriptions": [
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。"
+      ],
+      "EffectKeys": [
+        3
       ]
     }
   }

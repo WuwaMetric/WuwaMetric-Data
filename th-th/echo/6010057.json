@@ -2,7 +2,7 @@
   "ItemId": 60100575,
   "MonsterId": 6010057,
   "ParentMonsterId": 6000057,
-  "MonsterName": "ภูตผี: Lumiscale Construct",
+  "MonsterName": "Phantom: Lumiscale Construct",
   "ElementType": [
     1
   ],
@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1YouLinJiShuMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "รูปลักษณ์เอคโค่",
   "AttributesDescription": "หลังจากได้รับแล้ว สามารถใช้ปลดล็อครูปลักษณ์เอคโค่ของทาเซ็ตดิสคอร์ดได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_329_1_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_325_1_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_325_1_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_329_1_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_329_1_UI.T_IconMonsterHead732_329_1_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_325_1_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_325_1_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -110,15 +111,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_330_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_330_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_330_UI.T_MstSkil_330_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20005301,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "173%",
+          "198.95%",
+          "224.9%",
+          "250.85%",
+          "276.8%"
+        ],
+        "Energy": [
+          4.32
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.73
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20005302,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "346%",
+          "397.9%",
+          "449.8%",
+          "501.7%",
+          "553.6%"
+        ],
+        "Energy": [
+          8.65
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          3.46
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp",
   "Element": {
     "Id": 1,
     "Name": "กลาซิโอ",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -138,8 +201,10 @@
         "FetterGroupName": "อสนีสุญญากาศ",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -179,8 +244,10 @@
         "FetterGroupName": "รัตติกาลเยือกแข็ง",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 1,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice"
       },
       "Fetter": {
         "Id": 1,
@@ -213,6 +280,10 @@
       "DefineDescriptions": [
         "โซนาตาจากยุคสมัยที่เลือนหายไป เป็นของราชันที่ยังไม่ทันได้สวมมงกุฎ เสียงบางเสียงดูราวกับถูกลืมเลือนไปแล้ว แต่หากต้องการปลุกให้ตื่นอีกครั้ง บางทีก็เพียงแค่ท่วงทำนองที่คุ้นเคย",
         "โซนาตาที่ป่าเถื่อนและดุดัน เป็นของชีวิตที่คงอยู่และสืบต่อไม่รู้จบ ผู้ที่หลงคิดว่าตนสูงส่งมักไร้ความอดทนต่อเสียงจากผืนป่า จนกว่าจะรู้ตัวว่าเสียงนั้นอยู่ใกล้เพียงปลายหู"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "รัตติกาลเยือกแข็ง": {
@@ -223,6 +294,10 @@
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
         "โซนาตาอันเร่าร้อนและเปี่ยมพลัง เป็นของนักรบที่สามารถพิชิตสนามต่อสู้ได้อย่างแท้จริง เปลวไฟที่ลุกโชนคือจังหวะกลองแห่งการรุกคืบ ผู้ชนะย่ำเดินบนเพลิงไฟด้วยหัวใจที่ลุกไหม้ไปด้วยไฟแห่งการต่อสู้"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

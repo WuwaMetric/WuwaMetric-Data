@@ -1,0 +1,934 @@
+{
+  "Id": 165000002,
+  "Name": "Mulher de Máscara",
+  "Description": "Uma pessoa misteriosa bem vestida e mascarada apareceu na Ilha Riccioli, mas seu comportamento estranho não combina com suas roupas refinadas.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165000002,
+  "ShowQuestList": [],
+  "QuestDesc": "Uma pessoa misteriosa bem vestida e mascarada apareceu na Ilha Riccioli, mas seu comportamento estranho não combina com suas roupas refinadas.",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100018,
+      "PreQuestName": "O Velho e a Baleia"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Ir para o Cais"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Garota Estranha",
+          "PlotLineKey": "Ei, {Male=irmão;Female=irmã}! Finalmente eu consegui pegar! Olha como é bonito!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Jovem Pescador",
+          "PlotLineKey": "Melhor manter distância, amigos. Tem algo estranho com ela. Melhor não chegar muito perto.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Pescador Experiente",
+          "PlotLineKey": "É estranho um. Ela parecia bem quando eu ofereci comida para ela há pouco tempo...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 141,
+              "PlotLineKey": "Quem é ela?",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 142,
+              "PlotLineKey": "O que aconteceu com ela?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Jovem Pescador",
+          "PlotLineKey": "Não faço a menor ideia. Pela roupa, não parece ser das Ilhas Riccioli. Talvez a promessa de aventura a tenha atraído da cidade.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 5,
+          "Speaker": "Jovem Pescador",
+          "PlotLineKey": "Algo deve ter a abalado. Ela parece meio confusa da cabeça.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Jovem Pescador",
+          "PlotLineKey": "Pela forma como se veste, não parece ser das Ilhas Riccioli. Talvez a promessa de aventura a tenha atraído da cidade.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Pescador Experiente",
+          "PlotLineKey": "peixe incomuns parecem se aglomerar nessas águas. O pessoal da cidade adora vir aqui na esperança de adicionar mais um troféu raro às suas coleções exóticas.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Pescador Experiente",
+          "PlotLineKey": "Essas águas desconhecidas são perigosas. Aqueles que não as respeitam certamente atraem o infortúnio. Todo dia, tolos partem e nunca mais voltam, mas ainda assim, o fascínio da aventura continua atraindo novatos.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Pescador Experiente",
+          "PlotLineKey": "Eu ouvi alguém dizer que ela e {Male=o irmão;Female=a irmã} dela chegaram perguntando sobre pesca não faz muito tempo.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Pescador Experiente",
+          "PlotLineKey": "Por que será que só ela está aqui agora...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Jovem Pescador",
+          "PlotLineKey": "Não consigo convencê-la a sair, e não faço ideia de quem pode ser a família dela. Talvez você possa tentar falar com ela de novo.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Fale com o indivíduo mascarado"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Dana",
+          "PlotLineKey": "Mal posso esperar para ver a cara deles quando eu trouxer esse peixe bonito de volta, {Male=irmão;Female=irmã}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "",
+          "PlotLineKey": "Dana estende os braços marcados por cicatrizes, revelando os cacos quebrados de uma garrafa de vinho que segurava.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Hã? {Male=Irmão;Female=Irmã}, você está ferido.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Dana",
+          "PlotLineKey": "Oh, maravilhoso! Você se lembra que o Tio Ronald falou sobre peixes estranhos aqui que são atraídos pelos ferimentos das pessoas?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Dana",
+          "PlotLineKey": "Rápido, precisamos ir para o mar. Temos que pegar um, mesmo que nos custe a vida! Imagine mostrar isso para todo mundo na cidade!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 150,
+              "PlotLineKey": "Você promete voltar para a cidade depois que pegarmos esse peixe?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Dana",
+          "PlotLineKey": "Absolutamente! Eu serei o primeiro a apresentar este peixe, e então ninguém jamais poderá negar que eu sou verdadeiramente o maior colecionador que existe!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 151,
+              "PlotLineKey": "Como ele é?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Dana",
+          "PlotLineKey": "Você não lembra? Eu vou fazer um esboço para você.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 152,
+              "PlotLineKey": "Certo, entendi. Eu vou encontrá-lo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 0,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Verificar Dana"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Dana",
+          "PlotLineKey": "Meu peixe, Tio Ronald, você prometeu que ia me ajudar. Cadê meu peixe?!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Pescador de Passagem",
+          "PlotLineKey": "Q-Quem diabos é você?! Saia de perto de mim!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Dói... Meu rosto dói... Por favor, não morda meu rosto... Me salva, {Male=irmão;Female=irmã}. {Male=Irmão;Female=Irmã}?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 42,
+              "PlotLineKey": "Dana? O que você ainda está fazendo na ilha?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Dana",
+          "PlotLineKey": "Meu peixe. O peixe que você me deu. Não consigo encontrá-lo...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "",
+          "PlotLineKey": "Você percebe o peixe que pescou para Dana pendurado na cintura dela, exalando um mal-cheiro de podridão.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Dana",
+          "PlotLineKey": "Me desculpa! Por favor, não fique bravo comigo! Eu vou encontrar seu peixe favorito e compensar você!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 43,
+              "PlotLineKey": "Meu peixe favorito?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "",
+          "PlotLineKey": "Dana rapidamente rabisca o desenho de um peixe.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Dana",
+          "PlotLineKey": "Este um aqui! Você me disse que era seu peixe favorito quando éramos crianças! Ainda é, né? Por favor, me diga que eu não me enganei.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 44,
+              "PlotLineKey": "Você não precisa sair procurando por ele. Eu já tenho um.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Dana",
+          "PlotLineKey": "O quê? Onde? Vocês foram para o mar sem mim? Que tesouros encontraram? Me mostrem!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 45,
+              "PlotLineKey": "Eu vou trazer o peixe para você.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Verificar Dana"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Dana",
+          "PlotLineKey": "Peixinho... ah, peixinho, peixinho... apareça, apareça, onde quer que você esteja. Eu tenho um agradinho para você.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 68,
+              "PlotLineKey": "Ainda aqui, né?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Dana",
+          "PlotLineKey": "Por que essa cara? Tem muito espaço dentro deste aquário, e olha só todos esses peixes lindos fazendo companhia.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Ei... você jogou {Male=seu próprio irmão;Female=sua própria irmã} no mar...?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Dana",
+          "PlotLineKey": "Ah, não chora. Eu vou te ajudar a encontrar. Qualquer coisa {Male=pelo meu querido irmão;Female=pela minha querida irmã}... Sim, qualquer coisa...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Tentar convencê-la a ir embora não está funcionando. Eu preciso encontrar a família dela e ver se conseguem levá-la para casa.)",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 69,
+              "PlotLineKey": "Dana, onde está {Male=seu irmão;Female=sua irmã}?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Dana",
+          "PlotLineKey": "{Male=Ele;Female=Ela} ainda está no mar. É tão frio lá... eu quero {Male=encontrá-lo;Female=encontrá-la}.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 70,
+              "PlotLineKey": "No mar? Quer dizer que {Male=ele;Female=ela} está...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Dana",
+          "PlotLineKey": "Não posso voltar para casa sozinha! Fizemos uma promessa! {Male=Ele;Female=Ela} tem essa aparência aqui. Não, mais como... isso. Preciso trazê-{Male=lo;Female=la} de volta.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "",
+          "PlotLineKey": "Dana rabisca freneticamente no chão. Ela desenha um peixe.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "De repente, Dana entra em pânico e corre em direção ao mar. Você a segura bem na hora.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Dana",
+          "PlotLineKey": "Tire as mãos de mim! Quem você pensa que é?! Eu sou uma nobre! uma portadora de convite! uma verdadeira colecionadora! Me solte neste instante!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Dana",
+          "PlotLineKey": "Estamos aqui trazendo presentes para o Sr. Dória. Rápido, {Male=irmão;Female=irmã}. Mostre a ele os presentes que preparamos.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Se há uma chance de ela confundir esse peixe com {Male=o irmão;Female=a irmã} dela, talvez trazer o peixe de volta a convença de ir embora?)",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 71,
+              "PlotLineKey": "Certo. Eu vou buscá-lo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "Dana",
+          "PlotLineKey": "Hmph. Só esperem para ver, plebeus!",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Verificar Dana"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "",
+          "PlotLineKey": "Dana segura o peixe firmemente, empurrando-o em direção aos pescadores, que recuam desconfortáveis.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Dana",
+          "PlotLineKey": "Dê uma boa olhada neste peixe, Sr. Dória. É uma espécie que se acreditava estar extinta! Eu passei três dias e três noites no mar procurando por ele.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Oh, Madame Claire, posso me juntar ao seu salão agora? Eu completei todas as tarefas extras que a senhora definiu para mim. A senhora prometeu...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 94,
+              "PlotLineKey": "...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Barqueiro Observador",
+          "PlotLineKey": "O que ela tem nas mãos...? É um peixe podre...?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Pescador Observador",
+          "PlotLineKey": "Eu não entendo nada do que ela está dizendo. Não é só um peixe normal?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Dana",
+          "PlotLineKey": "Você me prometeu! Por que vocês todos mentiram para mim?! POR QUÊ?! POR QUÊ?!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Barqueiro Observador",
+          "PlotLineKey": "Calma aí! Calma aí, moça! Alguém arranje um jeito de acalmá-la!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 95,
+              "PlotLineKey": "Dana, sou eu. Respira um pouco, por favor!",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "",
+          "PlotLineKey": "Quando Dana te vê, a energia frenética dele muda. Lágrimas começam a escorrer pelo rosto dela.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Dana",
+          "PlotLineKey": "{Male=Irmão;Female=Irmã}. Oh, {Male=irmão;Female=irmã}... eu sinto muito... eu te decepcionei... eu fui procurar por eles, mas...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Dana",
+          "PlotLineKey": "Eles... eles ficaram mudando suas promessas. Nunca tiveram a intenção de nos aceitar na família...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 96,
+              "PlotLineKey": "Não chore. Nós vamos dar um jeito.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Dana",
+          "PlotLineKey": "Você acha mesmo que há esperança? Se oferecermos outro peixe raro... será que eles vão nos aceitar?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 97,
+              "PlotLineKey": "Vão sim. Que tipo de peixe você tem em mente?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Dana",
+          "PlotLineKey": "E-eu estava pensando... que tal este aqui? Só é possível encontrá-lo nas Ilhas Riccioli. É um peixe extremamente raro.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Dana",
+          "PlotLineKey": "Se pescarmos esse peixe, isso significa que finalmente carregaremos o nome da família? Imagina, eles podem até nos buscar numa carruagem!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 98,
+              "PlotLineKey": "Exato. Eu vou pegar o peixe, e você fica aqui me esperando, tá bom?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Dana",
+          "PlotLineKey": "Tá bom. Eu vou ser uma boa menina. Por favor, tenha cuidado, {Male=irmão;Female=irmã}.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Procure informações no local do Ahab"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Dana",
+          "PlotLineKey": "Ah, querida Madame Claire. Onde você poderia estar?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Dana",
+          "PlotLineKey": "Você... não quer me ver?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 118,
+              "PlotLineKey": "Ah... A Madame Claire saiu para pescar, Dana.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Ah... Como isso pode ser?!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Dana",
+          "PlotLineKey": "Espere. Isso é uma nota da Madame Claire?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "\"Carta de Claire\"",
+          "PlotLineKey": "\"O pessoal da cidade está ficando cada vez mais estranho...\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "\"Carta de Claire\"",
+          "PlotLineKey": "\"Por que você não faz algumas peças para vender, Ronald? Poderia ser um negócio lucrativo.\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Dana",
+          "PlotLineKey": "Então você foi ver o Tio Ronald, não foi? Madame Claire. Eu estou indo atrás de você!",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Title": "Capture o peixe correspondente e entregue para Dana"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Dana",
+          "PlotLineKey": "O vento está muito forte! Estamos encharcando, {Male=irmão;Female=irmã}. Preciso da sua ajuda!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "",
+          "PlotLineKey": "Dana bate os pés com impaciência, suas mãos vazias parecendo puxar algo invisível.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 32,
+              "PlotLineKey": "Eu encontrei o peixe que você estava procurando.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Um peixe novo! um peixe que ninguém nunca viu! Ah, não ouse morrer agora. Não vou deixar você apodrecer...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Dana",
+          "PlotLineKey": "Tio Ronald. Eu preciso encontrar o tio Ronald, ele é o melhor taxidermista que conheço. Ele vai preservar sua beleza para sempre.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "",
+          "PlotLineKey": "Dana sai saltitando alegremente com o peixe agarrado nas mãos.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Dana",
+          "PlotLineKey": "Não, parem. Não me comam. Saiam! Saiam de mim!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Dana",
+          "PlotLineKey": "Por que há tantos? Ah! Minhas pernas... meus braços... vocês não vão me levar também!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "",
+          "PlotLineKey": "Dana balança os braços descontroladamente tentando se esquivar de você, como se estivesse na água.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 53,
+              "PlotLineKey": "Você não se lembra de mim?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Dana",
+          "PlotLineKey": "Ah. {Male=Irmão;Female=Irmã}... como você está...? Eu vi que você estava... eu vi com meus próprios olhos...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 54,
+              "PlotLineKey": "Encontrei o peixe. Devemos voltar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Dana",
+          "PlotLineKey": "Então você conseguiu escapar de todos aqueles peixes. E não só isso, você também encontrou seu peixe favorito!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Dana",
+          "PlotLineKey": "Sim, sim. Agora que temos tudo o que queremos, é hora de voltar para casa e admirar sua beleza juntos.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Dana",
+          "PlotLineKey": "Haha... Haha... você... você vai ser um colecionador muito melhor do que eu jamais serei quando voltarmos... estou tão empolgado por você!",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 78,
+              "PlotLineKey": "Dana, eu encontrei seu {Male=irmão;Female=irmã}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "",
+          "PlotLineKey": "Dana se aproxima do peixe com surpresa e começa a acariciar suas escamas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Ah, {Male=irmão;Female=irmã}! Me desculpa... me desculpa... eu não queria te chutar na água... Eles só gostaram mais do seu sabor...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Dana",
+          "PlotLineKey": "Eu não queria morrer... Você estendeu a mão para me puxar, não foi? Era você ou eu...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 79,
+              "PlotLineKey": "Então {Male=seu irmão;Female=su irmã} já se foi.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Dana",
+          "PlotLineKey": "Eu vi esses peixes primeiro! Você não pode pegá-los de mim! Eu sou o melhor colecionador! Eu sou o único e verdadeiro gênio!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Dana",
+          "PlotLineKey": "Se eu trouxer esses de volta para a Madame Claire, ela vai me deixar entrar no salão dela, né? Ninguém nunca mais vai olhar para nós com desprezo.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Vamos torcer para que ela continue nessa ilusão até voltar à cidade.)",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Pescador Observador",
+          "PlotLineKey": "Você voltou. Eu estive de olho nela, caso ela tenha alguma... ideia maluca de machucar alguém.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Pescador Observador",
+          "PlotLineKey": "Por incrível que pareça, ela tem se controlado. É como se ela realmente estivesse esperando você.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 107,
+              "PlotLineKey": "Sério? Que bom saber.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Dana",
+          "PlotLineKey": "Você finalmente voltou! Agora nunca mais vou passar fome! Você deve estar exausto dessa viagem, eu vou preparar algo para você comer!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "",
+          "PlotLineKey": "Dana pega o peixe e silenciosamente começa a limpá-lo com as próprias mãos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Pescador Observador",
+          "PlotLineKey": "Ela está começando a perder o controle de novo. Mas agora que você voltou, sem ofensa, mas eu vou dar o fora... Boa sorte.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 108,
+              "PlotLineKey": "Espera, você conhece alguma das pessoas de quem ela falou?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Pescador Observador",
+          "PlotLineKey": "Esses tipos chiques de senhor e senhora? Ha! Você acha que eu conheço outros esnobes metidos como esses? Pode tentar perguntar pro Ahab, ele conhece quase todo mundo!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 109,
+              "PlotLineKey": "Entendi. Obrigado.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "",
+          "PlotLineKey": "Dana serve um prato cheio de pedaços de peixe bagunçados. Ela te olha como se estivesse servindo um banquete.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 110,
+              "PlotLineKey": "Que tal irmos primeiro na casa da Madame Claire, Dana?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Dana",
+          "PlotLineKey": "Ah, ela quer nos ver? Bom, o que estamos esperando? Vamos lá!",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Pergunte à Dana sobre os tipos de peixe que ela precisa (Opcional)"
+    },
+    {
+      "Title": "Pergunte à Dana sobre os tipos de peixe que ela precisa (Opcional)"
+    },
+    {
+      "Title": "Pergunte à Dana sobre os tipos de peixe que ela precisa (Opcional)"
+    },
+    {
+      "Title": "Pergunte à Dana sobre os tipos de peixe que ela precisa (Opcional)"
+    }
+  ]
+}

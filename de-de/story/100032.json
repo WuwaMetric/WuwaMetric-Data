@@ -1,52 +1,553 @@
 {
   "Id": 100032,
   "Name": "Wenn das Unbekannte pulst",
-  "Description": "Stay tuned",
-  "MaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "FemaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "AreaIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.png",
-  "QuestId": "",
+  "Description": "Kapitel III Prolog",
+  "MaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "FemaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "AreaIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.webp",
   "ShowQuestList": [
     915700000
   ],
-  "QuestDesc": "",
-  "Unlock": [],
+  "QuestDesc": "Der Tunnel nach Lahai-Roi öffnet sich. Ein Fackelfunke, verborgen in den Tiefen dieser Frostlande, erwartet deine Rückkehr.",
+  "Unlock": [
+    {
+      "Id": 100033,
+      "Name": "Was unter den Frostlanden brennt",
+      "Type": 1
+    }
+  ],
   "Chapters": [
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_26"
+      "Title": "Verlasse Stadt Honami und warte auf die Antwort von der Küstenwächterin."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_4"
+      "Title": "Gehe zum Riss an den Schwarzen Küsten und betritt die Stadt Honami."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_5"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "{PlayerName} … Wie fühlst du dich?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Der Raumtunnel nach Lahai-Roi hat sich stabilisiert. Du kannst aufbrechen, wann immer du so weit bist.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Triff mich im Shashou-Café, sobald du alle notwendigen Vorbereitungen getroffen hast.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "… Ich werde hier auf dich warten.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_13"
+      "Title": "Gehe zum Riss an den Schwarzen Küsten und betritt die Stadt Honami."
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_14"
+      "Title": "Sprich mit der Küstenwächterin."
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_16"
+      "Title": "Sprich mit der Küstenwächterin."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_6"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "{PlayerName}, du bist hier.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2415,
+              "PlotLineKey": "Kann ich jetzt nach Lahai-Roi gehen?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Ja. Dank Namipons Bemühungen konnten die Schwarzen Küsten die relativen Koordinaten von <te href=700030>Lahai-Roi</te> zu Honami bestätigen und einen unidirektionalen Tunnel stabilisieren.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Du kannst aufbrechen, wann immer du möchtest.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "… Was ist?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Das? Chisa hat mir gezeigt, wie man es zubereitet. Ich finde, es schmeckt besser mit mehr Milch und Zucker …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Ich habe gerade eine Tasse gemacht. Möchtest du … probieren?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2416,
+              "PlotLineKey": "… Warum nicht?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 2417,
+              "PlotLineKey": "Ich meinte, dass du besorgt aussiehst.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Mmh … sehr gut.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(Das Aroma ist intensiv … aber es schmeckt überhaupt nicht nach Kaffee.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Machst du dir gerade um irgendwas Sorgen?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "… Ja.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Deine Frequenz schwankt immer noch. Kaum wahrnehmbar zwar, aber … genug, um mich zu beunruhigen.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Was Lahai-Roi betrifft … Der aktuelle <te href=700029>Leerensturm</te> hält länger an als üblich.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Das ist sehr ungewöhnlich, und im Moment können die Schwarzen Küsten kaum etwas darüber sagen, wie es jenseits des Risses aussieht.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2418,
+              "PlotLineKey": "Glaubst du, dass dort irgendwas passiert ist?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Im Gegensatz zu anderen Regionen auf Solaris hat Lahai-Roi kein Hütendes, das ihre Zivilisation leitet. Früher hielt man es für nichts weiter als eine trostlose Frostlandschaft, und erst das <te href=851071>Spacetrek-Kollektiv</te>, eine internationale Forschungsorganisation, hat es entdeckt.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Doch der Threnodianer lauerte schon immer im Schatten dieser Frostlande und verursachte Waveworn-Phänomene wie den Leerensturm.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Leerenstürme zehren so lange an den Frequenzen von Menschen, bis sie verschwinden. Ich vermute, dass dein Frequenzverlust mit diesem ungewöhnlichen Sturmzyklus zusammenhängt.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Das Spacetrek-Kollektiv ist Vorreiter in der Forschung zur Frequenzstabilisierung. Sie werden dich gründlich untersuchen und behandeln.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Die Ursache des Problems und seine Lösung … können also nur dort gefunden werden.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Ja. Der Weg nach Lahai-Roi ist frei. Es ist Zeit für dich, zurückzukehren.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2419,
+              "PlotLineKey": "Das sind …",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Unterlagen für die Aufnahme in die <te href=700031>Sternenfackel-Akademie</te>. Um Zugang zu Lahai-Roi zu erhalten, brauchst du eine Sonderfreigabe. Deshalb haben die Schwarzen Küsten dafür gesorgt, dass du als „{Male=Student;Female=Studentin}“ einreisen kannst.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Dieser Zulassungsbescheid gehörte deinem früheren Ich. Er ist immer noch gültig und gewährt dir Zugang. Bitte pass gut darauf auf.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2420,
+              "PlotLineKey": "Danke, dass du das alles vorbereitet hast.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Das Thema dieser Reise ist also „Zurück zur Schule“, hm?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Wenn du erst mal in Lahai-Roi bist, werde ich dich nicht mehr kontaktieren können, aber ich werde wie immer hier sein und auf deine Rückkehr und deine neuen Geschichten warten.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2421,
+              "PlotLineKey": "Mach dir keine Sorgen. Alles wird gut.",
+              "PlayVoice": false,
+              "JumpToId": 24
+            },
+            {
+              "TextId": 2422,
+              "PlotLineKey": "Vielleicht finde ich einen Weg, mich zu dir zurückzuteleportieren.",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Ja … Pass auf dich auf.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Hmm …? Das wäre schön.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Entschuldige bitte. Ich bin spät dran …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "… Es ist Zeit aufzubrechen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 36,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Die Küstenwächterin berichtet dir von Lahai-Roi. In dieser Region gibt es kein Hütendes, das die Zivilisation leitet, und dein Frequenzverlust könnte mit einem vom Threnodianer verursachten Waveworn-Phänomen namens „Leerensturm“ zusammenhängen. Sie erklärt dir, dass das Spacetrek-Kollektiv weltweit führend auf dem Gebiet der Forschung zur Frequenzstabilisierung ist und du dort vielleicht eine Lösung für dein Problem finden könntest. Bevor du gehst, überreicht sie dir einen Zulassungsbescheid. Dieses Mal wirst du als {Male=Student;Female=Studentin} der Sternenfackel-Akademie auftreten.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_9"
+      "Title": "Folge der Küstenwächterin zum räumlichen Tunnel."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_27"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Ach du meine Güte … Endlich ist es so weit.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Die Koordinaten sind kalibriert. Damit ist eine sanfte Landung garantiert!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Der Tunnel ist stabil … aber nur breit genug für eine Person.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Verstehe. Dann lass mich bitte zuerst gehen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Namipon, Küstenwächterin … danke. Danke, dass ihr euch in dieser Zeit um mich gekümmert habt.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Ach, mach nicht so ein ernstes Gesicht! Du kannst uns in den Ferien besuchen kommen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Chisa",
+          "PlotLineKey": "… Na gut. Ich verspreche, dass ich euch ganz oft besuchen werde.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Also dann, {PlayerName}, wir sehen uns an der Akademie!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2462,
+              "PlotLineKey": "Bis dann.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "Der Tunnel ist stabil. Sie wird sicher ankommen.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2463,
+              "PlotLineKey": "Ich bin auch bereit.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "… Ich sehe, du bist bestens vorbereitet.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Die Küstenwächterin",
+          "PlotLineKey": "{PlayerName} … gute Reise.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Also gut. Zeit zu gehen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 15,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Der Raumtunnel nach Lahai-Roi kann immer nur von einer Person gleichzeitig passiert werden. Nachdem Chisa sich bei Namipon und der Küstenwächterin bedankt hat, geht sie als Erste durch. Auch du verabschiedest dich von der Küstenwächterin und betrittst unter ihrem wachsamen Blick den Tunnel.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_10"
+      "Title": "Nächste Station: Lahai-Roi"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_11"
+      "Title": "Entkomme dem Leerenwurm."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_16"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "???",
+          "PlotLineKey": "Wir brauchen einen Ort, wo wir das Gelände für uns nutzen können!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Wie wäre es mit dort drüben?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "???",
+          "PlotLineKey": "Hah, kein Problem! Überlass das mir.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "???",
+          "PlotLineKey": "Perfekt! Los jetzt!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "???",
+          "PlotLineKey": "Puh … Sicher und wohlbehalten!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Ist das Gebäude da drüben …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "???",
+          "PlotLineKey": "Hm? Oh, das ist unser Ziel, die Sternenfackel-Akademie. Ziemlich beeindruckend, hm?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Sie … übertrifft alle meine Erwartungen.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Ich hab mich noch gar nicht vorgestellt. Ich bin übrigens Lynae.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Ich hab deinen Zulassungsbescheid gesehen … du bist also im ersten Semester? Wie heißt du?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2511,
+              "PlotLineKey": "{PlayerName}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Oh okay, {PlayerName} … Werde ich mir merken.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Es ist noch nicht ganz sicher hier. Lass uns weitergehen, während wir reden.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 14,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Während du von einem Leerenwurm verfolgt wirst, taucht plötzlich ein blondes Mädchen auf. Gemeinsam bringt ihr ein paar Felsen zum Einsturz, um die Kreatur aufzuhalten und zu entkommen. <br>Dein Motorrad rast aus der Höhle hinaus in die weite, offene Landschaft von Lahai-Roi. Das Mädchen stellt sich dir als Lynae vor, und gemeinsam macht ihr euch auf den Weg zur Sternenfackel-Akademie.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Nächste Station: Lahai-Roi"
     }
   ]
 }

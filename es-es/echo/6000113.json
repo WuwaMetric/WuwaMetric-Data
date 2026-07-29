@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1LinrenMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33021_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_33021_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_33021_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33021_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_33021_UI.T_IconMonsterHead732_33021_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_33021_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_33021_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -70,7 +71,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 25,
-    "DescriptionEx": "Se transforma en Kelpie e inflige un 405.00% de Daño Gelio a los enemigos cercanos.<br>Cuando está equipado en la primera ranura, la Bonif. de Daño Gelio del portador aumenta un 12.00% y la Bonif. de Daño Aero un 12.00%. Al salir del campo lanzando la Habilidad Outro, invoca a Pesadilla: Kelpie, que inflige un 405.00% de Daño Aero a los enemigos.<br>REU: 25 s",
+    "DescriptionEx": "Transfórmate en Kelpie e inflige un 405.00% de Daño Gelio a los enemigos cercanos.<br>Cuando está equipado en la primera ranura, la Bonif. de Daño Gelio del portador aumenta un 12.00% y la Bonif. de Daño Aero un 12.00%. Al salir del campo lanzando la Habilidad Outro, invoca a Pesadilla: Kelpie, que inflige un 405.00% de Daño Aero a los enemigos.<br>REU: 25 s",
     "SimplyDescription": "Se transforma en Kelpie e inflige Daño Gelio a los enemigos cercanos.\nCuando está equipado en la primera ranura, el Daño Gelio y Aero del portador aumenta. Al salir del campo lanzando la Habilidad Outro, invoca a Pesadilla: Kelpie, que inflige Daño Aero a los enemigos.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
@@ -121,15 +122,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_33021_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_33021_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_33021_UI.T_MstSkil_33021_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28002701,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          2.81
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28002702,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          2.81
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -149,8 +212,10 @@
         "FetterGroupName": "Ráfagas de viento",
         "AccessId": 202021,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 16,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindError.T_IconElementAttriWindError"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindError.T_IconElementAttriWindError",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindError.T_IconElementAttri128_WindError"
       },
       "Fetter": {
         "Id": 16,
@@ -187,8 +252,10 @@
         "FetterGroupName": "Peregrinaje al viento",
         "AccessId": 202022,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 17,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindErrorA.T_IconElementAttriWindErrorA"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindErrorA.T_IconElementAttriWindErrorA",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindErrorA.T_IconElementAttri128_WindErrorA"
       },
       "Fetter": {
         "Id": 17,
@@ -221,6 +288,10 @@
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Peregrinaje al viento": {
@@ -231,6 +302,10 @@
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

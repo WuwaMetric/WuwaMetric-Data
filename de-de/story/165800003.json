@@ -1,0 +1,302 @@
+{
+  "Id": 165800003,
+  "Name": "Testbericht zum Energiepräparat",
+  "Description": "Während die Studenten aus vollem Herzen die Feierlichkeiten genießen, haben die Dozenten der Akademie alle Hände voll zu tun, um alles am Laufen zu halten. Obwohl Mornye bereits in dreizehn verschiedenen Projekten involviert ist, findet sie ein paar Sekunden Freizeit, um dir zu schreiben und nach dir zu fragen.<br>Um dich bei ihr zu bedanken und der vielbeschäftigten Mornye zumindest ein paar ruhige Augenblicke zu schenken, bringst du ihr die Speise, die sie sich gewünscht hat.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800003,
+  "ShowQuestList": [],
+  "QuestDesc": "Eine neue Geschmacksrichtung für Energiepräparate … Die ersten Rückmeldungen entsprechen dem Erwartungshorizont des Versuchsteams.",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 166
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Geh zu Mornyes Schreibtisch im Agrarflügel."
+    },
+    {
+      "Title": "Finde Superkubisches Energiepräparat."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Superkubisches Energiepräparat: Probepackungen.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Das muss das Nahrungsergänzungsmittel mit der neuen Geschmacksrichtung sein, das Mornye erwähnt hat.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 43,
+              "PlotLineKey": "Mitnehmen",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Aber warum ist ein Querschnitt eines Fisches auf der Verpackung abgebildet?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "… Egal. Ich nehme zwei Packungen mit, wie sie es sich gewünscht hat.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sprich mit Mornye."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Hier, dein „Superkubisches Energiepräparat“.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Danke.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Mornye leert die erste Packung in einem Zug, zögert aber dann bei der zweiten.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Mornye",
+          "PlotLineKey": "… Hast du Hunger?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 73,
+              "PlotLineKey": "Ja.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 74,
+              "PlotLineKey": "Noch nicht.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Wunderbar. Möchtest du eins probieren?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 6,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Verstehe …",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Du kannst die Nahrungsergänzungsmittel aber ruhig auch zwischen den Mahlzeiten nehmen.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Der Agrarflügel hat dieses Produkt entwickelt. Als Stammkundin wurde ich wurde ich zu seinen Nährwertbestandteilen konsultiert.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Es weist ein komplexeres Geschmacksprofil auf, steigert die Stoffwechseleffizienz und enthält Verbindungen, die die kognitiven Fähigkeiten verbessern. Damit eignet es sich ideal, um Müdigkeit entgegenzuwirken.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Die Geschmacksrichtung heißt „Dämmerungshonigtopf-Skeleflosser“. Soll ich dir die Packung aufmachen?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 75,
+              "PlotLineKey": "NEIN, DANKE!!",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 76,
+              "PlotLineKey": "Gern.",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Ähm, magst du die nicht?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Macht nichts. Falls du dir später eine bestimmte Geschmacksrichtung wünschst, sag einfach Bescheid. Ich werde mein Bestes tun, sie zu kreieren.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Du trinkst das Nahrungsergänzungsmittel. Die leicht schillernde, bernsteinfarbene Flüssigkeit gleitet deine Kehle hinunter.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Du schmeckst eine rauchige Süße, bevor ein roher, fischiger Geschmack deinen Mund überflutet. Instinktiv versuchst du zu kauen, aber die kühle Flüssigkeit ist bereits verschwunden. Nur das ausgeprägte Aroma von Skeleflosser bleibt in deinem Mund zurück.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "… Es schmeckt überraschend gut.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Wie schmeckt es dir?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Hm, am Anfang schmeckt es süß, wie Dämmerungshonigtopf. Dann kommt der unverkennbare rauchige und fischige Geschmack von Skeleflosser dazu. Es ist auf jeden Fall einzigartig.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Da bin ich aber froh …!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Entschuldige, dass ich so aus dem Häuschen war … Wenn es dir schmeckt, kann ich dir eine Kiste reservieren, sobald die Entwicklung abgeschlossen ist.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 20,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Ich danke dir für deine Meinung. Jetzt, wo ich neue Energie getankt habe, fühle ich mich wieder viel klarer im Kopf.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Und … viel entspannter. Jetzt sollte ich wieder produktiver arbeiten können.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 77,
+              "PlotLineKey": "Wie schön.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Dann mache ich mich wieder an die Arbeit.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Jetzt sollte ich auch endlich mit meiner Blaupause für den Sylphen weiterkommen …",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 78,
+              "PlotLineKey": "Sylphen?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 79,
+              "PlotLineKey": "Ist das ein Projektname, so wie Helios?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Ach, weißt du … Das erkläre ich dir, wenn das Projekt ein bisschen weiter fortgeschritten ist.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 25,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Bis zum nächsten Mal.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Lies Mornyes Nachricht."
+    }
+  ]
+}

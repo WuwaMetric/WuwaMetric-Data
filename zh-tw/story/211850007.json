@@ -1,0 +1,1826 @@
+{
+  "Id": 211850007,
+  "Name": "拂光擱淺的舊訊",
+  "Description": "虛質科學部的雷納托被困在懸崖邊的大樹上無法脫身，正焦急等待救援……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850007,
+  "ShowQuestList": [],
+  "QuestDesc": "虛質科學部的雷納托被困在懸崖邊的大樹上無法脫身，正焦急等待救援……",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100040,
+      "PreQuestName": "昨夜群星"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "查看奇怪的飛訊"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "顯然發訊人希望和救援隊通訊，飛訊卻不幸傳向了錯誤的終端……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "無法排除垂餌誘虎的可能，但如果情況屬實，這位「雷納托」正處於險地。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "也許他真的需要幫助……不如過去看看。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "拜訪第一位可能的受害人"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你好帕米女士，我叫雷納托，這是我的搭檔{PlayerName}同學，我之前聯繫過你！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "帕米",
+          "PlotLineKey": "雷納托……我有印象，你要找我聊那條「捕撈」回來的項鍊，用來完成課題作業對吧……你都想知道些什麼？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "沒錯！請問您為什麼要尋回這條項鍊？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "帕米",
+          "PlotLineKey": "項鍊……是我姐姐的遺物，她曾說過要留給小帕帕尼……現在我是這孩子的監護人，我希望她能得到母親的這份禮物。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "啊……遺物……請您節哀。我、我的下一個問題是您支付了多少捕撈費？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "帕米",
+          "PlotLineKey": "哦，那可真不是一筆小數目，16000貝幣，算算能買幾百條一樣的項鍊了，不過對我和帕帕尼來說……只有這條是最特殊的。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "雷納托",
+          "PlotLineKey": "好的，我記下了，還有最後一個問題，能請您回憶起捕撈團隊交付項鍊的場景嗎，地點、對方樣貌這些……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "帕米",
+          "PlotLineKey": "……你問的這些問題……真是為了完成作業嗎？……那條項鍊不對？還是交易有問題？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我們、研究……課題……嗎……{PlayerName}你怎麼說？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 448,
+              "PlotLineKey": "項鍊有可能是假的。",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 449,
+              "PlotLineKey": "我們在調查捕撈業務不當得利。",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "項鍊的確有可能是假的，我們還在調查，如果情況屬實，會給你們一個交代。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "帕米",
+          "PlotLineKey": "假的……這樣就對了，聽到你這麼說我一點都不意外……甚至還有點奇怪的安心。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "捕撈團隊的服務價格不合理，我們正在調查。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "帕米",
+          "PlotLineKey": "就算你這樣講……項鍊也……其實就算你們說它是假的我也不意外……「花錢就能找回磁暴吞噬的失物」，這麼碰運氣的事，做不到才正常。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 14,
+          "Speaker": "帕米",
+          "PlotLineKey": "你剛才的問題……交易地點就在封存地，離這不遠，樣貌……是一位臉色蒼白的羅伊族女學生，手臂上有刻痕，我只記得這些。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "帕米",
+          "PlotLineKey": "那個……服務費還能追回來嗎？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "雷納托",
+          "PlotLineKey": "可以的！{PlayerName}有非常豐富的調查經驗，我們一定會把真相查個水落石出，為大家追回贓款！不過……我們能先看看項鍊嗎？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "帕米",
+          "PlotLineKey": "項鍊帕帕尼正戴著呢，她在那邊研究隧者元件……那個……請你們見面時不要提起對項鍊的懷疑好嗎？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "帕米",
+          "PlotLineKey": "她這些天心情不錯，小孩子嘛……很好騙，以為項鍊在就像父母陪在身邊，我不想她這麼快失望……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "雷納托",
+          "PlotLineKey": "請放心，我保證不會再說漏嘴了！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "（可選）對話雷納托"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "準備好了嗎{PlayerName}同學？我們動身吧。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 97,
+              "PlotLineKey": "你之前為什麼在樹上？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "啊、這、哈哈……上次接頭交易的地點就在附近，我想找個合適的位置安裝錄影設備，之後好收集證據。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "結果爬上去之後根本不知道該怎麼下來，只能找人救援。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "第一個受害人應該在封存地附近，我們出發吧。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "解救雷納托"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "終於下來了！謝謝同學，你這摩托車技巧真酷啊，都快趕上虛誕蟲騎士了！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 417,
+              "PlotLineKey": "我就是虛誕蟲騎士。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "蛤？！虛誕蟲騎士？讓我看看……黑髮金瞳、迅馳如電、人車合一……好像是真的欸！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "那豈不是說現在站在我面前的就是傳說中的瑝瓏貴客、拉古那桂冠、七丘角鬥賽冠軍、黑色閃電、最強新生、星炬學院第九大不可思議！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "沒想到你加入了救援隊！我這回可算是找對人了！不過……我這單保密需求比較高，沒問題的吧？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 418,
+              "PlotLineKey": "……果然又變長了。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 419,
+              "PlotLineKey": "我不是救援隊成員。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 420,
+              "PlotLineKey": "為什麼要保密？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "我不是你要找的救援隊成員，只是怕學生出意外，收到飛訊過來確認。你在做什麼？為什麼一直強調保密？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "雷納托",
+          "PlotLineKey": "蛤？！傳錯了？難道我記錯聯絡方式了……抱歉給你添麻煩了，不過還是非常謝謝你願意來救我！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "雷納托",
+          "PlotLineKey": "至於希望保密的原因……嘿嘿，其實我最近在做秘密調查，但這種事又不能用來跟導師和考察隊長請假……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你懂的，翹班嘛，肯定知道的人越少越好……但你問了，我也不想對救命恩人說謊，嘿嘿。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "雷納托",
+          "PlotLineKey": "而且……我對大佬你有事相求啊，我在調查的這件事真的非常需要你幫忙！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 421,
+              "PlotLineKey": "你在調查什麼？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我懷疑黯原有一個打著尋回「磁暴遺失物」名頭製假販假、從磁暴遇難者親友手中騙錢的騙子！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 422,
+              "PlotLineKey": "磁暴遺失物？",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 423,
+              "PlotLineKey": "騙子？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "雷納托",
+          "PlotLineKey": "「磁暴遺失物」是指那些被磁暴吞噬、最近又在黯原被發現的東西……包裹、物資、大型器材，當然……也包括遇難者隨身攜帶的物品。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我在論壇上見到一個自稱「捕撈者」的人發文承接尋回服務，但她給我的竟然是個贗品！20000貝幣！就收到一個拙劣的假貨！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我發飛訊質問，居然還被封鎖了！這口氣我怎麼吞得下！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "雷納托",
+          "PlotLineKey": "驚奇現象同好會的成員都說大佬你是個調查高手……既然今天你我有緣千里來相救，能否就請你和我聯手抓出這個黑心騙子！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 424,
+              "PlotLineKey": "你如何確定收到了贗品。",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 425,
+              "PlotLineKey": "我願意幫你完成調查。",
+              "PlayVoice": false,
+              "JumpToId": 19
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我導師一直在研究「虛質磁暴流向、頻率復原、遺失物定位」方面的課題，最近他給我們布置了一項實踐作業……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "雷納托",
+          "PlotLineKey": "要求依照歷年磁暴數據和黯原勘探數據，尋回他過去特意投放在磁暴區的定位浮標，用以完善定位算法。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我覺得這項作業有點無聊、缺乏創造性，又剛好刷到帖子，一時鬼迷心竅就……結果最後拿到的浮標，沒一個編碼對得上。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 426,
+              "PlotLineKey": "你的做法違背了學術誠信原則。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 427,
+              "PlotLineKey": "這也算自食其果……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "雷納托",
+          "PlotLineKey": "這……的確是我做得不對，我願意獨立完成實踐作業，接受因此得到的所有處置，但這個騙子也別想好過！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 428,
+              "PlotLineKey": "我會幫你完成調查。",
+              "PlayVoice": false,
+              "JumpToId": 19
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "雷納托",
+          "PlotLineKey": "太感謝了！調查費用我一定足額轉到你帳戶！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "雷納托",
+          "PlotLineKey": "說來慚愧，之前線下交易時我心虛得厲害，根本沒怎麼觀察接頭人……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "雷納托",
+          "PlotLineKey": "這些天我又在論壇上收集到了幾個疑似受害人的資訊，我打算找他們聊聊，把這個騙子揪出來！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "經過一番折騰，你來到雷納托被困住的樹幹上，救下這個牙齒打顫、幾乎說不出話的可憐傢伙……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "前往飛訊上的地點"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "救……救命……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "有人嗎……幫幫我……我下不去……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "這麼要命的時候……頻錄裝置還壞了……嗚嗚嗚……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "去找帕帕尼"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "呼，{Male=哥哥們;Female=哥哥姐姐}來幫帕帕尼打破大冰塊囉，歡迎歡迎！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我們不是……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "別急別急，{Male=哥哥們;Female=哥哥姐姐}要帕帕尼幫忙，帕帕尼不會拒絕~",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "不過帕帕尼和自己約定，必須要弄清楚冰塊裡有什麼，再去做其他事……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "只是帕帕尼還沒想到辦法，好心的{Male=哥哥們;Female=哥哥姐姐}閃亮登場，一定不忍心看可愛的小朋友失望吧！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "所以，你們就是來幫帕帕尼打碎冰塊的囉~",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你這小孩……好吧，不過這種事我也不擅長，{PlayerName}同學，得靠你了。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "使用「聲骸顯像」，擊碎冰塊"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "哇！是奇藏！{Male=大哥哥;Female=大姐姐}快打開！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "與帕帕尼對話"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "{Male=哥哥;Female=姐姐}太厲害了！秘日六席、媽媽、爸爸、西格莉卡姐姐……你是我見過第十聰明的人！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "{Male=哥哥;Female=姐姐}需要我做什麼？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我們想看看你的項鍊！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "項鍊？這種項鍊很多羅伊人都有，沒什麼特殊的呀……難道說……你們也知道這條項鍊不是我媽媽的？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 126,
+              "PlotLineKey": "你早就知道？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "當然啦，帕米小姨說這條項鍊是媽媽的遺物，怎麼可能呢，媽媽早就把項鍊給我啦。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "她那次出發前……把項鍊留給我，說是生日禮物。小姨不知道這件事，我後來也一直沒戴過，所以她才弄錯了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "唉，大人有時候也迷迷糊糊的，不知道小姨為什麼覺得這條項鍊屬於我媽媽。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "雷納托",
+          "PlotLineKey": "啊？你知道不是母親的遺、一條項鍊，為什麼收到後這麼開心？還一直……那條真的你都不戴！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "哥哥你怎麼也迷糊！我之前看到媽媽留下的項鍊會覺得難過，不拿出來戴多正常呀！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "現在收到小姨的禮物開開心心戴上，也沒哪裡不對呀！媽媽的項鍊，小姨的項鍊，帕帕尼都非常非常喜歡！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "不過你們別告訴帕米小姨哦，這是我們之間的秘密！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "雷納托",
+          "PlotLineKey": "為……為什麼？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "唉，哥哥你……當然因為現在她不知道我知道才開心，要是她知道我知道了就沒這麼開心了呀。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "雷納托",
+          "PlotLineKey": "……我要被你繞暈了……不過就按你說的當作秘密好了……我和{PlayerName}都會對帕米小姐守口如瓶。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "帕帕尼",
+          "PlotLineKey": "謝謝{Male=哥哥們;Female=哥哥姐姐}！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "帕帕尼衝你們甜甜一笑，蹦蹦跳跳地跑開。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "雷納托",
+          "PlotLineKey": "雖然帕米和帕帕尼各有「秘密」……但假項鍊好像讓她們更幸福了……這和我想的不一樣。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 127,
+              "PlotLineKey": "創造幸福的不是贗品。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 128,
+              "PlotLineKey": "帕米被騙了16000貝幣。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "創造幸福的不是贗品，而是她們彼此的心意，而且帕米被騙了16000貝幣，這份禮物過分昂貴了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你說得對！創造幸福、彼此陪伴的是帕米和帕帕尼，製假販假的人可沒有做善事的覺悟！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 129,
+              "PlotLineKey": "接下來怎麼做？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "雷納托",
+          "PlotLineKey": "按照帕米的描述，她見到了一位女性羅伊學生……臉色蒼白……這應該也是我當時見到的接頭人……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "雷納托",
+          "PlotLineKey": "線索還不夠，我們去找下一位受害人吧，他正在寂靜斷崖檢測野外探測設備，我們約在那碰頭。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "拜訪第二位可能的受害人"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "……見面時間就是現在，沒有人……也不回覆留言，難道有事耽擱了？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "{PlayerName}同學，我們直接去探測設備附近找他吧。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "尋找校工"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "{PlayerName}！前面，那有個校工。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "與校工對話"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "受傷的校工",
+          "PlotLineKey": "咳、咳，有失控的隧群，前面很危險，普通學生不要靠近。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 135,
+              "PlotLineKey": "我可以幫忙。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "對的對的，{PlayerName}可是虛誕蟲騎士，收拾幾隻隧群輕輕鬆鬆，我也能幫點小忙！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你知道喬斯在哪嗎？我們約好了見面聊，他……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "喬斯",
+          "PlotLineKey": "我就是喬斯……你是雷納托？你們能幫忙真是太好了！說不定能搶救下這批探測設備！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "沒問題，保護實驗設備是每個星炬人的義務！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "前往檢修點"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "喬斯大哥，你找回的失物可以給我看看嗎？我們需要分析磁暴和自然條件對遺失物的磨損……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "喬斯",
+          "PlotLineKey": "沒問題，你小心點就行，是一塊懷……我的懷錶呢？？？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "喬斯",
+          "PlotLineKey": "檢修點……在檢修點裡……那些隧群！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "喬斯",
+          "PlotLineKey": "不……依米娜……我不會再把你弄丟了！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "喬斯大哥！你、你別激動，懷錶我們幫你一起找。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "擊敗失控的隧群"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "{PlayerName}小心！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "喬斯",
+          "PlotLineKey": "誰都不可以……搶走依米娜！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "安撫喬斯"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "喬斯",
+          "PlotLineKey": "依米娜……對不起……把你留在這裡……對不起對不起對不起……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "喬斯臉色漲紅，對著一塊破舊懷錶重複道歉……彷彿周遭發生的一切戰鬥和破壞都與他無關。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "幾分鐘後，喬斯彷彿重新找回了和世界的聯繫……但依然死死握著懷錶。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 155,
+              "PlotLineKey": "能講講懷錶的故事嗎？",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 156,
+              "PlotLineKey": "你剛才的樣子……",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 157,
+              "PlotLineKey": "可以給我們看看懷錶嗎？",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "喬斯大哥……要不……你先給我們講講這塊懷錶的故事？依米娜……是懷錶的主人嗎？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "喬斯",
+          "PlotLineKey": "很常見的故事……冰原上的科考點，年輕校工和考察隊員互生好感……直到一次科考……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "喬斯",
+          "PlotLineKey": "他們說她偏離路線才會遇到磁暴……呵，她是最嚴謹認真的性格……怎麼會偏離路線……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "喬斯",
+          "PlotLineKey": "是我……我告訴她回來後有驚喜，但暴風雪拖延了行程……她換那條路……是為了回去見我……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "喬斯",
+          "PlotLineKey": "除了一盤磁帶，什麼都、沒有了……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "雷納托",
+          "PlotLineKey": "但現在你多了一塊懷錶。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 10,
+          "Speaker": "雷納托",
+          "PlotLineKey": "喬斯大哥……你剛才的樣子……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "喬斯",
+          "PlotLineKey": "延長哀傷障礙，依米娜出事後醫療科的診斷結果……不過最近很少發作了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "喬斯",
+          "PlotLineKey": "找回這塊懷錶後改善很明顯……這不是都結束休假回來上班了。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 13,
+          "Speaker": "喬斯",
+          "PlotLineKey": "對，懷錶……抱歉，我剛剛忘記了這件事，你要看懷錶的磨損程度對吧……給你，拿著，沒事，小心些就行。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "雷納托",
+          "PlotLineKey": "喬斯大哥……你還記得給你這塊表的人長什麼樣嗎？是不是一個羅伊女學生？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "喬斯",
+          "PlotLineKey": "女學生？不是的，是個中年男性，很壯實，看衣服是校工，不過我不認識他。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "雷納托",
+          "PlotLineKey": "男性……難道不止一個人……請問在交易過程中還發生過什麼讓你在意的事嗎？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "喬斯",
+          "PlotLineKey": "交易過程倒很正常，一手交錢一手交貨而已。非要說有什麼特殊……就是莫名其妙的口令吧。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "喬斯",
+          "PlotLineKey": "「7195，一隻蒼隼」「5535，三隻鼴雀」……說服務火爆限量提供，要有這個內推口令才能下單。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "雷納托",
+          "PlotLineKey": "內推口令……謝謝喬斯大哥，你提供的資訊非常有價值！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "和雷納托談談喬斯的事"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "你剛剛只向喬斯詢問了交易過程……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "……對，我不想引起喬斯大哥的懷疑……如果懷錶是假的，他一定接受不了。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 172,
+              "PlotLineKey": "所以那塊懷錶……",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 173,
+              "PlotLineKey": "接下來要做什麼？",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "應該是假的，裡面的小螢幕完全損毀，但表蓋內側的磨損並不嚴重……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "無論是虛質磁暴還是自然磨損，都不會繞開金屬表蓋，刻意針對螢幕吧。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我猜如果拆開看，晶片和記憶體都會有問題，總之就是……看不了依米娜的照片，巧合……機率太低了。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 174,
+              "PlotLineKey": "你看起來有些沮喪。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "雷納托",
+          "PlotLineKey": "真敏銳啊，{PlayerName}同學。我就是覺得……像喬斯大哥這樣，如果必須寄情於物才能紓解哀傷……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "雷納托",
+          "PlotLineKey": "那麼找不到「真品」時……能得到一個「寄託」，即使是虛假的，會不會也好過兩手空空……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我絕對不是支持這些人的做法，而且他們的收費還那麼高……但就是忍不住想……如果真的什麼都沒有，喬斯大哥怎麼辦呢。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "希望不該從謊言中生長，況且你所掌握的知識，本就更適合驅散虛質磁暴留下的哀傷。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 10
+        },
+        {
+          "Id": 10,
+          "Speaker": "雷納托",
+          "PlotLineKey": "……我現在有個計劃……這群「捕撈者」藏頭露尾、行蹤不定，我們大概沒辦法挖掘出更多資訊了……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我們已經知道了喬斯大哥的口令，與其繼續調查，不如主動出擊……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 175,
+              "PlotLineKey": "你想要讓我「引蛇出洞」？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "雷納托",
+          "PlotLineKey": "就是這樣！{PlayerName}，你一定是世界上最懂我的人！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我們的計劃非常簡單，一共分為四步，假裝下單、當面交易、跟蹤到窩點、最後一網打盡！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "雷納托",
+          "PlotLineKey": "暗號……就用「7195，一隻蒼隼」好了。至於遺失物……不如說定位浮標！這個他們做過，應該能快點交貨……其他的就交給你發揮了！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "按照約定時間前往接頭地點"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "接頭人",
+          "PlotLineKey": "你要的東西，錢帶來了嗎？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 368,
+              "PlotLineKey": "（給錢）",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "接頭人",
+          "PlotLineKey": "收到……逝去不可逆轉，不必徒增悲傷，承蒙惠顧。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "接頭人用怪異低啞的聲音安慰著你，似乎想要分享一份遺憾和哀傷<br>雷納托在接頭人走遠後出現，他身體緊繃，眼底燃燒著怒火。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "他們居然還要說這種惺惺作態的話……簡直在我胃裡塞了一罐「裂了就跑」！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 369,
+              "PlotLineKey": "他們很快就會得到懲罰。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 370,
+              "PlotLineKey": "我們該跟上去了。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "跟上流民"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "沒錯，就是這邊，繼續跟上他！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "向「捕撈者」傳送飛訊"
+    },
+    {
+      "Title": "等待一天後的接頭時間"
+    },
+    {
+      "Title": "追蹤流民到窩點"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "男性流民",
+          "PlotLineKey": "唷，你回來了，這次的「魚」怎麼樣，有機會養肥嗎？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "接頭人",
+          "PlotLineKey": "一個學生，應該只是為了應付作業，聽到我的悼詞毫無觸動。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "男性流民",
+          "PlotLineKey": "那就不用長期維護了，還是和喬斯這種被悲傷沖昏了頭的「魚」打交道賺得才多。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "女性流民",
+          "PlotLineKey": "哈哈，他絕對是游速最慢的「魚」，一塊隨便做舊的大路貨就能換到三萬貝幣！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "他們居然還敢這麼囂張、這麼輕蔑地談論喬斯大哥……黑心肝！毫無底線！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "雷納托",
+          "PlotLineKey": "{PlayerName}，我們上！打滅他們的氣焰！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "擊敗流民"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "{PlayerName}，把他們打趴下！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "現在誰是「魚」？誰游速慢！說啊，笑啊，你們怎麼不笑了？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "男性流民",
+          "PlotLineKey": "點子扎手，技不如人，我們認栽。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "把你們用的終端交出來！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "流民們",
+          "PlotLineKey": "……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "流民們緘口不言，雷納托一番搜索未有發現。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "雷納托",
+          "PlotLineKey": "不說是吧……這麼大個地方，我不信找不出來！{PlayerName}同學，我們……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "雷納托以眼神向你發問，看來他還沒準備以更酷烈的手段逼問流民。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（使用「感知」能力應該可以做到。）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "交給我吧。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "檢查終端"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "{PlayerName}……嗚哇……這個孩子太可憐了……我想見他一面，吸溜——",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "但我沒有傑卡莫的彈弓……我見到他能做什麼哇……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 479,
+              "PlotLineKey": "一個善意的謊言。",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 480,
+              "PlotLineKey": "一個真實的希望。",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "這裡有足夠的材料，你可以按照他的描述做一把彈弓。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "善意的謊言……我明白了，就像喬斯大哥那樣！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "去告訴他不用繼續為了找回彈弓而攢貝幣，而且……即使現在不行，你至少可以努力為他找到那把彈弓。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你說過希望不該從謊言中生長……而我所學的一切……可以驅散被磁暴掠奪的悲傷。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我明白了……我們這就去見莫傑洛！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "確實藏得很深啊……我看看帳戶餘額和流水……還好還好，沒花多少，不用補太多。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "這下可以把大家被騙的錢都退回去了！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "欸……這是什麼？還有人寫信下單……這方法也太傳統了。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "前往和莫傑洛約定的地點"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "流民們被迫提供了仿作指導，雷納托順利做出一把彈弓。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你好莫傑洛，我是……捕撈者雷納托，這位是我的朋友{PlayerName}，我們帶來了一把彈弓。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "莫傑洛",
+          "PlotLineKey": "傑卡莫的彈弓！謝謝你們！我現在有140個貝幣了，都給您！還有石頭和螺算石母，您全都可以帶走！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "呃……這是免費捕撈服務，以後都不會再收錢了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "莫傑洛",
+          "PlotLineKey": "真的嗎？傑卡莫的其他東西能找到嗎？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "……可以找到……我會努力捕撈回那些消失在磁暴中的遺失物……但、的確還需要一段時間。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "莫傑洛",
+          "PlotLineKey": "我可以等！{Male=哥哥們;Female=哥哥姐姐}在做一件了不起的事，了不起的事都很難，解開難題要花費更多時間，我知道！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "雷納托",
+          "PlotLineKey": "沒錯……這件事對我來說還有些難，但我會去做，這是我們的約定。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "前往和莫傑洛約定的地點"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你好莫傑洛，我是……捕撈者雷納托，這位是我的朋友{PlayerName}，抱歉……我還沒找到傑卡莫的彈弓。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "莫傑洛",
+          "PlotLineKey": "是貝幣不夠嗎？我現在有140個貝幣了，都給您！還有石頭和螺算石母，您全都可以帶走！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "不，不是，以後捕撈服務全部免費……只是，傑卡莫的彈弓，我需要更多時間。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "莫傑洛",
+          "PlotLineKey": "更多時間……我明白了，{Male=哥哥們;Female=哥哥姐姐}在做一件了不起的事，了不起的事都很難，解開難題要花費更多時間，是這樣對吧？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "這的確是一道難題，但我會努力找到更多答案，我們一言為定！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "雷納托",
+          "PlotLineKey": "今天總算是結束了……{PlayerName}，我剛剛表現得怎麼樣？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 648,
+              "PlotLineKey": "還不錯，沒露出破綻。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 649,
+              "PlotLineKey": "很棒，莫傑洛完全相信你。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "哈哈，謝謝，不只為了這句話，今天這些事，幸虧有你才搞得定，回學院我一定請你吃頓大餐！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "不過……嗯……我有些關於未來的打算，還想問問你的看法。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 650,
+              "PlotLineKey": "準備找導師承認錯誤了嗎？",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 651,
+              "PlotLineKey": "你剛剛和莫傑洛說的「免費捕撈」。",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "哈，我不是想說這個……不過的確，我會和老師聊聊，畢竟……我沒有時刻遵守學術誠信原則，應該為此付出代價。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "是那個捕撈團隊的帳號……我想繼續做下去，當前，就像和莫傑洛說的一樣，完全做免費捕撈！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你還是一眼就能看穿我，對，這個捕撈團隊帳號我打算繼續做下去，當然，以後只提供免費服務。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 652,
+              "PlotLineKey": "捕撈團隊的帳號並不乾淨。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 653,
+              "PlotLineKey": "想繼承會有些麻煩。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "雷納托",
+          "PlotLineKey": "我明白！流民搞到這台頻錄裝置的途徑肯定違規，之前的高額交易和造假也都是問題……另起爐灶流程上更簡單……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "雷納托",
+          "PlotLineKey": "但我擔心倉促關停帳號會讓喬斯大哥懷疑……我無法想像他要怎麼面對破滅的謊言……除非，在那之前，我能找到真正屬於依米娜的遺物……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "雷納托",
+          "PlotLineKey": "為了找回「那塊懷錶」，總要有人做些什麼對吧，即使最後也找不到，但只有為這件事努力過，我才不會後悔……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 654,
+              "PlotLineKey": "你都想清楚了……",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 655,
+              "PlotLineKey": "就放手去做吧！",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "雷納托",
+          "PlotLineKey": "嗯！後續結果我會告訴你的！謝謝！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "使用「感知」尋找被藏匿的終端"
+    },
+    {
+      "Title": "使用「感知」探查流民的蹤跡"
+    },
+    {
+      "Title": "（可選）對話雷納托"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "不過去找帕帕尼嗎，你在想什麼？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "雷納托",
+          "PlotLineKey": "啊……我剛才的提問太差勁了……明明想過盡量不讓不知情的受害人發覺……但還是幾句話就露怯了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你看帕米小姐，猜到項鍊有問題之後的樣子……我慌得不行，還好有你陪著。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 104,
+              "PlotLineKey": "你說要追回贓款……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "雷納托",
+          "PlotLineKey": "肯定要追回啊！雖然我自己無所謂，但16000貝幣對帕米小姐來說實在是個大數目。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "雷納托",
+          "PlotLineKey": "你說要是追不回來……我偷偷把這部分缺口補上會被帕米小姐發現嗎？她要是看出來了肯定不會收的……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "先不要做未發生的消極假設，我們早些調查清楚，追回贓款的希望也更大。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1ShenJiaMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32057_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32057_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32057_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32057_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32057_UI.T_IconMonsterHead732_32057_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32057_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32057_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,8 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    25
+    25,
+    30
   ],
   "PhantomType": 1,
   "Skill": {
@@ -65,8 +67,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200002,
     "SkillCD": 15,
-    "DescriptionEx": "Invoca un Coleoide de Congelación para golpear a los enemigos, infligiendo 192.60% de daño de Gelio.<br><br>Tiempo de recarga: 15s.",
-    "SimplyDescription": "Invoca un Coleoide de Congelación para golpear a los enemigos, infligiendo daño de Gelio.",
+    "DescriptionEx": "Invoca a un Coleoide Escarchado para golpear a los enemigos, infligiendo un 192.60% de Daño Gelio.<br>REU: 15 s",
+    "SimplyDescription": "Invoca a un Coleoide Escarchado para golpear a los enemigos, infligiendo Daño Gelio.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -101,15 +103,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32057_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32057_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32057_UI.T_MstSkil_32057_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012401,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "107%",
+          "128.4%",
+          "149.8%",
+          "171.2%",
+          "192.6%"
+        ],
+        "Energy": [
+          2.67
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.07
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -127,10 +161,36 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Halo de luz estelar",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 30,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 302
+          },
+          {
+            "Key": 5,
+            "Value": 305
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Deseos de una nevada tranquila",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 30,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceA1.T_IconElementAttriIceA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceA1.T_IconElementAttri128_IceA1"
       },
       "Fetter": null
     }
@@ -138,12 +198,30 @@
   "FetterDetails": {
     "Halo de luz estelar": {
       "EffectDescriptions": [
-        "Bonif. de curación + 10%.",
-        "Al curar a una Resonadora en el equipo, cada 1% de Tasa de Acumulación de Disonancia Tácita otorga un aumento de 0.2% ATK a todas las Resonadoras del equipo durante 4s, hasta 25%. Los efectos del mismo nombre no se pueden acumular."
+        "Bonif. de curación +10%",
+        "Al restaurar PS a los personajes del equipo, cada 1% de Eficiencia de Desentono del portador aumenta el ATQ de los personajes del equipo en un 0.2% durante 4 s, hasta un máximo del 25%. Los efectos del mismo nombre no se acumulan."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Deseos de una nevada tranquila": {
+      "EffectDescriptions": [
+        "Daño Gelio +10%",
+        "Al aplicar Rozadura gélida a los enemigos, el portador aumenta su Daño Gelio un 10% durante 15 s y obtiene el efecto Nevada durante 15 s. Este efecto puede activarse una vez cada 25 s. Mientras Nevada esté activo:<br>· Al infligir daño de Liberación de resonancia, se elimina Nevada y la Prob. CRIT del portador aumenta un 25% durante 6 s. Durante este efecto, volver a infligir daño de Liberación de resonancia prolonga su duración en 4 s. Este efecto puede activarse una vez cada 0.5 s, hasta un máximo de 6 veces por cada eliminación de Nevada.<br>· Al lanzar la Habilidad Outro, se elimina Nevada y aumenta el Daño Gelio del personaje entrante un 25% durante 15 s.<br>Cada vez que se elimina Nevada, solo se activa uno de los efectos anteriores."
+      ],
+      "DefineDescriptions": [
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

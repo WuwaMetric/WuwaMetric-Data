@@ -169,26 +169,122 @@
       ]
     },
     {
+      "Title": "모든 사람을 성공적으로 붙잡아 어린아이의 「보물」 획득하기"
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
+          "Speaker": "핏핏",
+          "PlotLineKey": "앗싸! 셀로의 술래잡기 승률 100%가 깨졌어!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
           "Speaker": "셀로",
-          "PlotLineKey": "{Male=형;Female=누나}, 이번엔 준비 다 됐어...? 그럼 카운트다운 시작할게. 5분 안에 찾아야 해",
+          "PlotLineKey": "야, 뭘 그렇게 좋아해. 우리 모두가 잡혔다고. 우린 전우라고!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "조드",
+          "PlotLineKey": "게임이 끝났으니 이젠 전우가 아니지. 앗싸! 셀로가 졌어!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "셀로",
+          "PlotLineKey": "... 그래, {Male=형;Female=누나}이(가) 이겼으니까, 이제 우리가 약속을 지킬 차례야",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "셀로",
+          "PlotLineKey": "자, 여기, 우리의 보물...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "셀로는 주머니 속을 한참 뒤지다가, 마침내... 기계 부품을 꺼내 당신에게 주었다",
           "PlayVoice": false,
           "Options": [
             {
-              "TextId": 24,
-              "PlotLineKey": "게임 시작하죠",
+              "TextId": 60,
+              "PlotLineKey": "이게 보물인가요?",
               "PlayVoice": false,
-              "JumpToId": null
+              "JumpToId": 7
             },
             {
-              "TextId": 25,
-              "PlotLineKey": "아직 준비가 안됐어요",
+              "TextId": 61,
+              "PlotLineKey": "이건 로야인의 예의인가요?",
+              "PlayVoice": false,
+              "JumpToId": 9
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "셀로",
+          "PlotLineKey": "그래. 예전엔 우리 셋이만 아는 비밀이었는데, 이젠 한 명 더 늘었네",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "셀로",
+          "PlotLineKey": "이 부품은 엑소스트라이더의 부품과 좀 달라. 위에 이상한 숫자도 있어. 특별한 것 같길래 보관해 둔 거야",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 9,
+          "Speaker": "셀로",
+          "PlotLineKey": "예의랑은 아무 상관 없어. 이건 우리가 밖을 탐색했을 때 발견한 거야",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "셀로",
+          "PlotLineKey": "이 부품은 엑소스트라이더의 부품과 좀 달라. 위에 이상한 숫자도 있어. 특별한 것 같길래 보관해 둔 거야",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 11,
+          "Speaker": "셀로",
+          "PlotLineKey": "{Male=형;Female=누나}의 표정이 좀 실망스러워 보이는데?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 62,
+              "PlotLineKey": "(보물에 대해서는 역시 아무런 기대도 하지 않는 게 좋겠어)",
               "PlayVoice": false,
               "JumpToId": null
             }
           ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "셀로",
+          "PlotLineKey": "실망스러운 표정 짓지 마. 위에 이상한 숫자를 봐보라고. 이 부품은 보물의 단서일지도 모르잖아",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "셀로",
+          "PlotLineKey": "돌아가서 새롭게 숨을 장소를 생각해 봐야겠어, {Male=형;Female=누나}, 술래잡기하고 싶으면 언제든지 우리한테 와! 그럼 안녕!",
+          "PlayVoice": false,
+          "Options": []
         }
       ]
     },
@@ -229,6 +325,39 @@
           ]
         }
       ]
+    },
+    {
+      "Title": "셀로와 대화하고 숨바꼭질을 시작할 준비하기"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "셀로",
+          "PlotLineKey": "{Male=형;Female=누나}, 이번엔 준비 다 됐어...? 그럼 카운트다운 시작할게. 5분 안에 찾아야 해",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 24,
+              "PlotLineKey": "게임 시작하죠",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 25,
+              "PlotLineKey": "아직 준비가 안됐어요",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "제한 시간 내에 모든 사람 찾기"
+    },
+    {
+      "Title": "셀로와 대화하고 숨바꼭질을 시작할 준비하기"
     },
     {
       "Dialogues": [

@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1RongYaoShiXiangMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33022_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_33022_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_33022_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33022_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_33022_UI.T_IconMonsterHead732_33022_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_33022_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_33022_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -120,15 +121,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_33022_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_33022_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_33022_UI.T_MstSkil_33022_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28002801,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "45.6%",
+          "54.72%",
+          "63.84%",
+          "72.96%",
+          "82.08%"
+        ],
+        "Energy": [
+          1.14
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.456
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28002802,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "106.4%",
+          "127.68%",
+          "148.96%",
+          "170.24%",
+          "191.52%"
+        ],
+        "Energy": [
+          2.66
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.064
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "สเปกโตร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -148,8 +211,10 @@
         "FetterGroupName": "เพลิงแห่งกรงเล็บพิโรธ",
         "AccessId": 202022,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 18,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireUltimateSkill.T_IconElementAttriFireUltimateSkill"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireUltimateSkill.T_IconElementAttriFireUltimateSkill",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireUltimateSkill.T_IconElementAttri128_FireUltimateSkill"
       },
       "Fetter": {
         "Id": 18,
@@ -182,6 +247,10 @@
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

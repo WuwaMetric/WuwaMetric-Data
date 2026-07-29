@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/ElitePro/MP1HeibaiqishiMd00301/CommonAnim/Stand2.Stand2",
   "TypeDescription": "声骸异相",
   "AttributesDescription": "获得后可以解锁对应残象的声骸异相，使声骸获得不同的外观。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32022_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_32022_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_32022_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32022_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_SG_32022_UI.T_IconMonsterHead732_SG_32022_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_32022_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_32022_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04BS.SM_Pro_Roc_04BS",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -104,15 +105,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_32022_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_32022_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_32022_UI.MstSkil_32022_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20005601,
+        "Type": "声骸技能",
+        "DmgType": "Damage",
+        "PropertyName": "攻击",
+        "RateLv": [
+          "174%",
+          "208.8%",
+          "243.6%",
+          "278.4%",
+          "313.2%"
+        ],
+        "Energy": [
+          4.35
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.74
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "导电",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -132,8 +165,10 @@
         "FetterGroupName": "熔山裂谷",
         "AccessId": 202016,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 2,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Fire.T_IconElementAttri128_Fire"
       },
       "Fetter": {
         "Id": 2,
@@ -170,8 +205,10 @@
         "FetterGroupName": "彻空冥雷",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -204,6 +241,10 @@
       "DefineDescriptions": [
         "能让精神沉稳安宁的和鸣，属于能坚守自我的仁者。钟磬是乐器，也是礼器，循礼守矩的人，自会远离灾祸。",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "彻空冥雷": {
@@ -214,6 +255,10 @@
       "DefineDescriptions": [
         "来自某个失落年代的和鸣，属于尚未加冕的王者。有些声音看似被遗忘，但若要唤醒它们，往往只需一小段熟悉的旋律。",
         "嘈杂野性，但生机勃勃的和鸣，属于繁衍不息的生灵。自诩高雅不凡的人很难耐心倾听来自荒野的呼唤，直到那声音已近在耳畔。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

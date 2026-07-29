@@ -2,7 +2,7 @@
   "ItemId": 60001925,
   "MonsterId": 6000192,
   "ParentMonsterId": 0,
-  "MonsterName": "Stay tuned",
+  "MonsterName": "이름없는 탐색자",
   "ElementType": [
     5
   ],
@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1WuMingTanSuoZheMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "에코",
   "AttributesDescription": "장착 후 속성, 액티브 스킬 및 특정 효과 보너스를 얻을 수 있다",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34026_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34026_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34026_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34026_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_34026_UI.T_IconMonsterHead732_34026_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34026_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34026_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,8 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    29
+    29,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -68,7 +70,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200002,
     "SkillCD": 20,
-    "DescriptionEx": "에코 어빌리티를 사용하여 이름없는 탐색자를 소환한 후, 관통 경로에 있는 적을 공격하여 273.60%의 기류 피해를 입힌다.<br>메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 12.00% 증가되고, 에코 어빌리티 피해 보너스가 20.00% 증가된다.<br>스킬 쿨타임: 20초",
+    "DescriptionEx": "에코 어빌리티를 사용하여 이름없는 탐색자를 소환한 후, 경로에 있는 적을 관통하여 273.60%의 기류 피해를 입힌다.<br>메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해 보너스가 12.00% 증가되고, 에코 어빌리티 피해 보너스가 20.00% 증가된다.<br>스킬 쿨타임: 20초",
     "SimplyDescription": "이름없는 탐색자를 소환한 후, 적에게 기류 피해를 입힌다.\n메인 슬롯에 해당 에코 어빌리티를 장착 시, 자신의 기류 피해와 에코 어빌리티 피해가 증가된다",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
@@ -114,15 +116,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.png",
-    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.T_MstSkil_34020_UI",
-    "SpecialViewIcon": ""
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34026_UI.webp",
+    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34026_UI.T_MstSkil_34026_UI",
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28003801,
+        "Type": "에코 어빌리티",
+        "DmgType": "Damage",
+        "PropertyName": "공격력",
+        "RateLv": [
+          "152%",
+          "182.4%",
+          "212.8%",
+          "243.2%",
+          "273.6%"
+        ],
+        "Energy": [
+          3.8
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.52
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "회절",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -144,8 +178,32 @@
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
         "SortId": 29,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindVision.T_IconElementAttriWindVision",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindVision.T_IconElementAttri128_WindVision"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "마음을 엮은 꿈의 그림자",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
@@ -154,11 +212,29 @@
     "함의의 소리를 따라": {
       "EffectDescriptions": [
         "기류 피해가 10% 증가된다",
-        "캐릭터가 에코 어빌리티 피해 입힐 시, 에코 어빌리티 피해의 크리티컬이 20% 증가되고 자신의 기류 피해가 15% 증가되며 5초간 지속된다"
+        "캐릭터가 에코 어빌리티 피해를 입힐 시, 에코 어빌리티 피해의 크리티컬이 20% 증가되고 자신의 기류 피해가 15% 증가되며 5초간 지속된다"
       ],
       "DefineDescriptions": [
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
         "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "마음을 엮은 꿈의 그림자": {
+      "EffectDescriptions": [
+        "공격력이 10% 증가된다",
+        "캐릭터가 목표에게 「조화 파동 · 이탈」 혹은 「조화 밀집 · 이탈」 추가 시, 파티 내 캐릭터의 조화도 파괴 증폭이 20 증가되고, 30초간 지속된다. 같은 이름의 효과는 중첩이 불가하다"
+      ],
+      "DefineDescriptions": [
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다",
+        "잔잔한 듯하면서도 힘을 숨기고 있는 이 화명은 천둥과 번개를 조종하는 강자에게 속한다. 폭풍은 경고를 내지 않지만, 그의 전조를 누구도 무시할 수 없다"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1SheNiuMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "音骸",
   "AttributesDescription": "装備することでステータスにボーナスが入り、音骸スキルも使用可能になりあらゆる能力が強化される。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32053_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32053_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32053_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32053_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32053_UI.T_IconMonsterHead732_32053_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32053_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32053_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,9 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    24
+    24,
+    30,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -113,15 +116,107 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.T_MstSkil_32053_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012001,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "29.8%",
+          "35.76%",
+          "41.72%",
+          "47.68%",
+          "53.64%"
+        ],
+        "Energy": [
+          0.14
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.298
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20012002,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "7.45%",
+          "8.94%",
+          "10.43%",
+          "11.92%",
+          "13.41%"
+        ],
+        "Energy": [
+          0
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.0745
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 20012003,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "96.85%",
+          "116.22%",
+          "135.59%",
+          "154.96%",
+          "174.33%"
+        ],
+        "Energy": [
+          1.57
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.4527
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "回折",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -139,10 +234,60 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "リフレクト・ブレイズ",
-        "AccessId": 202028,
+        "AccessId": 202029,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 24,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_LightWeakness.T_IconElementAttri128_LightWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 30,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 302
+          },
+          {
+            "Key": 5,
+            "Value": 305
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "静寂祈念の雪",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 30,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceA1.T_IconElementAttriIceA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceA1.T_IconElementAttri128_IceA1"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "モンタージュ・シルエット",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
@@ -151,11 +296,43 @@
     "リフレクト・ブレイズ": {
       "EffectDescriptions": [
         "回折ダメージが10%アップ",
-        "終奏スキルを発動後、次に変奏スキルで登場するキャラの攻撃力が15%アップ、協和破壊増強1Ptにつき、攻撃力が追加で0.3%アップ、最大15%アップ可能、15秒間持続。他のキャラに切り替えるとこの効果は消える。"
+        "終奏スキルを発動後、次に変奏スキルで登場するキャラの攻撃力が15%アップし、登場するキャラの協和破壊増強1Ptにつき、攻撃力が追加で0.3%アップ、最大15%アップ可能、15秒間持続。他のキャラに切り替えるとこの効果は消える。"
       ],
       "DefineDescriptions": [
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "静寂祈念の雪": {
+      "EffectDescriptions": [
+        "凝縮ダメージ10%アップ",
+        "キャラが敵に【結霜効果】を付与時、凝縮ダメージが10%アップ、15秒間持続。自身は【降雪】効果を獲得し、15秒間持続する。この効果は25秒ごとに1回発動可能。【降雪】効果を所持時：<br>· キャラが共鳴解放ダメージを与えた時、【降雪】効果を消費して、自身のクリティカル率を25%アップ、6秒間持続。この効果の持続中にキャラが共鳴解放ダメージを与えると、効果時間が4秒延長され、0.5秒ごとに1回発動可能。【降雪】効果を消費するたびに、この効果は最大6回まで発動可能。<br>· キャラが終奏スキルを発動時、【降雪】効果を消費して、次の変奏スキルで登場するキャラの凝縮ダメージを25%アップ、15秒間持続。<br>【降雪】効果を消費するたびに、上記効果のうちいずれか1つのみが発動する。"
+      ],
+      "DefineDescriptions": [
+        "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
+        "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "モンタージュ・シルエット": {
+      "EffectDescriptions": [
+        "攻撃力10%アップ",
+        "キャラが敵に【震撃協和・オフセット】または【密集協和・オフセット】を付与時、チーム内キャラの協和破壊増強が20Ptアップ、30秒間持続。同名効果は重複発動できない。"
+      ],
+      "DefineDescriptions": [
+        "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
+        "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

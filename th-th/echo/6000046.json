@@ -2,7 +2,7 @@
   "ItemId": 60000465,
   "MonsterId": 6000046,
   "ParentMonsterId": 0,
-  "MonsterName": "เคียวคมกริบ",
+  "MonsterName": "Carapace",
   "ElementType": [
     4
   ],
@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1FengrenlianMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_970_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_970_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_970_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_970_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_970_UI.T_IconMonsterHead732_970_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_970_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_970_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -57,14 +58,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 6000046,
-    "Name": "เคียวคมกริบ",
+    "Name": "Carapace",
     "TypeDescrtption": "ทาเซ็ตดิสคอร์ด - สายพันธุ์ประดิษฐ์",
     "Intensity": "ระดับอีลีท",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [อัตราคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจแอโร]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. Rate] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายแอโร]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เรียกเคียวคมกริบมากระโจนใส่ศัตรูเป็นดาเมจแอโร ฟาดฟันติดตามหลังจากกระแทกเป็นดาเมจแอโร",
+    "Descrtption2": "เรียก Carapace มากระโจนใส่ศัตรูเป็นความเสียหายแอโร ฟาดฟันติดตามหลังจากกระแทกเป็นความเสียหายแอโร",
     "Scale": [
       0.5,
       0.5,
@@ -139,15 +140,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_970_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_970_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_970_UI.T_MstSkil_970_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20004701,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "70%",
+          "80.5%",
+          "91%",
+          "101.5%",
+          "112%"
+        ],
+        "Energy": [
+          1.75
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.7
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20004702,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "105%",
+          "120.75%",
+          "136.5%",
+          "152.25%",
+          "168%"
+        ],
+        "Energy": [
+          2.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.05
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp",
   "Element": {
     "Id": 4,
     "Name": "แอโร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -167,8 +230,10 @@
         "FetterGroupName": "เมฆต้องแสงจันทร์",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 8,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cloud.T_IconElementAttri128_Cloud"
       },
       "Fetter": {
         "Id": 8,
@@ -183,7 +248,7 @@
         "EffectDescriptionParam": [
           "30%"
         ],
-        "EffectDefineDescription": "โซนาตาที่เลือนลางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์",
+        "EffectDefineDescription": "โซนาตาที่เลือนรางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์",
         "Priority": 8
       }
     },
@@ -204,8 +269,10 @@
         "FetterGroupName": "วาโยคำรามหุบผา",
         "AccessId": 202012,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 4,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Wind.T_IconElementAttri128_Wind"
       },
       "Fetter": {
         "Id": 4,
@@ -234,6 +301,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "วาโยคำรามหุบผา": {
@@ -243,7 +314,11 @@
       ],
       "DefineDescriptions": [
         "โซนาตาแห่งความโศกเศร้า เป็นของผู้โดดเดี่ยวที่สูญเสียคู่ครอง เมื่อเสียงเรียกหามิได้รับการตอบสนอง ปีกที่เคยโบยบินบนท้องฟ้าก็ร่วงหล่นสู่พื้นดิน",
-        "โซนาตาที่เลือนลางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์"
+        "โซนาตาที่เลือนรางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

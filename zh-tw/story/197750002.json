@@ -1,42 +1,187 @@
 {
   "Id": 197750002,
-  "Name": "Quest_197750002_QuestName_197_1",
-  "Description": "Quest_197750002_QuestDesc_197_1",
+  "Name": "奔馳！箭速與激情！",
+  "Description": "由於使用了過多的學生數據訓練系統，訓練用科考摩托的開發陷入停滯，生研社的基諾烏前來請求你的協助。",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 197750002,
   "ShowQuestList": [],
-  "QuestDesc": "Quest_197750002_QuestDesc_197_1",
+  "QuestDesc": "由於使用了過多的學生數據訓練系統，訓練用科考摩托的開發陷入停滯，生研社的基諾烏前來請求你的協助。",
   "Conditions": [],
   "Chapters": [
+    {
+      "Title": "前往通訊中提到的座標"
+    },
+    {
+      "Title": "與基諾烏交談"
+    },
     {
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "？？？（通訊中）",
-          "PlotLineKey": "Event_BCJSYJQ_1_1",
+          "Speaker": "基諾烏",
+          "PlotLineKey": "你好！虛誕蟲騎士{PlayerName}！我是之前聯繫你的生研社成員基諾烏！",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "？？？（通訊中）",
-          "PlotLineKey": "Event_BCJSYJQ_1_2",
+          "Speaker": "基諾烏",
+          "PlotLineKey": "旁邊這台，就是我們研發的「啟發式智慧科考摩托-嵌入式感知體二型」，搭載了人工智慧和虛擬實境技術的訓練用科考摩托。",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "？？？（通訊中）",
-          "PlotLineKey": "Event_BCJSYJQ_1_3",
+          "Speaker": "基諾烏",
+          "PlotLineKey": "我們平時都用縮寫叫它「漢密斯」，這名字就是取自全稱的首字母H.E.R.M.E.S.啦。",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "？？？（通訊中）",
-          "PlotLineKey": "Event_BCJSYJQ_1_4",
+          "Speaker": "基諾烏",
+          "PlotLineKey": "說來慚愧……雖然這是我們社團的傾力之作，但訓練時可能用了太多學生數據，現在它變得特別挑人，不接受普通騎手。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 25,
+              "PlotLineKey": "為什麼找我？",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 26,
+              "PlotLineKey": "我只是個普通的學生而已。",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "你和琳奈的壯舉早就傳遍學院了！如果連鼎鼎大名的虛誕蟲騎士都不行，那就沒人能駕馭它了！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "別謙虛了，你和琳奈的壯舉早就傳遍學院了！如果連鼎鼎大名的虛誕蟲騎士都不行，那就沒人能駕馭它了！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "測試就差最後一步了，你願意幫忙試試嗎？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 27,
+              "PlotLineKey": "具體要做什麼？",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 28,
+              "PlotLineKey": "先說說規則。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "很簡單，使用模擬駕駛系統完成比賽就行。我研發它，就是為了在絕對安全的環境下，訓練騎手應對各種狀況。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "對漢密斯來說，和騎手一起馳騁賽道是它與生俱來的渴望，它一直在等待最強的搭檔出現！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "在比賽中，可能會遇到一些干擾，那是訓練時產生的冗餘數據具象化。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "不過別擔心，漢密斯會為每位騎手訂製專屬技能，搭配不同攻擊模組，讓你能盡情地轟飛它們！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 29,
+              "PlotLineKey": "還有其他騎手？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "沒錯！壓力測試時——那時漢密斯還沒有這麼彆扭——我邀請過幾位學院裡有名的騎手，有的你們可能還認識。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "完賽率越高，漢密斯的好感度就越高，就能解鎖其他騎手們的技能數據，獲得各種新體驗。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "放心吧，除了很挑騎手這點，漢密斯的功能都很完善。我們和心理閾值拓展治療學社合作，體驗絕對有保障！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "它收錄了我能獲取的全部拉海洛地形數據，能生成超逼真的虛擬賽道。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "最重要的是全程虛擬駕駛，絕對不會在加速時收到S.I.G.M.A.的超速罰單哦！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 30,
+              "PlotLineKey": "聽起來挺有意思。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 31,
+              "PlotLineKey": "讓我來試試看。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "基諾烏",
+          "PlotLineKey": "太好了！我代表生研社衷心感謝你！來吧，跨上漢密斯，開始這段獨特的旅程吧！",
           "PlayVoice": false,
           "Options": []
         }
@@ -46,168 +191,61 @@
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_1",
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "{PlayerName}同學你好！想不想試試能盡情飆車還絕對安全的模擬摩托車？",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_2",
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "我們生研社和心理閾值拓展治療學社合作，剛開發出一款智慧訓練摩托車，正在尋找測試者！",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_3",
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "不過它現在有點叛逆，特別挑騎手，正需要你這樣的高手來幫忙除錯！",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_4",
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "座標發給你啦，這可是從沒對外公開的全新版本，保證給你不一樣的體驗！",
           "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 25,
-              "PlotLineKey": "Event_BCJSYJQ_3_5",
-              "PlayVoice": false,
-              "JumpToId": 5
-            },
-            {
-              "TextId": 26,
-              "PlotLineKey": "Event_BCJSYJQ_3_6",
-              "PlayVoice": false,
-              "JumpToId": 6
-            }
-          ]
-        },
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
         {
-          "Id": 5,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_7",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 6,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_8",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 7,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_9",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 27,
-              "PlotLineKey": "Event_BCJSYJQ_3_10",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 28,
-              "PlotLineKey": "Event_BCJSYJQ_3_11",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 8,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_12",
+          "Id": 1,
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "{PlayerName}同學你好！想不想試試能盡情飆車還絕對安全的模擬摩托車？",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 9,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_13",
+          "Id": 2,
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "我們生研社和心理閾值拓展治療學社合作，剛開發出一款智慧訓練摩托車，正在尋找測試者！",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 10,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_14",
+          "Id": 3,
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "不過它現在有點叛逆，特別挑騎手，正需要你這樣的高手來幫忙除錯！",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 11,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_15",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 29,
-              "PlotLineKey": "Event_BCJSYJQ_3_16",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 12,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_17",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 13,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_18",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 14,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_19",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 15,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_20",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 16,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_21",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 30,
-              "PlotLineKey": "Event_BCJSYJQ_3_22",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 31,
-              "PlotLineKey": "Event_BCJSYJQ_3_23",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 17,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_24",
+          "Id": 4,
+          "Speaker": "？？？（通訊中）",
+          "PlotLineKey": "座標發給你啦，這可是從沒對外公開的全新版本，保證給你不一樣的體驗！",
           "PlayVoice": false,
           "Options": []
         }

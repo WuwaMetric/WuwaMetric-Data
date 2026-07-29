@@ -1,52 +1,553 @@
 {
   "Id": 100032,
-  "Name": "未知的即感",
+  "Name": "未知的既感",
   "Description": "第三章序幕",
-  "MaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "FemaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "AreaIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.png",
-  "QuestId": "",
+  "MaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "FemaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "AreaIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.webp",
   "ShowQuestList": [
     915700000
   ],
-  "QuestDesc": "",
-  "Unlock": [],
+  "QuestDesc": "前往拉海洛的隧道已然开启，那片在冰原之下的地底点亮的炬火，正在等待着你的“归来”。",
+  "Unlock": [
+    {
+      "Id": 100033,
+      "Name": "冰原下的星炬",
+      "Type": 1
+    }
+  ],
   "Chapters": [
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_26"
+      "Title": "离开穗波市，等待守岸人的回复"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_4"
+      "Title": "前往黑海岸的裂隙，进入穗波市"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_5"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "守岸人（通讯中）",
+          "PlotLineKey": "{PlayerName}……你还好吗？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "守岸人（通讯中）",
+          "PlotLineKey": "通往拉海洛的空间隧道趋于稳定，现在已经是随时能够启程的状态。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "守岸人（通讯中）",
+          "PlotLineKey": "如果你准备好了，我在列车长咖啡厅这里等你。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "守岸人（通讯中）",
+          "PlotLineKey": "……随时都可以。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_13"
+      "Title": "前往黑海岸的裂隙，进入穗波市"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_14"
+      "Title": "与守岸人对话"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_16"
+      "Title": "与守岸人对话"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_6"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "守岸人",
+          "PlotLineKey": "{PlayerName}，你来了。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2415,
+              "PlotLineKey": "已经可以前往拉海洛了？",
+              "PlayVoice": false,
+              "JumpToId": 2
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "守岸人",
+          "PlotLineKey": "嗯，在波仔的努力下，黑海岸已经成功确定了<te href=700030>拉海洛</te>与穗波市的相对坐标，搭建起了一条足够稳定的单向隧道。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "守岸人",
+          "PlotLineKey": "……如果你准备好了的话，随时都可以出发。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "……怎么了？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "守岸人",
+          "PlotLineKey": "这个吗？千咲教给我制作这种饮品的方法，在尝试过程中，我发现将牛奶和糖的比例增加，味道也会更好……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "守岸人",
+          "PlotLineKey": "我刚刚做了一杯，你想……尝试一下吗？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2416,
+              "PlotLineKey": "……当然。",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 2417,
+              "PlotLineKey": "我是说……你看上去有心事。",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "守岸人",
+          "PlotLineKey": "嗯……好。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "（醇香在口中蔓延，只是……基本没有咖啡的味道了。）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "你刚才是在担心些什么吗？",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "守岸人",
+          "PlotLineKey": "……嗯。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "守岸人",
+          "PlotLineKey": "你的频率在我看来，仍然有着极其细微的波动。虽然并不明显，但我还是……很担心。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "守岸人",
+          "PlotLineKey": "关于你即将前往的拉海洛……这次「<te href=700029>虚质磁暴</te>」的持续时间，与以往的周期相比更长。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "守岸人",
+          "PlotLineKey": "这是一个相对反常的状态，但目前黑海岸无法通过裂隙探测到更多那边的情况。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2418,
+              "PlotLineKey": "你认为拉海洛可能出现了意外状况？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "守岸人",
+          "PlotLineKey": "与索拉里斯的其他地区不同，拉海洛并不存在引导文明的岁主，在国际性科研组织「<te href=851071>深空联合</te>」抵达前，它一直被认为只是一片人迹罕至的冰原。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "守岸人",
+          "PlotLineKey": "但鸣式始终盘踞于这片冰原之下，「虚质磁暴」就是因鸣式而产生的海蚀现象之一。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "守岸人",
+          "PlotLineKey": "人类一旦接触到「虚质磁暴」，自身频率会开始衰减，直至消逝……这只是我的推测，但你的频率流失，或许也与异常的虚质磁暴周期有关。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "守岸人",
+          "PlotLineKey": "不过……「深空联合」对稳定频率的研究也处于世界前列，到了那里，你应该能够得到更细致的检查和处理。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "看来，不论是问题的源头还是解决的方法……都只有在那里才能找到了。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "守岸人",
+          "PlotLineKey": "嗯，现在前往拉海洛的道路已经敞开，也到了该回去的时候了。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2419,
+              "PlotLineKey": "这些是……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "守岸人",
+          "PlotLineKey": "前往<te href=700031>星炬学院</te>所必须的一些文书资料。进入拉海洛需要通过严格的审批程序，黑海岸为你准备的方式……是作为“学生”直接入学。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "守岸人",
+          "PlotLineKey": "这封录取通知书，是你曾经留下的，如今仍然有效，它是你这次通行拉海洛的证明，请务必保管好。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2420,
+              "PlotLineKey": "谢谢你为我准备这些。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "看来这次出远门，是要“重返校园”了。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "守岸人",
+          "PlotLineKey": "进入拉海洛之后，我会暂时无法通过通讯联系到你，但我仍然会在这里守望你，等你把新的故事带回来，讲给我听。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2421,
+              "PlotLineKey": "别担心，会顺利的。",
+              "PlayVoice": false,
+              "JumpToId": 24
+            },
+            {
+              "TextId": 2422,
+              "PlotLineKey": "说不定我会想办法瞬移回来看你。",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "守岸人",
+          "PlotLineKey": "嗯……请务必小心。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "守岸人",
+          "PlotLineKey": "嗯……？如果是这样就好了。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "千咲",
+          "PlotLineKey": "抱歉，我来晚了……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "守岸人",
+          "PlotLineKey": "……嗯，是时候出发了。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 36,
+          "Speaker": "Narrator",
+          "PlotLineKey": "守岸人为你讲解了有关拉海洛的情况：那里不存在引导文明的岁主，你的频率流失或许与被鸣式引发的海蚀现象「虚质磁暴」有关，而「深空联合」对稳定频率的研究处于世界前列，你的症状或许在那里能够得到解决。最后，她交给你一封“录取通知书”——这一次，你将以学生的身份前往星炬学院。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_9"
+      "Title": "跟随守岸人前往空间隧道"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_27"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "波仔",
+          "PlotLineKey": "哎呀呀……还是来到这一天了啊。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "波仔",
+          "PlotLineKey": "坐标已经校准完毕了哦，保证让你们安安全全地落地。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "守岸人",
+          "PlotLineKey": "空间隧道已经准备完毕，只是……现在宽度是一次能够容纳一个人通过的状态。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "千咲",
+          "PlotLineKey": "那……请让我先过去吧。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "千咲",
+          "PlotLineKey": "波仔，守岸人……谢谢你们这段时间的照顾。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "波仔",
+          "PlotLineKey": "哎呀……不要这么严肃，放假的时候还是可以回来看看我的。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "千咲",
+          "PlotLineKey": "……嗯，我会常回来看看的。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "千咲",
+          "PlotLineKey": "那么……{PlayerName}，我们学院见。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2462,
+              "PlotLineKey": "学院见。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "守岸人",
+          "PlotLineKey": "空间隧道状态稳定……她会平安抵达的。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2463,
+              "PlotLineKey": "我也准备好了。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "守岸人",
+          "PlotLineKey": "……准备好了吗？我明白了。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "守岸人",
+          "PlotLineKey": "{PlayerName}……一路平安。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "嗯，我出发了。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 15,
+          "Speaker": "Narrator",
+          "PlotLineKey": "空间隧道一次只能容纳一人通过，千咲向波仔与守岸人道谢后先一步出发，你与守岸人道别后，在她的目送中踏入了前往拉海洛的隧道。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_10"
+      "Title": "前往拉海洛"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_11"
+      "Title": "摆脱虚诞虫的追击"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_16"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "？？？",
+          "PlotLineKey": "需要一个能利用地形把它挡住的地方……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "那边如何？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "？？？",
+          "PlotLineKey": "哈……没问题！交给我。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "？？？",
+          "PlotLineKey": "好机会，就是现在！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "？？？",
+          "PlotLineKey": "哈，安全搞定！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "那边的建筑是……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "？？？",
+          "PlotLineKey": "嗯？那个啊……就是我们的目的地，星炬学院，怎么样，很壮观吧？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "的确……有些超乎想象。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "琳奈",
+          "PlotLineKey": "刚才太匆忙，没来得及自我介绍，我叫琳奈！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "琳奈",
+          "PlotLineKey": "我刚才看到了你的录取通知书……你是新入学的学生？可以告诉我你的名字吗？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2511,
+              "PlotLineKey": "{PlayerName}。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "琳奈",
+          "PlotLineKey": "嗯，我记住了，{PlayerName}。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "琳奈",
+          "PlotLineKey": "这里还不是完全安全，我们边走边说。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 14,
+          "Speaker": "Narrator",
+          "PlotLineKey": "虚诞虫紧追不放间，你与突然出现的金发少女相互配合，用击碎的落石暂时阻碍虚诞虫的行进，趁机脱身。<br>摩托冲出山洞，面前豁然开朗，广阔的拉海洛尽在眼前，少女微笑着向你自我介绍：她叫琳奈，你也向她报上名字，两人继续向星炬学院出发。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "前往拉海洛"
     }
   ]
 }

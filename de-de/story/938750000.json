@@ -1,0 +1,854 @@
+{
+  "Id": 938750000,
+  "Name": "Reparatur-Herz",
+  "Description": "Frag die Auto-Königin nach der Lage.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 938750000,
+  "ShowQuestList": [],
+  "QuestDesc": "Frag die Auto-Königin nach der Lage.",
+  "Conditions": [
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 259750002
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750021
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750022
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750025
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750024
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750026
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750027
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750028
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750029
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750030
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750031
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750032
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750033
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750034
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750035
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 259750003
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Überprüfe die reparierte Autokammer."
+    },
+    {
+      "Title": "Finde das versteckte Kind."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Heyu",
+          "PlotLineKey": "...Ah! E-entschuldigung! Das war keine Absicht ... Ich ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Kann man die Autokammer hier reparieren?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 209,
+              "PlotLineKey": "Wir versuchen das gerade.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 210,
+              "PlotLineKey": "Die ist gleich wieder repariert.",
+              "PlayVoice": false,
+              "JumpToId": 4
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Oh ... D-Das tut mir wirklich leid.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 5
+        },
+        {
+          "Id": 4,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Das ist ja wunderbar! Aber ... Das tut mir wirklich leid.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 5
+        },
+        {
+          "Id": 5,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Ich glaube, es ist wahrscheinlich meine Schuld, dass die kaputt ist.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Ich habe gehört, dass diese Autokammer verschrottet werden soll.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Ich lese gerne Bücher über geniale Konstruktionen. Deshalb wollte ich versuchen, das Ding hier zu reparieren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Ich habe mich genau an die Anleitung gehalten, aber es hat trotzdem nicht funktioniert.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Und jetzt, wo ich sehe, dass ihr euch so viel Mühe beim Reparieren gebt, frage ich mich, ob ich es nicht noch schlimmer gemacht habe ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Nicht unbedingt.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Das Gerümpel, das ich gesehen habe, sah viel zu schwer aus, als dass es ein Junge in deinem Alter bewegen könnte.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Es muss einen anderen Grund geben.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Lass uns mit dem Mann sprechen, der sie repariert.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sprich mit der Auto-Königin."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Komm her, {Male=Untertan;Female=Untertanin}! Deine Königin hat eine Bitte!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Ich habe vor Kurzem den Ruf eines bemitleidenswerten Autómatons vernommen! Er ist in einem Strudel gefangen und kann nicht entkommen! Bald wird er verschlungen und wird nie wieder zurückkehren ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Dieses Leid trifft nicht nur mich, sondern alle Untertanen der Königin!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Eigentlich wollte ich mich selbst darum kümmern, aber hier warten noch so viele Autómata darauf, dass ich sie justiere und trainiere ... Ach, es ist ein Jammer!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Deshalb muss ich dir diese Aufgabe anvertrauen. Hilf deiner Königin und bringe diesen armen Untertanen zurück ... Verstanden?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 58,
+              "PlotLineKey": "Okay.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 59,
+              "PlotLineKey": "Du solltest „bitte“ sagen.",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Der Wiederaufbau des Auto-Imperiums hängt von hilfsbereiten Menschen wie dir ab. Sobald die Mission erfüllt ist, erwartet dich eine großzügige Belohnung!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "... Bitte. Ich ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Die Auto-Königin zieht dich beiseite ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Tut mir leid wegen meines Tonfalls vorhin. Ich habe vor meinen Untertanen gesprochen und musste meine Würde als Königin wahren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Auto-Königin",
+          "PlotLineKey": "Ich flehe dich an, wirklich. Ich brauche deine Hilfe. Sobald die Mission erfüllt ist, verspreche ich dir eine großzügige Belohnung!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sprich mit Leitao."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Gute Technik. Jetzt lass uns die kaputte Autokammer anschauen.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sprich mit Leitao."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Alles klar! Danke für deine Hilfe! In ein paar Minuten sollte sie wieder funktionieren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Abby",
+          "PlotLineKey": "Super! Oh, übrigens, {PlayerName} ... Da drüben ist das Kind, das uns immer wieder neugierig angeschaut hat.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Ist das vielleicht der kleine Junge von vorhin?)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Lass uns mit ihm reden.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sprich mit Leitao."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Das ist ja unglaublich! Ihr habt sie wirklich repariert!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Jetzt kann ich meiner Tochter die gute Nachricht bringen. Sie wird ganz begeistert sein, dass die Autokammer wieder läuft.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Heyu",
+          "PlotLineKey": "D-darf ich mitkommen und mit ihr spielen?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Klar! Sie freut sich bestimmt, dass sich noch jemand für das Gleiche interessiert wie sie!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Ach ja, {PlayerName}. Hier ist deine Belohnung. Meine Tochter hat gesagt, ich soll dir das geben.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Vielen Dank für deine Hilfe!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Überprüfe die Autokammer."
+    },
+    {
+      "Title": "Versuche, Autokammer zu spielen."
+    },
+    {
+      "Title": "Überprüfe das verdächtige Phantom durch Himmelswacht-Nachrichten."
+    },
+    {
+      "Title": "Sprich mit Leitao, um die Lage zu erklären."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Alles klar, {PlayerName}. Ach, und wer ist denn dieser kleine Kerl?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Ich ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Lass dir ruhig Zeit.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Von deinen Worten etwas beruhigt, erzählt Heyu Leitao die Geschichte.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Verstehe. Jetzt ergibt alles Sinn. Ich habe nachgesehen, als {PlayerName} drin war, und da waren definitiv ein paar Teile zu viel drin.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Das tut mir wirklich leid ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Mach dir keine Sorgen, Kleiner. Die Teile, die du ersetzt hast, haben im Grunde dafür gesorgt, dass dieses alte Ding nicht verschrottet wurde.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Der Grund, warum sie nicht funktioniert hat, war allerdings, dass ein paar Teile den Auswurfschacht blockiert haben. Vielleicht hat ein Wartungsarbeiter sie aus Versehen dort gelassen.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Sag mal, Kleiner. Magst du Autómata?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Ich liebe sie! Ich habe schon ganz viele Autómaton-Figuren gesammelt. Mein ganzes Haus ist voll damit!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Heyu",
+          "PlotLineKey": "Ich wollte nur nicht, dass sie verschrottet und irgendwo weggeworfen wird, wo sie keiner mehr sieht ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Wenn ich dich so begeistert reden höre, muss ich an meine Tochter denken. Schon als Kind hat sie es geliebt, Dinge auseinanderzunehmen und wieder zusammenzubauen. Sie liebt Autómaton-Figuren und erzählt ständig, dass sie ein „Auto-Imperium“ gründen will.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Wer weiß, vielleicht werdet ihr beide ja richtig gute Freunde.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Leitao",
+          "PlotLineKey": "So, jetzt können wir uns die Autokammer mal anschauen. Es hat ewig gedauert, sie zu reparieren ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Magst du eine Runde spielen, {PlayerName}?",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Antworte Leitao."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Keine Reaktion.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Sieht so aus, als würde etwas den Auswurfschacht blockieren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Hm ... Ich wünschte, ich wüsste, was mit dem Ding passiert ist.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Lass uns in dem Fall einmal zurückspulen und sehen, was passiert ist.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Finde jemanden, der etwas über die von der Auto-Königin erwähnte mechanische Puppe weiß."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Oh, du bist also auch hier. Meine Tochter hat dich gebeten, zu kommen, oder? Hat die Auto-Königin etwas gesagt?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 134,
+              "PlotLineKey": "Sie möchte, dass ich ein Autómaton rette ...",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 135,
+              "PlotLineKey": "Sie hat mich {Male=Untertan;Female=Untertanin} genannt.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Verstehe. Dann ist es ja ganz einfach.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 3,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Tja ... Sie liebt halt Rollenspiele. Bitte hab ein bisschen Geduld mit ihr ... Ach, dieses Mädchen ... Ich werde ein ernstes Wörtchen mit ihr reden, wenn wir zurück sind.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Ich glaube, sie braucht eigentlich deine Hilfe, um eine Autokammer zu reparieren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Vor Kurzem habe ich gehört, dass eine Autokammer hier einen Defekt hatte. Sie sollte verschrottet werden, aber was, wenn man sie doch reparieren könnte?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Deshalb wollte ich mir die Sache einmal anschauen, allerdings brauchte ich jemanden, der mir hilft. Dann habe ich ihr davon erzählt, und ...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 136,
+              "PlotLineKey": "Sie hat mir gesagt, ich soll mich drum kümmern.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Sieht ganz so aus, {PlayerName}. Hast du schon mal mit einer Autokammer gespielt?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 137,
+              "PlotLineKey": "Nein.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 138,
+              "PlotLineKey": "Ich habe schon lange darauf gewartet, mal eine auszuprobieren.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Perfekt! Schau, hier ist eine Autokammer. Magst du sie mal ausprobieren?",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sprich mit Leitao."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Oh, du bist also auch hier. Meine Tochter hat dich gebeten, zu kommen, oder? Hat die Auto-Königin etwas gesagt?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 122,
+              "PlotLineKey": "Sie möchte, dass ich ein Autómaton rette ...",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 123,
+              "PlotLineKey": "Sie hat mich {Male=Untertan;Female=Untertanin} genannt.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Verstehe. Dann ist es ja ganz einfach.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 3,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Tja ... Sie liebt halt Rollenspiele. Bitte hab ein bisschen Geduld mit ihr ... Ach, dieses Mädchen ... Ich werde ein ernstes Wörtchen mit ihr reden, wenn wir zurück sind.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Ich glaube, sie braucht eigentlich deine Hilfe, um eine Autokammer zu reparieren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Vor Kurzem habe ich gehört, dass eine Autokammer hier einen Defekt hatte. Sie sollte verschrottet werden, aber was, wenn man sie doch reparieren könnte?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Deshalb wollte ich mir die Sache einmal anschauen, allerdings brauchte ich jemanden, der mir hilft. Dann habe ich ihr davon erzählt, und ...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 124,
+              "PlotLineKey": "Sie hat mir gesagt, ich soll mich drum kümmern.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Sieht ganz so aus, {PlayerName}. Hast du schon mal mit einer Autokammer gespielt?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 125,
+              "PlotLineKey": "Ja, habe ich.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Gut, dann lass uns nachsehen.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Finde jemanden, der etwas über die von der Auto-Königin erwähnte mechanische Puppe weiß."
+    },
+    {
+      "Title": "Gehe zum Standort der kaputten Autokammer."
+    },
+    {
+      "Title": "Überprüfe die Autokammer."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Hm, verstehe ... ich kann leider von außen nichts erkennen.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Ich schalte sie mal ein, {PlayerName}. Versuch mal, sie zu bedienen, damit ich sehen kann, was nicht stimmt.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sprich mit Leitao."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Keine Reaktion.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Sieht so aus, als würde etwas den Auswurfschacht blockieren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Hm ... Ich wünschte, ich wüsste, was mit dem Ding passiert ist.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Lass uns in dem Fall einmal zurückspulen und sehen, was passiert ist.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Betritt die Autokammer von der Seite."
+    },
+    {
+      "Title": "Entferne die Hindernisse."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Das sieht zu schwer aus, als dass ein Kind das alles bewegen könnte.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Aber wir sollten uns trotzdem zuerst um das Zeug hier kümmern.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Entferne die verbleibenden Hindernisse."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "{PlayerName}, ich sehe, du hast den Eingang freigeräumt.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Jetzt müssen wir noch das Durcheinander hier drinnen beseitigen!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Leitao",
+          "PlotLineKey": "Alles klar! Danke für deine Hilfe! Du kannst jetzt rauskommen.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Verlasse die Autokammer."
+    },
+    {
+      "Title": "Finde die Auto-Königin."
+    },
+    {
+      "Title": "Finde die Auto-Königin."
+    }
+  ]
+}

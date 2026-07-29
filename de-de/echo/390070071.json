@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1FenglieMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Echo",
   "AttributesDescription": "Nach dem Ausrüsten werden Attribute, aktive Skills und spezifische Effektboni erhalten.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_231_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_231_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_231_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_231_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_235_UI.T_IconMonsterHead732_235_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_231_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_231_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -132,15 +133,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_235_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_235_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_235_UI.T_MstSkil_235_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20001601,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "18%",
+          "20.7%",
+          "23.4%",
+          "26.1%",
+          "28.8%"
+        ],
+        "Energy": [
+          0.45
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.18
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp",
   "Element": {
     "Id": 4,
     "Name": "Aero",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -160,8 +193,10 @@
         "FetterGroupName": "Leerdonner",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -201,8 +236,10 @@
         "FetterGroupName": "Sierra-Böe",
         "AccessId": 202012,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 4,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Wind.T_IconElementAttri128_Wind"
       },
       "Fetter": {
         "Id": 4,
@@ -211,9 +248,9 @@
           30000002001
         ],
         "AddProp": [],
-        "EffectDescription": "Beim Einsatz des Resonanz-Skills wird Fusion-SCH um 30 % für 15s erhöht.",
+        "EffectDescription": "Beim Einsatz des Resonanzskills wird Fusion-SCH um 30 % für 15s erhöht.",
         "FetterIcon": "/Game/Aki/UI/UIResources/Common/Image/IconElement/T_IconElementIce1.T_IconElementIce1",
-        "SimplyEffectDesc": "Beim Einsatz des Resonanz-Skills wird Fusion-SCH erhöht.",
+        "SimplyEffectDesc": "Beim Einsatz des Resonanzskills wird Fusion-SCH erhöht.",
         "EffectDescriptionParam": [
           "30%"
         ],
@@ -226,11 +263,15 @@
     "Leerdonner": {
       "EffectDescriptions": [
         "Electro-SCH wird um 10 % erhöht.",
-        "Beim Einsatz vom Schweren Angriff oder Resonanz-Skill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal."
+        "Beim Einsatz vom Schweren Angriff oder Resonanzskill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal."
       ],
       "DefineDescriptions": [
         "Eine Sonate aus einem verlorenen Zeitalter, die dem ungekrönten König gehört. Einige Stimmen scheinen vergessen zu sein, aber ihr Erwachen erfordert oft nur einen kurzen Abschnitt einer vertrauten Melodie.",
         "Eine laute, wilde, aber lebendige Sonate, die dem immer blühenden Leben gehört. Diejenigen, die behaupten, außergewöhnlich zu sein, zeigen oft wenig Geduld, um dem Ruf der Wildnis zu lauschen, bis diese Stimme nahe an ihrem Ohr ist."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Sierra-Böe": {
@@ -241,6 +282,10 @@
       "DefineDescriptions": [
         "Eine ergreifende, Trauer hervorrufende Sonate, die den einsamen Trauernden gehört. Wenn der Ruf nie beantwortet wird, müssen selbst die Flügel, die einst den Himmel durchquerten, auf den Boden fallen.",
         "Eine schwer fassbare, flüchtige Sonate, die den in den Frostnebeln Verlorenen gehört. Die illusorischen Traumländer sind viel kälter als die Realität. Eine unachtsame Berührung kann einen in einen nie endenden Traum fangen."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

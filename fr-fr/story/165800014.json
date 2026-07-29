@@ -1,0 +1,122 @@
+{
+  "Id": 165800014,
+  "Name": "Plis sur papier",
+  "Description": "Sigrika retourne dans sa chambre.<br>Son moment de vulnérabilité dans le Côté obscur de l'Académie repasse en boucle dans son esprit. Ses joues brûlent d'embarras. Même serrer sa peluche préférée contre elle ne suffit pas à faire disparaître ses rougeurs.<br>(C'est tellement humiliant... Non, Sigrika ! Tu dois t'excuser auprès de sénior et des autres qui se sont inquiétés pour toi.)<br>Sur cette pensée, elle ouvre ta fenêtre de discussion sur Canal de Marée.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800014,
+  "ShowQuestList": [],
+  "QuestDesc": "Plier un chat noir en papier... C'est si difficile...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 169
+      }
+    },
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 175
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Consulter le message de Sigrika"
+    },
+    {
+      "Title": "Parler à Sigrika"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "C'est pour toi !",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 467,
+              "PlotLineKey": "C'est un chat ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Oui, c'est moi qui l'ai fait !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Je t'en ai déjà parlé, non ? À propos du chat que j'ai rencontré du côté obscur.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Il m'a guidée longtemps. Quand le chemin a disparu, il m'a dit que, même s'il ne trouvait foyer, il savait où aller.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Ensuite, il a déployé ses petites ailes et s'est envolé vers un point lumineux au loin.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Tu m'as fait penser à ce chat.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "C'est pour ça que… je te donne ça.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 468,
+              "PlotLineKey": "Merci.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 469,
+              "PlotLineKey": "Je vais le garder précieusement.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Bon, je retourne à l'entraînement !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Si tu as besoin de moi, je serai régulièrement au terrain d'entraînement ces jours-ci. À plus tard !",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "Id": 165800014,
+  "Name": "Pliegues de papel",
+  "Description": "Sigrika vuelve a su habitación.<br>El momento de vulnerabilidad por el que pasó en el lado oscuro de la Academia se repite en bucle en su mente. Tiene tal rubor en las mejillas que ni siquiera le sirve abrazar a su peluche favorito.<br>(¡Qué humillante!... ¡No, Sigrika! Tienes que pedirle disculpas a {Male=mentor;Female=mentora} y a todos los que se han preocupado por ti).<br>Con ese pensamiento en la cabeza, te abre una ventana de chat en WavesLine.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800014,
+  "ShowQuestList": [],
+  "QuestDesc": "Hacer un gato negro con papel... no es nada fácil...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 169
+      }
+    },
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 175
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Lee el mensaje de Sigrika."
+    },
+    {
+      "Title": "Habla con Sigrika."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "¡Esto es para ti, {Male=mentor;Female=mentora}!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 467,
+              "PlotLineKey": "¿Es un gato?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "¡Sí! ¡Lo hice yo misma!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Ya te hablé antes sobre el gato negro que conocí en el Lado Oscuro, ¿verdad?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Me guio durante tanto tiempo. Cuando el sendero desapareció, me dijo que aunque ya no pudiera encontrar su hogar, aún sabía hacia dónde ir.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Así que desplegó sus pequeñas alas y se elevó hacia un punto de luz distante con resolución.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Tú me recuerdas al gato.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Por eso te lo hice.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 468,
+              "PlotLineKey": "Gracias.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 469,
+              "PlotLineKey": "Me lo quedaré.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "¡Oki, de vuelta a entrenar!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Sigrika",
+          "PlotLineKey": "Si me necesitas, estaré en el campo de entrenamiento estos días. ¡Nos vemos!",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

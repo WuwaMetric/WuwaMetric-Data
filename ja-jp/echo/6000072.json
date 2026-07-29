@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1BaoxiangguaiMd00501/CommonAnim/Stand2.Stand2",
   "TypeDescription": "音骸",
   "AttributesDescription": "装備することでステータスにボーナスが入り、音骸スキルも使用可能になりあらゆる能力が強化される。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31048_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31048_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31048_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31048_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31048_UI.T_IconMonsterHead732_31048_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31048_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31048_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -117,15 +118,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31048_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31048_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_31048_UI.MstSkil_31048_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20007601,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "35.66%",
+          "42.8%",
+          "49.93%",
+          "57.06%",
+          "64.2%"
+        ],
+        "Energy": [
+          0.89
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.3566
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "回折",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -145,8 +178,10 @@
         "FetterGroupName": "ミッドナイト・ベール",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 12,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_DarkAssist.T_IconElementAttri128_DarkAssist"
       },
       "Fetter": {
         "Id": 12,
@@ -184,8 +219,10 @@
         "FetterGroupName": "セレッシャル・アンサム",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 13,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCooperate.T_IconElementAttriCooperate",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cooperate.T_IconElementAttri128_Cooperate"
       },
       "Fetter": {
         "Id": 13,
@@ -225,8 +262,10 @@
         "FetterGroupName": "フロステッド・ハート",
         "AccessId": 202018,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 10,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceUltimateSkill.T_IconElementAttriIceUltimateSkill"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceUltimateSkill.T_IconElementAttriIceUltimateSkill",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceUltimateSkill.T_IconElementAttri128_IceUltimateSkill"
       },
       "Fetter": {
         "Id": 10,
@@ -255,6 +294,10 @@
       "DefineDescriptions": [
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "セレッシャル・アンサム": {
@@ -265,6 +308,10 @@
       "DefineDescriptions": [
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "フロステッド・ハート": {
@@ -275,6 +322,10 @@
       "DefineDescriptions": [
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

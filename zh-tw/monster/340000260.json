@@ -1,17 +1,17 @@
 {
   "Id": 340000260,
-  "Name": "Stay tuned",
+  "Name": "無銘探索者",
   "RarityId": 3,
   "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34026_UI.png",
-  "BigIcon": "0",
+  "BigIcon": "/Game/Aki/UI/UIResources/Common/Image/ImgBoss/T_Boss_34260_1.T_Boss_34260_1",
   "Tachine": "/Game/Aki/UI/UIResources/UiSingleTower/Image/T_UiSingleTowerMonster1_UI.T_UiSingleTowerMonster1_UI",
   "ElementIdArray": [
     4
   ],
   "MonsterEntityID": "branch3.1_670_Monster_Branch3.1_003",
   "MonsterPose": "0",
-  "UndiscoveredDes": "Stay tuned",
-  "DiscoveredDes": "Stay tuned",
+  "UndiscoveredDes": "封存於凍土之下的舊日殘骸，自我封閉的囚徒。",
+  "DiscoveredDes": "該敵人<span style=\"color:#c7ffed\";>氣動傷害</span><span style=\"color:#ffd12f;\" class=\"font-bold\">抗性提高</span>。<br>無銘探索者的受到【集諧·干涉】效果的層數上限增加2層。<br>當無銘探索者處於集諧·偏移的狀態時被諧度破壞命中，將被額外附加1層【集諧·干涉】。<br>每層【集諧·干涉】將使無銘探索者受到的最終傷害額外提升4%。<br>太空站如流星般墜落，連同那個時代的夢想一同深埋大地。<br>探索者也是懷抱著那夢想中的一員，曾將腳步踏至天外，於星海漫步。如今卻已被虛質浸染，棲身黑暗。<br>在最後的力量與理智流逝前，他顫抖著手，將艙體永遠封鎖。",
   "PerchId": [
     13
   ],
@@ -920,14 +920,19 @@
     }
   },
   "Rarity": "怒濤級（COST 4）",
+  "Element": {
+    "Id": 4,
+    "Name": "氣動",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+  },
   "Detection": {
     "Id": 340000260,
-    "BlueprintType": "branch3.1_670_Monster_Branch3.1_003",
-    "MarkId": 380102,
+    "BlueprintType": "branch3.1_670_Monster_Branch3.1_004",
+    "MarkId": 5042,
     "Name": "MonsterInfo_340000260_Name",
     "ShowReward": 7130,
     "BlueprintTypeList": [
-      "branch3.1_670_Monster_Branch3.1_003"
+      "branch3.1_670_Monster_Branch3.1_004"
     ],
     "EntityConfigId": 0,
     "DangerType": 2,
@@ -954,6 +959,20 @@
       "WorldLevelBonusId": 201001
     },
     "MonsterPropExtraRateId": 0,
-    "MonsterPropGrowthId": 3001
+    "MonsterPropGrowthId": 3001,
+    "FightMusics": {
+      "Type": "SwitchByTag",
+      "Element": [
+        {
+          "FightMusic": "boss_spaceman_p1",
+          "ActivateTag": "怪物.c230fb21.a64d95de"
+        },
+        {
+          "FightMusic": "boss_spaceman_p2",
+          "ActivateTag": "怪物.c230fb21.c123e67f"
+        }
+      ]
+    },
+    "FightMusicBanRadioMusic": true
   }
 }

@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1SheNiuMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Echo",
   "AttributesDescription": "Nach dem Ausrüsten werden Attribute, aktive Skills und spezifische Effektboni erhalten.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32053_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32053_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32053_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32053_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32053_UI.T_IconMonsterHead732_32053_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32053_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32053_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,9 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    24
+    24,
+    30,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -113,15 +116,107 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.T_MstSkil_32053_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012001,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "29.8%",
+          "35.76%",
+          "41.72%",
+          "47.68%",
+          "53.64%"
+        ],
+        "Energy": [
+          0.14
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.298
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20012002,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "7.45%",
+          "8.94%",
+          "10.43%",
+          "11.92%",
+          "13.41%"
+        ],
+        "Energy": [
+          0
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.0745
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 20012003,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "96.85%",
+          "116.22%",
+          "135.59%",
+          "154.96%",
+          "174.33%"
+        ],
+        "Energy": [
+          1.57
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.4527
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Spectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -139,10 +234,60 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Pakt des Neonlight-Sprungs",
-        "AccessId": 202028,
+        "AccessId": 202029,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 24,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_LightWeakness.T_IconElementAttri128_LightWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 30,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 302
+          },
+          {
+            "Key": 5,
+            "Value": 305
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Wünsche im stillen Schneefall",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 30,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceA1.T_IconElementAttriIceA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceA1.T_IconElementAttri128_IceA1"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Filmrolle der fragmentierten Erinnerungen",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
@@ -151,11 +296,43 @@
     "Pakt des Neonlight-Sprungs": {
       "EffectDescriptions": [
         "Erhöht den Spectro-SCH um 10%",
-        "Das Ausführen des Outro-Skills erhöht den ANG des als Nächstes eingewechselten Resonators um 15%, wobei jeder Punkt des Harmoniebruchs den ANG zusätzlich um 0.3% erhöht, bis zu einem Maximum von 15%. Dieser Effekt hält 15 s lang an und endet vorzeitig, wenn der Resonator ausgewechselt wird."
+        "Der Einsatz des Outro-Skills erhöht den ANG des als Nächstes eingewechselten Resonators um 15%, wobei jeder Punkt des Harmoniebruchs den ANG zusätzlich um 0.3% erhöht, bis zu einem Maximum von 15%. Dieser Effekt hält 15 s lang an und endet vorzeitig, wenn der Resonator ausgewechselt wird."
       ],
       "DefineDescriptions": [
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Wünsche im stillen Schneefall": {
+      "EffectDescriptions": [
+        "Glacio-SCH + 10%.",
+        "Belegt der Träger einen Gegner mit Glacio-Reibung, erhöht sich sein eigener Glacio-SCH 15 Sek. lang um 10% und er erhält den Effekt „Schneefall“. Dieser Effekt hält 15 Sek. an und kann einmal alle 25 Sek. ausgelöst werden.<br>Während „Schneefall“ aktiv ist:<br>- Beim Verursachen von Resonanzbefreiungs-SCH wird „Schneefall“ entfernt und die Krit.-Rate des Trägers 6 Sek. lang um 25% erhöht. Beim Verursachen des Resonanzbefreiungsschadens wird dieser Effekt um 4 Sek. verlängert, einmal pro 0.5 Sek. auslösbar. Nach dem Ende ist dieser Effekt bis zu 6-mal auslösbar.<br>- Nach dem Einsatz des Outro-Skills wird „Schneefall“ entfernt und der Glacio-SCH des nächsten Resonators 15 Sek. lang um 25% erhöht. <br>Beim Entfernen von „Schneefall“ kann jeweils nur einer der oben genannten Effekte ausgelöst werden."
+      ],
+      "DefineDescriptions": [
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Filmrolle der fragmentierten Erinnerungen": {
+      "EffectDescriptions": [
+        "ANG + 10%.",
+        "Das Verursachen von Klangriss: Verschiebung oder Klanglast: Verschiebung auf Feinde erhöht die Harmoniebruch-Verstärkung der Resonatoren im Team um 20 für 30 Sek. Effekte mit dem gleichen Namen können nicht gestapelt werden."
+      ],
+      "DefineDescriptions": [
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

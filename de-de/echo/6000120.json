@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/ElitePro/MP1ShijilongMd00101/CommonAnim/Stand.Stand",
   "TypeDescription": "Echo",
   "AttributesDescription": "Nach dem Ausrüsten werden Attribute, aktive Skills und spezifische Effektboni erhalten.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32044_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32044_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32044_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32044_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32044_UI.T_IconMonsterHead732_32044_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32044_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32044_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -115,15 +116,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32044_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32044_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32044_UI.T_MstSkil_32044_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20009801,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "152%",
+          "182.4%",
+          "212.8%",
+          "243.2%",
+          "273.6%"
+        ],
+        "Energy": [
+          3.8
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.52
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Spectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -143,8 +176,10 @@
         "FetterGroupName": "Flammender Klauenabdruck",
         "AccessId": 202022,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 18,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireUltimateSkill.T_IconElementAttriFireUltimateSkill"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireUltimateSkill.T_IconElementAttriFireUltimateSkill",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireUltimateSkill.T_IconElementAttri128_FireUltimateSkill"
       },
       "Fetter": {
         "Id": 18,
@@ -180,8 +215,10 @@
         "FetterGroupName": "Schatten des Flammenflügels",
         "AccessId": 202026,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 22,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA.T_IconElementAttriFireA"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA.T_IconElementAttriFireA",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA.T_IconElementAttri128_FireA"
       },
       "Fetter": null
     }
@@ -195,6 +232,10 @@
       "DefineDescriptions": [
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Schatten des Flammenflügels": {
@@ -203,6 +244,9 @@
       ],
       "DefineDescriptions": [
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        3
       ]
     }
   }

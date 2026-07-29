@@ -22,7 +22,7 @@
         {
           "Id": 2,
           "Speaker": "Celo",
-          "PlotLineKey": "Okay, okay. Wie wäre es, wenn Youde diesmal …",
+          "PlotLineKey": "Okay, okay. Wie wäre es, wenn Jode diesmal …",
           "PlayVoice": false,
           "Options": []
         },
@@ -142,7 +142,7 @@
         {
           "Id": 16,
           "Speaker": "Celo",
-          "PlotLineKey": "Als {Male=Sucher;Female=Sucherin} muss man überlegen, wo die anderen wohl hingehen würden.",
+          "PlotLineKey": "Als {Male=Sucher;Female=Sucherin} musst du überlegen, wo die anderen wohl hingehen würden.",
           "PlayVoice": false,
           "Options": []
         },
@@ -169,26 +169,122 @@
       ]
     },
     {
+      "Title": "Finde alle Kinder, um den „Schatz“ zu erhalten."
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
+          "Speaker": "Pippi",
+          "PlotLineKey": "Juhu! Endlich hat Celo auch mal verloren!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
           "Speaker": "Celo",
-          "PlotLineKey": "Bist du bereit, {Male=Mister;Female=Miss}? … Das Spiel dauert fünf Minuten.",
+          "PlotLineKey": "Hey, worüber freut ihr euch so? Wir wurden alle erwischt. Wir sind doch auf derselben Seite!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Jode",
+          "PlotLineKey": "Da das Spiel vorbei ist, sind wir nicht mehr auf derselben Seite. Juhu, Celo hat verloren!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Celo",
+          "PlotLineKey": "… Na schön. Da {Male=dieser Mister;Female=diese Miss} gewonnen hat, sollten wir unser Versprechen halten.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Celo",
+          "PlotLineKey": "Hier, bitte, unser Schatz …",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Celo kramt eine Weile in seiner Tasche herum, bevor er schließlich ein mechanisches Teil herausholt und es dir gibt.",
           "PlayVoice": false,
           "Options": [
             {
-              "TextId": 24,
-              "PlotLineKey": "Spiel starten.",
+              "TextId": 60,
+              "PlotLineKey": "Das ist der Schatz?",
               "PlayVoice": false,
-              "JumpToId": null
+              "JumpToId": 7
             },
             {
-              "TextId": 25,
-              "PlotLineKey": "Ich bin noch nicht bereit.",
+              "TextId": 61,
+              "PlotLineKey": "Ist das eine Art royanische Tradition?",
+              "PlayVoice": false,
+              "JumpToId": 9
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Celo",
+          "PlotLineKey": "Das ist der Schatz. Bis heute wussten nur wir drei davon. Jetzt sind wir zu viert.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Celo",
+          "PlotLineKey": "Dieses Teil ist ein wenig anders als das, was der Exoschreiter hat, und da sind komische Zahlen drauf. Wir dachten, es sei etwas Besonderes, also haben wir es behalten.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 9,
+          "Speaker": "Celo",
+          "PlotLineKey": "Das hat nichts mit Tradition zu tun. Wir haben es gefunden, als wir die Gegend erkundet haben.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Celo",
+          "PlotLineKey": "Dieses Teil ist ein wenig anders als das, was der Exoschreiter hat, und da sind komische Zahlen drauf. Wir dachten, es sei etwas Besonderes, also haben wir es behalten.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 11,
+          "Speaker": "Celo",
+          "PlotLineKey": "Was ist los, {Male=Mister;Female=Miss}? Du siehst enttäuscht aus …",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 62,
+              "PlotLineKey": "(Ich wusste, ich hätte mir keine Hoffnungen machen sollen.)",
               "PlayVoice": false,
               "JumpToId": null
             }
           ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Celo",
+          "PlotLineKey": "Sei nicht enttäuscht. Vielleicht ist dieses Teil ja ein Hinweis auf einen echten Schatz? Sieh dir mal die komischen Zahlen darauf an.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Celo",
+          "PlotLineKey": "Ich werde mir ein neues Versteck suchen. Falls du mal wieder Verstecken spielen willst, {Male=Mister;Female=Miss}, komm einfach vorbei! Bis dann!",
+          "PlayVoice": false,
+          "Options": []
         }
       ]
     },
@@ -229,6 +325,39 @@
           ]
         }
       ]
+    },
+    {
+      "Title": "Sprich mit Celo, um das Spiel zu starten."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Celo",
+          "PlotLineKey": "Bist du bereit, {Male=Mister;Female=Miss}? … Das Spiel dauert fünf Minuten.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 24,
+              "PlotLineKey": "Spiel starten.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 25,
+              "PlotLineKey": "Ich bin noch nicht bereit.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Finde alle Kinder innerhalb des Zeitlimits."
+    },
+    {
+      "Title": "Sprich mit Celo, um das Spiel zu starten."
     },
     {
       "Dialogues": [

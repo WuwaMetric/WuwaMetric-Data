@@ -1,0 +1,1826 @@
+{
+  "Id": 211850007,
+  "Name": "Message perdu dans la lueur",
+  "Description": "Reynard, étudiant au Département des matières du néant, est coincé dans un arbre au sommet d'une falaise. Il attend désespérément qu'on lui vienne en aide...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850007,
+  "ShowQuestList": [],
+  "QuestDesc": "Reynard, étudiant au Département des matières du néant, est coincé dans un arbre au sommet d'une falaise. Il attend désespérément qu'on lui vienne en aide...",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100040,
+      "PreQuestName": "Éclats stellaires du passé"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Consulter le message étrange"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Manifestement, l'expéditeur cherchait à joindre les services d'urgence, mais il a dû utiliser le mauvais compte du Canal de Marée.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "C’est peut-être un piège, mais s’il dit la vérité, ce Reynard est en danger.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "S'il a vraiment besoin d’aide… vous feriez mieux d’aller jeter un coup d’œil.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Visiter la première victime potentielle"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Enchanté, Mademoiselle Pami. Moi, c’est Reynard, et voici {PlayerName}, {Male=mon partenaire;Female=ma partenaire}. C’est moi qui vous ai contactée tout à l’heure.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Pami",
+          "PlotLineKey": "Reynard… ah oui, c’est toi qui posais des questions sur le collier « pillé » pour ta thèse. Tu voulais quoi exactement ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Oui, c’est moi. Sans vouloir être indiscret, pourquoi tu tenais tant à le récupérer ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Pami",
+          "PlotLineKey": "Ce collier était à ma sœur, qui est décédée. Elle avait promis qu’il reviendrait un jour à Papani. Maintenant que je suis sa tutrice, j’ai tenu à ce qu’elle ait cet objet qui avait appartenu à sa mère.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je vois… ta sœur… toutes mes condoléances. Désolé, j’avais une autre question : tu as payé combien pour ce service ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Pami",
+          "PlotLineKey": "Ça coûtait cher. 16 000 crédits coquilles. Avec une somme pareille, j’aurais pu acheter cent colliers neufs, mais pour Papani et moi… seul celui-ci avait une vraie valeur.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Reynard",
+          "PlotLineKey": "D'accord. Dernière chose : tu peux me raconter comment ça s'est passé ? T'avais rendez-vous où, et il ressemblait à quoi, le pilleur ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Pami",
+          "PlotLineKey": "Attends… toutes ces questions, c’est vraiment pour ton projet ? Y a un problème avec le collier ? Ou avec la transaction ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Eh bien, euh… en fait, mon projet est… euh… {PlayerName}, un coup de main ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 448,
+              "PlotLineKey": "On soupçonne que le collier est un faux.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 449,
+              "PlotLineKey": "On enquête sur les profits illégaux du pillage.",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "On a des raisons de penser que le collier est peut-être faux. On est en train de vérifier. Si c’est le cas, on vous tient au courant.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Pami",
+          "PlotLineKey": "Un faux… Franchement, ça m’étonnerait pas. C’est même un soulagement de l’entendre de quelqu’un d’autre.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Les pilleurs font payer beaucoup trop cher. L'enquête est en cours.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Pami",
+          "PlotLineKey": "Même si c'est le cas, ça ne me surprend pas que ce soit un faux. Payer pour récupérer des objets perdus dans les tempêtes de néant ? C'est trop beau pour être vrai. Pas étonnant qu'ils n'aient pas pu trouver le collier.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 14,
+          "Speaker": "Pami",
+          "PlotLineKey": "Pour répondre à votre question, nous nous sommes donné rendez-vous aux Terres scellées, pas très loin d'ici. C'était une femme, on aurait dit une étudiante royanne. Le teint très pâle, avec une gravure sur le bras. C'est tout ce que je sais.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Pami",
+          "PlotLineKey": "Vous croyez que je pourrais récupérer mon argent ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Bien sûr ! {PlayerName} est spécialisé dans ce genre d'enquête. On va résoudre cette affaire et récupérer votre argent. Mais avant, on pourrait voir le collier ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Pami",
+          "PlotLineKey": "Papani l'a sur elle. Elle est par là. Elle étudie les composants de l'Exoarpenteur… mais quoi que vous fassiez, surtout, ne lui faites pas part de vos doutes.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Pami",
+          "PlotLineKey": "Elle est trop heureuse en ce moment. C'est tellement facile de berner les enfants. Elle croit vraiment que ses parents sont avec elle, maintenant qu'elle a retrouvé le collier. Je ne veux pas qu'elle soit détruite",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Reynard",
+          "PlotLineKey": "On comprend tout à fait. On lui dira rien.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "(Facultatif) Parler à Reynard"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "On y va, {PlayerName}? Au boulot.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 97,
+              "PlotLineKey": "Question : comment vous avez atterri sur cette branche ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ah ça, la dernière transaction s'est faite dans le coin, du coup j'ai voulu installer une caméra cachée pour avoir des preuves.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Mais une fois monté dans l’arbre, je n’arrivais plus à descendre, du coup j’ai crié à l’aide.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Bref ! La première victime doit être près des Terres scellées. Allons-y.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Sauver Reynard"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Terre ferme ! Merci, mon {Male=ami;Female=amie}. Vous montez sacrément bien ! On dirait {Male=le célèbre Cavalier;Female=la célèbre Cavalière} du Ver du Néant.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 417,
+              "PlotLineKey": "Je <i>suis</i> {Male=le cavalier;Female=la cavalière} du ver du néant.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Sérieux ? Montrez-moi ça… Cheveux noirs, pupilles dorées, une entrée fracassante, du talent à cheval… C’est donc bien vous !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ça veut dire que j'ai été sauvé par {Male=le légendaire invité de Huanglong, le lauréat de Ragunna, le champion de Septimont, le Tonnerre sombre, le nouveau le plus fort;Female=la légendaire invitée de Huanglong, la lauréate de Ragunna, la championne de Septimont, le Tonnerre sombre, la nouvelle la plus forte} et Neuvième grand mystère de l'Académie Brandétoile ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "J’arrive pas à croire que l’équipe de secours ait des gars de votre trempe ! J’ai eu de la chance que ce soit vous qui veniez m’aider. Ma mission est… un peu délicate. Mais ça ne vous posera pas de problème, hein ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 418,
+              "PlotLineKey": "Ces titres sont beaucoup trop longs…",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 419,
+              "PlotLineKey": "Je ne fais pas partie de l'équipe de secours.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 420,
+              "PlotLineKey": "Pourquoi tant de mystère ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Écoutez, je ne travaille pas pour l'équipe de secours. J'ai juste vu vos messages sur le Canal de Marée et je suis venu voir comment vous alliez. Que faites-vous ici pour en faire tout un mystère ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Quoi ?! J’ai merdé ? J’ai inversé les coordonnées… Désolé de vous avoir dérangé pour rien, mais merci de m’avoir sauvé la vie.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Pour ce qui est de ce mystère… enfin, techniquement, je mène ma propre enquête. Mais ce n’est pas vraiment une excuse pour demander des congés à mon mentor ou au chef d’expédition.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je veux pas mentir à la personne qui m’a sauvé la vie… mais moins y a de gens au courant que j’ai loupé mon service, mieux ça vaut.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Mais du coup, puisque vous êtes là, et que vous êtes… vous, j’aurais bien besoin d’un coup de main pour mes recherches.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 421,
+              "PlotLineKey": "C'est-à-dire ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je soupçonne un groupe d'arnaqueurs de sévir dans les Plaines de Dimmr. Ils ciblent les familles des victimes des tempêtes du Néant et leur promettent de récupérer leurs objets perdus.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 422,
+              "PlotLineKey": "Leurs affaires perdues dans les tempêtes ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 423,
+              "PlotLineKey": "Des arnaqueurs ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Les objets perdus ont été balayés dans les tempêtes et retrouvés dans les Plaines de Dimmr : colis, provisions, gros équipement… et même les biens personnels des victimes.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Reynard",
+          "PlotLineKey": "J'ai vu une annonce d'un type qui se fait appeler « Récupérateur » et qui promet de retrouver les objets perdus. Sauf que l'objet qu'il m'a aidé à récupérer, c'était un faux. 20 000 crédits coquilles pour rien !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Reynard",
+          "PlotLineKey": "J'ai essayé de l'avoir par message pour qu'elle m'explique, mais elle m'a bloqué ! Je ne vais pas céder.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Un pote du club de paranormal m’a dit que vous aviez un vrai don pour les enquêtes. Puisque le destin nous a mis sur la même route, vous voulez bien m’aider à démasquer ces arnaqueurs ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 424,
+              "PlotLineKey": "Comment êtes-vous sûr que c'était faux ?",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 425,
+              "PlotLineKey": "Avec plaisir.",
+              "PlayVoice": false,
+              "JumpToId": 19
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Mon mentor travaille sur ce qu’il appelle le « flux des tempêtes du néant », la « restauration des fréquences » et la « récupération d’objets ». Il nous a confié une mission de terrain…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Nous devions récupérer les balises de positionnement qu’il avait déployées dans les zones de tempête, en utilisant les tempêtes de néant passées et les données d’étude pour affiner l’algorithme.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ça avait l'air très pénible, et puis, j'ai vu cette publication… alors j'ai voulu prendre un raccourci. Les balises qu'elle a « trouvées » étaient des répliques de mauvaise qualité. Les numéros de série ne correspondaient pas.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 426,
+              "PlotLineKey": "C'est contraire à l'intégrité académique.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 427,
+              "PlotLineKey": "Vous avez eu ce que vous méritiez.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Oui, je sais… c’était une erreur de jugement. Je suis prêt à faire ce qu’on attend de moi et j’accepte la sanction que l’académie va me donner, mais cette arnaqueuse… pas question qu’elle s’en sorte comme ça !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 428,
+              "PlotLineKey": "D'accord. Je vais vous aider.",
+              "PlayVoice": false,
+              "JumpToId": 19
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Merci ! Je vous fais un virement pour couvrir les frais d'enquête, promis !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Pendant la transaction, j'étais tellement paniqué que j'ai même pas vraiment vu son visage. Quelle erreur de ma part…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ces derniers jours, j’ai récupéré des infos sur des victimes potentielles. Je vais leur parler pour essayer de remonter la piste de l’arnaqueuse.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Après avoir un peu grimpé, vous atteignez la branche et posez le pauvre homme, tout tremblant, en lieu sûr. Il a tellement les dents qui claquent qu’il n’arrive même pas à parler.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Se rendre au lieu indiqué dans le message"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "À l'aide… Aidez-moi !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Y a quelqu'un ? Aidez-moi, s'il vous plaît… Je peux pas descendre.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C’est le moment idéal pour que mon débitmètre me lâche… Quel enfer… Arrrgh !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Trouver Papani"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Papani",
+          "PlotLineKey": "Oh, bonjour ! Vous êtes là pour m’aider à briser la glace ? C’est vraiment gentil !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "En fait, on voulait juste…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Papani",
+          "PlotLineKey": "Pas de souci, prenez votre temps ! Si vous avez besoin d’un coup de main, je serai ravie de vous aider.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Papani",
+          "PlotLineKey": "Mais je me suis juré de ne rien faire d’autre avant d’avoir découvert ce qui se cache dans cette glace.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Papani",
+          "PlotLineKey": "Je n’arrive pas à la casser. Mais puisque vous êtes là… vous pourriez aider une pauvre petite fille ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Papani",
+          "PlotLineKey": "Vous brisez la glace à ma place, héhé !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Waouh… D'accord, mais c'est pas vraiment mon truc. {PlayerName}, je vous laisse gérer.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Utiliser la projection d'Écho pour briser le bloc de glace"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Papani",
+          "PlotLineKey": "Ouah ! Un coffre au trésor ! Vite, regardons ce qu'il contient !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Papani"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Papani",
+          "PlotLineKey": "Vous êtes au top ! Après les six héliodiques, mes parents et Sigrika… t'es clairement la dixième personne la plus intelligente !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Papani",
+          "PlotLineKey": "Comment puis-je vous rendre la pareille ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "On aimerait bien jeter un coup d’œil à ton collier !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Papani",
+          "PlotLineKey": "Mon collier ? Plein de Royan en portent un. Y a rien de spécial. D'ailleurs, vous saviez qu'il était à ma mère ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 126,
+              "PlotLineKey": "Vous le saviez déjà ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Papani",
+          "PlotLineKey": "Ben oui ! Tata Pami a dit qu’il était à ma mère, mais c’est pas possible. Ma mère m’a donné son collier y a très longtemps.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Papani",
+          "PlotLineKey": "C’est elle qui me l’avait offert pour mon anniversaire, juste avant son dernier voyage. Tata Pami ne le savait pas, et comme je ne le mets jamais, elle a dû se tromper",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Papani",
+          "PlotLineKey": "Pff… Des fois, les adultes, ils sont trop tête en l'air. J'sais pas pourquoi Tata Pami était persuadée que c'était à maman.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Quoi ? Mais si tu savais que c'était pas à lui, pourquoi t'étais si chaud pour le retrouver ? Et pourquoi tu portes ce faux au lieu du vrai ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Papani",
+          "PlotLineKey": "C'est clair ! Rien que de voir le collier que ma mère m'a laissé, ça me rend triste, alors je ne veux pas le porter.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Papani",
+          "PlotLineKey": "Mais celui-ci, c’est un collier que ma tante m’a offert, et je suis trop contente de le porter ! Le collier de maman et celui de tata… je les aime tous les deux !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Papani",
+          "PlotLineKey": "Mais dis rien à Tata Pami, hein ? Ça reste entre nous.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Pourquoi ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Papani",
+          "PlotLineKey": "Pff, c’est juste que ça la rend heureuse de croire que j’y connais rien. Si elle découvre que je sais la vérité, son petit bonheur s’envole.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Reynard",
+          "PlotLineKey": "J'en ai la tête qui tourne ! Mais d'accord, nous ne dirons rien. {PlayerName} et moi ne dirons rien à Mlle Pami.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Papani",
+          "PlotLineKey": "Merci !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Papani vous adresse un grand sourire tendre avant de s'en aller.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Pami et Papani se protègent l’une l’autre en gardant des secrets… bizarrement, ce faux collier les rend plus heureuses. Je m’y attendais pas.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 127,
+              "PlotLineKey": "Ce n’est pas le faux objet qui leur a apporté le bonheur.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 128,
+              "PlotLineKey": "Ils ont dérobé 16 000 crédits coquilles à Pami.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "C'est pas l'objet faux qui leur a fait plaisir, c'est à quel point elles comptent l'une pour l'autre. Et puis Pami a perdu 16 000 crédits coquilles, c'est une somme de ouf pour un mensonge.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C'est vrai. Celles qui font le bonheur et qui sont là l'une pour l'autre, c'est Pami et Papani. Ces arnaqueurs ne font pas le bonheur.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 129,
+              "PlotLineKey": "Alors, qu'est-ce qu'on fait, maintenant ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Pami a évoqué une étudiante royanne au teint pâle… Sûrement la même personne que j'ai rencontrée.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Reynard",
+          "PlotLineKey": "On manque de pistes. Direction le Crêt Silencieux pour la prochaine victime. Il est censé inspecter du matériel de relevé là-bas.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Visiter la deuxième victime potentielle"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Il devrait déjà être là. Et en plus, il ne répond pas à ses messages. Peut-être qu'il a été retenu par quelque chose.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "{PlayerName}, allons voir du côté du matériel de relevé.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Trouver le personnel de l'académie"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "{PlayerName}, regarde ! Y'a un support juste devant !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler au personnel"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Personnel de soutien blessé",
+          "PlotLineKey": "Kof kof… Reculez… Y a un essaim d’Exonuée juste là. C’est trop dangereux pour des étudiants ordinaires.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 135,
+              "PlotLineKey": "Je peux m'en occuper.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Oui. {PlayerName} est {Male=le cavalier;Female=la cavalière} du Ver du Néant. Se débarrasser de quelques Exonuées, c’est une simple promenade de santé pour {Male=lui;Female=elle}. Je vais l’aider !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Dis donc, tu saurais pas où est Joss ? On avait rendez-vous, mais…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Joss",
+          "PlotLineKey": "C’est moi, Joss… Ah, c’est vous, Reynard ? Quel soulagement ! Si vous pouvez m’aider, on pourra peut-être sauver le matos de relevé.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C’est comme si c’était déjà fait ! Protéger le matériel de recherche, c’est le devoir de tout élève de Brandétoile.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Se rendre au site de réparation"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Joss, est-ce que je peux jeter un œil à l’objet que vous avez trouvé ? Je dois relever l’usure due aux tempêtes de néant et à l’environnement.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Joss",
+          "PlotLineKey": "Bien sûr, mais fais attention. C’est une montre de… Eh, où elle est passée, ma montre de poche ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Joss",
+          "PlotLineKey": "Le point d'inspection… C'est là que j'ai dû la perdre… L'Exonuée !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Joss",
+          "PlotLineKey": "Non… Yimina… pas question de te perdre encore une fois.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Joss, du calme ! On va vous aider à retrouver votre montre.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Vaincre les Exonuées incontrôlables"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "{PlayerName}, attention !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Joss",
+          "PlotLineKey": "Que personne n'ose jamais me prendre Yimina.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Calmer Joss"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Joss",
+          "PlotLineKey": "Yimina… Je suis sincèrement désolé de t'avoir laissée ici. Pardonne-moi, je suis désolé…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(Joss rougit et ne s'arrête plus de s'excuser auprès d'une montre de poche usée, faisant abstraction de la bataille et du chaos qui se répand autour de lui.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(Au bout de quelques minutes, Joss semble revenir à la réalité, mais il tient tout de même la montre bien serrée.)",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 155,
+              "PlotLineKey": "Quelle est l'histoire de cette montre ?",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 156,
+              "PlotLineKey": "Votre réaction était un peu…",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 157,
+              "PlotLineKey": "Peut-on jeter un œil à la montre ?",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Joss, vous voulez bien nous raconter l'histoire de cette montre ? Yimina, c'était la propriétaire ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Joss",
+          "PlotLineKey": "C’est une histoire comme tant d’autres. Un jeune de l’équipe de soutien à la station des Terres Givrées craque pour une chercheuse brillante. Tout roulait, jusqu’à ce que…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Joss",
+          "PlotLineKey": "Paraît qu’elle aurait quitté la route, engloutie par la Tempête du Néant… Bah, c’était la personne la plus méticuleuse au monde, jamais elle n’aurait pu…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Joss",
+          "PlotLineKey": "Tout ça, c'était ma faute. Je lui avais dit qu'une surprise l'attendait à son retour. Mais la tempête l'a retardée, du coup elle a changé d'itinéraire pour me rejoindre plus vite…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Joss",
+          "PlotLineKey": "Elle n'a rien laissé derrière elle… à l'exception d'une cassette.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Mais maintenant, vous avez la montre de poche.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 10,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Joss, vous aviez pas l’air très bien…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Joss",
+          "PlotLineKey": "Trouble du chagrin éternel. Voilà le diagnostic officiel qu’on m’a posé après le départ de Yimina. Ça ne m’était plus arrivé depuis longtemps.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Joss",
+          "PlotLineKey": "Franchement, je me suis senti mieux quand j’ai retrouvé la montre. Je me suis même senti assez en forme pour retourner bosser.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 13,
+          "Speaker": "Joss",
+          "PlotLineKey": "Oh, la montre… ah oui, pardon. Vous vouliez la voir, c'est ça ? Vous voulez voir son état ? Tenez, prenez-la. Mais faites attention, hein.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Joss, vous vous souvienez de la personne qui vous l’a apportée ? C’était une étudiante Royanne ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Joss",
+          "PlotLineKey": "Une étudiante ? Non, plutôt un homme d'âge mûr, costaud, en tenue de l'équipe de soutien. Mais je ne le connaissais pas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Un homme ? Non, ils étaient plusieurs… Vous avez remarqué quelque chose de particulier pendant la transaction ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Joss",
+          "PlotLineKey": "Non, rien de spécial. Je l'ai payé et il m'a rendu la montre. Le seul truc à signaler, ce serait les codes qu'on a utilisés.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Joss",
+          "PlotLineKey": "« 7195, une Griffouronne ». « 5535, trois Couronuages ». Il a dit que le service était si demandé qu'il était impossible de passer commande sans les codes de référence.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ah, des codes de référence… Merci Joss, c’est pile ce qu’il me fallait.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Reynard au sujet de Joss"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Vous venez seulement de lui parler de la transaction, là…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Oui, je ne voulais pas lui mettre la puce à l'oreille. Si cette montre est vraiment fausse, je ne suis pas sûr que Joss le prenne très bien.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 172,
+              "PlotLineKey": "Alors, cette montre de poche…",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 173,
+              "PlotLineKey": "Qu'est-ce qu'on fait, maintenant ?",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je suis quasi sûre que c’est une contrefaçon. L’écran intérieur est cassé, alors que l’intérieur du boîtier est pratiquement intact.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Si c'était à cause d'une tempête de néant ou juste de l'usure normale, il n'y aurait pas que l'écran qui serait abîmé. Le boîtier en métal serait marqué, lui aussi.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je vous fous ma main à couper que si on ouvre l’arrière, la puce et la mémoire ont cramé. Il pourra jamais voir les photos de Yimina sur ce truc. Jamais.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 174,
+              "PlotLineKey": "On dirait que ça vous contrarie.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Vous avez l'œil, {PlayerName}. C'est juste que… je me demande si, nous aussi, on ne devrait pas s'attacher à un objet comme Joss, pour soulager notre peine…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Quand on a perdu ce qui a vraiment de la valeur, ne vaut-il pas mieux se raccrocher à un mensonge que de n’avoir rien du tout ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je ne défends pas les arnaqueurs, hein, surtout qu'ils pratiquent des prix de fou, mais je n'arrête pas de me demander ce que deviendrait Joss si on lui enlevait cet « espoir ».",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "L'espoir ne devrait pas reposer sur des mensonges. D'ailleurs, vos recherches sont censées apaiser la douleur qu'ont semée les tempêtes du néant.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 10
+        },
+        {
+          "Id": 10,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C'est vrai. J'ai une idée. Il est difficile de trouver ces récupérateurs. On ne trouvera sans doute pas d'autre information, maintenant.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Puisqu'on a les codes de Joss, autant prendre les devants plutôt que d'enquêter à l'aveugle.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 175,
+              "PlotLineKey": "Vous cherchez à les piéger ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Tout à fait ! {PlayerName}, personne ne me comprend mieux que vous !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Le plan est simple, en quatre étapes : passer une fausse commande, rencontrer le contact, le filer jusqu’à sa planque, et l’anéantir !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Pour le code, on prend « 7195, une Griffouronne ». Et pour l’objet perdu, on demandera une balise de localisation. Ils m’en ont déjà fait des fausses, donc ça devrait être rapide. Le reste, c’est vous qui voyez !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Attendre le contact au lieu et à l'heure convenus"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Contact",
+          "PlotLineKey": "Voici ce que vous avez demandé. Vous avez l'argent ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 368,
+              "PlotLineKey": "Lui donner l'argent.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Contact",
+          "PlotLineKey": "Bon. Ce qui est perdu ne se retrouve jamais dans le même état. Pas la peine de ressasser le passé. Merci pour votre confiance.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Le contact vous parle dans un murmure rauque et étrange, comme pour faire preuve de pitié et partager votre douleur.<br>Une fois qu'il s'est éloigné, Reynard avance, les muscles tendus, le regard enragé.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Comment ils peuvent dire des trucs pareils ? Ça me dégoûte… comme si on m’avait forcé à bouffer du poisson « Ouverture dangereuse » !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 369,
+              "PlotLineKey": "Ils vont bientôt en payer les conséquences.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 370,
+              "PlotLineKey": "Rattrapons-le.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Suivre les parias"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C'est ça, par ici ! On suit.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Envoyer un message au « récupérateur »"
+    },
+    {
+      "Title": "Attendre jusqu'à demain pour le rendez-vous"
+    },
+    {
+      "Title": "Suivre les parias jusqu'à leur repaire"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Paria (homme)",
+          "PlotLineKey": "Tiens, qui voilà ! Alors, t'as bien pêché ? Ça valait le coup ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Contact",
+          "PlotLineKey": "C'était juste un élève qui faisait ça pour son devoir, sûrement. Mon compliment, il s'en fichait complètement.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Paria (homme)",
+          "PlotLineKey": "Bon, ne perdons pas plus de temps là-dessus. Concentrons-nous sur les « gros poissons » comme Joss, ceux qui sont aveuglés par leur douleur. Ce sont eux qui rapportent gros.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Paria (femme)",
+          "PlotLineKey": "Ah ! Celui-là, c'est pas le couteau le plus aiguisé du tiroir ! On lui a refilé un vieux tas de ferraille pour 30 000 crédits coquilles !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ils se foutent de sa gueule, les enfoirés ! Quelle bande de sales cons arrogants !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Reynard",
+          "PlotLineKey": "{PlayerName}, allez, on va leur en mettre plein la vue. Ils vont moins rigoler, tiens !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Vaincre les parias"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "{PlayerName}, on les anéantit !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Alors, c'est qui les 'gros poissons' maintenant ? Rigolez, rigolez… mais je veux connaître la suite, moi !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Paria (homme)",
+          "PlotLineKey": "J’avoue que vous êtes plus malins que vous n’en avez l’air. Bon, on jette l’éponge, c’est bon.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Donnez-moi vos terminaux !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Parias",
+          "PlotLineKey": "…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "(Les parias s'obstinent à ne pas ouvrir la bouche. Reynard les fouille rapidement, mais ne trouve rien.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Toujours rien ? Un endroit aussi grand, ils ont forcément caché quelque chose. {PlayerName}, on fait quoi maintenant ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(Reynard vous lance un regard interrogateur, vraisemblablement pas encore prêt à interroger les parias en utilisant des méthodes plus musclées.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Le senseur devrait aider.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Je m'en occupe.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Examiner l'appareil"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "{PlayerName}… Oh là là, le pauvre petit… Faut que je le voie. *sniff*",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Mais je l'ai pas, le lance-pierre de Jacob. Qu'est-ce que je vais lui dire quand je le rencontrerai ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 479,
+              "PlotLineKey": "Un petit mensonge.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 480,
+              "PlotLineKey": "Un grand espoir.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Il y a largement assez de pièces ici pour fabriquer un lance-pierre qui correspond à la description.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Lui mentir… Je vois. Comme avec Joss.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Dis-lui qu'il n'a pas besoin d'économiser ses crédits coquilles pour avoir le lance-pierre. Et même si ce n'est pas pour tout de suite, tu peux l'aider à le retrouver.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Vous avez raison. L'espoir ne devrait pas reposer sur des mensonges. Et mes recherches sont censées apaiser la douleur qu'ont répandue les tempêtes du néant.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je comprends maintenant. Allons voir Mojel.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C’était vachement bien planqué… Voyons voir… relevés bancaires, historique des transactions… Ouf, heureusement qu’ils n’ont pas trop dépensé. Je devrais récupérer la plus grande partie de mon argent.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "On va enfin pouvoir rendre l'argent à qui de droit.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Attends, c’est quoi ça ? Une commande à l’ancienne ? Par lettre ?",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Aller au lieu de réunion avec Mojel"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Les parias sont obligés de montrer comment fabriquer un lance-pierre. Reynard réussit à en reproduire un.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Salut Mojel, ici Reynard, le récupérateur. Je te présente mon {Male=ami;Female=amie} {PlayerName}. On a retrouvé le lance-pierre de Jacob.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Mojel",
+          "PlotLineKey": "Tenez, le lance-pierre de Jacob ! Un grand merci ! J'ai économisé 140 crédits coquilles, je vous les donne tous. Ah, et j'ai aussi des super pierres et des coquilles arithmétiques. Je vous les donne aussi !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Non non, c'est gratuit. On ne fait plus payer.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Mojel",
+          "PlotLineKey": "C'est vrai ? Mais du coup, vous arrivez à retrouver les autres jouets de Jacob ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je vais essayer. Je vais continuer à récupérer les objets emportés par les tempêtes, mais ça prendra du temps.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Mojel",
+          "PlotLineKey": "J'ai trop hâte ! Ce que vous faites, c'est super, surtout que c'est pas facile. Je sais bien qu'il faut du temps pour trouver des trucs.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ouais, c'est pas encore facile, mais je vais y arriver. Promis.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Aller au lieu de réunion avec Mojel"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Salut Mojel, moi c'est Reynard, le récupérateur. Voici mon {Male=pote;Female=pote}, {PlayerName}. Désolé, mais on n'a toujours pas retrouvé le lance-pierre de Jacob.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Mojel",
+          "PlotLineKey": "Ah, c’est parce que j’ai pas assez économisé ? J’ai 140 crédits coquilles, c’est tout pour vous ! Et j’ai aussi des super pierres et des coquilles arithmétiques, je vous les donne aussi, tiens !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Non non, c'est pas une question d'argent. En fait, maintenant on propose nos services gratuitement. J'ai juste besoin d'un peu plus de temps pour trouver le lance-pierre de Jacob.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Mojel",
+          "PlotLineKey": "Prendre plus de temps… D'accord ! Ce que vous faites, c'est super, surtout que c'est pas facile. Je sais bien qu'il faut du temps pour trouver, hein ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C’est ça. C’est dur, mais je vais pas baisser les bras, je trouverai la réponse. Je te le promets.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Reynard",
+          "PlotLineKey": "La journée a été longue. Alors {PlayerName}, comment je m'en suis sorti ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 648,
+              "PlotLineKey": "Pas trop mal. Les mensonges étaient difficiles à détecter.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 649,
+              "PlotLineKey": "Super bien. Mojel a tout gobé.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Haha, merci. Et pas seulement pour le compliment : pour tout, en fait. Je vous dois un bon déjeuner quand je serai de retour à l’académie. Je vous invite, c’est promis.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "D'ailleurs, j'aimerais avoir votre avis sur quelque chose : mon avenir.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 650,
+              "PlotLineKey": "Êtes-vous prêt à dire la vérité à votre mentor sur la triche ?",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 651,
+              "PlotLineKey": "Est-ce au sujet du « pillage gratuit » dont vous avez parlé à Mojel ?",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Ce n’est pas vraiment ce que je voulais dire, mais vous avez raison, je vais en parler à mon mentor. Après tout, j’ai enfreint les principes de l’intégrité académique, et je dois en assumer les conséquences.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "En fait, je voulais parler du compte des pilleurs. J’aimerais le garder actif. Comme je l’ai dit à Mojel, je veux offrir ce service gratuitement.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Vous me lisez toujours comme dans un livre ouvert, n'est-ce pas ? Oui, j'aimerais reprendre le compte des pilleurs et offrir ce service gratuitement, bien sûr.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 652,
+              "PlotLineKey": "Ce compte n'est pas réglo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 653,
+              "PlotLineKey": "Vous n'avez pas fini de vous prendre la tête si vous le reprenez.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Je sais, oui. Si ça se trouve, même ce MAF a été obtenu illégalement. Et toutes ces fraudes… ce serait peut-être plus simple de créer un nouveau compte.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Si le compte disparaît, j'ai peur que Joss se rende compte qu'il s'est fait avoir. Je ne supporterais pas de le voir perdre espoir… à moins que j'arrive à trouver la vraie montre de poche de Yimina avant.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Faut bien que quelqu'un fasse quelque chose pour récupérer cette montre, non ? Même si j'échoue, je veux d'abord avoir tout essayé. Je ne veux aucun regret.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 654,
+              "PlotLineKey": "À ce qu’il paraît, vous avez déjà pris votre décision.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 655,
+              "PlotLineKey": "Alors, foncez !",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Merci, je vous tiendrai au courant. Merci mille fois !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Utiliser le Senseur pour trouver l'appareil caché"
+    },
+    {
+      "Title": "Détecter les traces des Parias avec le Senseur"
+    },
+    {
+      "Title": "(Facultatif) Parler à Reynard"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "On est censés aller parler à Papani, non ? Qu'est-ce qui te tracasse ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Reynard",
+          "PlotLineKey": "C'est juste… que je suis nul pour poser les questions. J'essaie de ne rien dévoiler aux victimes, mais en quelques secondes, j'avais déjà vendu la mèche…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Vous avez vu sa tête quand elle a capté le truc louche avec le collier ? J’ai flippé. Heureusement que vous étiez là.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 104,
+              "PlotLineKey": "Vous aviez dit que vous lui récupéreriez son argent…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Et on va le faire, ça ! Moi, mes sous, je m'en fous, mais pour Mlle Pami, ses 16 000 crédits coquilles, c'est une fortune.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Reynard",
+          "PlotLineKey": "Si on arrive pas à choper les arnaqueurs… tu crois que je pourrais la rembourser de ma poche ? Elle s’en rendrait compte ? Parce que si elle le sait, elle refusera l’argent.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Ne t’imagine pas le pire avant qu’il ne se passe quoi que ce soit. Plus tôt on attrape ces arnaqueurs, plus on a de chances de récupérer son argent.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

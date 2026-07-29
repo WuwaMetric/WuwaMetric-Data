@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1YanZhuMd00501/CommonAnim/Stand02.Stand02",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31079_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31079_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31079_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31079_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31079_UI.T_IconMonsterHead732_31079_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31079_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31079_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -52,7 +53,8 @@
   "RedDotDisableRule": 0,
   "FetterGroup": [
     24,
-    25
+    25,
+    27
   ],
   "PhantomType": 1,
   "Skill": {
@@ -67,8 +69,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200002,
     "SkillCD": 8,
-    "DescriptionEx": "Invoca una Geoaraña S4 para atacar a los enemigos, causando una instancia de 51.84% daño Spectro y una instancia de 77.76% daño Spectro.<br><br>CD: 77.76%s.",
-    "SimplyDescription": "Invoca una Geoaraña S4 para atacar a los enemigos, infligiendo daño Spectro.",
+    "DescriptionEx": "Invoca a una Geoaraña S4 para atacar a los enemigos, infligiendo un 51.84% de Daño Espectro y otro 77.76% de Daño Espectro.<br>REU: 8 s",
+    "SimplyDescription": "Invoca a Geoaraña S4 para infligir Daño Espectro.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -108,15 +110,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31079_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31079_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31079_UI.T_MstSkil_31079_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012801,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "28.8%",
+          "34.56%",
+          "40.32%",
+          "46.08%",
+          "51.84%"
+        ],
+        "Energy": [
+          0.28
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.288
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20012802,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "43.2%",
+          "51.84%",
+          "60.48%",
+          "69.12%",
+          "77.76%"
+        ],
+        "Energy": [
+          0.64
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.432
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -134,10 +198,12 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Pacto de neón saltón",
-        "AccessId": 202028,
+        "AccessId": 202029,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 24,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_LightWeakness.T_IconElementAttri128_LightWeakness"
       },
       "Fetter": null
     },
@@ -156,10 +222,36 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Halo de luz estelar",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 27,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 272
+          },
+          {
+            "Key": 5,
+            "Value": 275
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Estrella pionera",
+        "AccessId": 202030,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 27,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA1.T_IconElementAttriFireA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA1.T_IconElementAttri128_FireA1"
       },
       "Fetter": null
     }
@@ -168,21 +260,43 @@
     "Pacto de neón saltón": {
       "EffectDescriptions": [
         "Daño Espectro +10%",
-        "Lanzar una Habilidad Outro aumenta el ATQ del Resonador entrante en 15%, con cada punto de Impulso de Ruptura de Tonalidad aumentando adicionalmente el ATQ en 0.3%, hasta un máximo de 15%. Este efecto dura 15s, o hasta que se cambie el Resonador."
+        "Al lanzar la Habilidad Outro, el ATQ del siguiente personaje que entre al campo con su Habilidad Intro aumenta en un 15%. Además, cada punto de Impulso de Ruptura de Tonalidad del personaje entrante aumenta adicionalmente su ATQ en un 0.3%, hasta un máximo del 15%, durante 15 s. El efecto termina al cambiar de personaje."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Halo de luz estelar": {
       "EffectDescriptions": [
-        "Bonif. de curación + 10%.",
-        "Al curar a una Resonadora en el equipo, cada 1% de Tasa de Acumulación de Disonancia Tácita otorga un aumento de 0.2% ATK a todas las Resonadoras del equipo durante 4s, hasta 25%. Los efectos del mismo nombre no se pueden acumular."
+        "Bonif. de curación +10%",
+        "Al restaurar PS a los personajes del equipo, cada 1% de Eficiencia de Desentono del portador aumenta el ATQ de los personajes del equipo en un 0.2% durante 4 s, hasta un máximo del 25%. Los efectos del mismo nombre no se acumulan."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Estrella pionera": {
+      "EffectDescriptions": [
+        "Daño Fusión +10%",
+        "Al aplicar Estallido de fusión o Impacto de Tonalidad: Transición a los enemigos, el portador aumenta la Prob. CRIT un 20% y la Bonif. de Daño Fusión un 20% durante 8 s."
+      ],
+      "DefineDescriptions": [
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

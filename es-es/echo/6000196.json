@@ -2,7 +2,7 @@
   "ItemId": 60001965,
   "MonsterId": 6000196,
   "ParentMonsterId": 0,
-  "MonsterName": "Stay tuned",
+  "MonsterName": "Bailarina Geliófila",
   "ElementType": [
     5
   ],
@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1BingJinZhanMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31083_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31083_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31083_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31083_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31083_UI.T_IconMonsterHead732_31083_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31083_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31083_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,9 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    27
+    27,
+    30,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -65,8 +68,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 8,
-    "DescriptionEx": "Se transforma en 冰盈舞者 para infligir un 205.20% de Daño Gelio.<br>REU: 8 s",
-    "SimplyDescription": "Se transforma en 冰盈舞者 para infligir Daño Gelio.",
+    "DescriptionEx": "Transfórmate en Bailarina Geliófila para infligir un 205.20% de Daño Gelio.<br>REU: 8 s",
+    "SimplyDescription": "Se transforma en Bailarina Geliófila para infligir Daño Gelio.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -101,15 +104,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.png",
-    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.T_MstSkil_34020_UI",
-    "SpecialViewIcon": ""
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31083_UI.webp",
+    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31083_UI.T_MstSkil_31083_UI",
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20013201,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "114%",
+          "136.8%",
+          "159.6%",
+          "182.4%",
+          "205.2%"
+        ],
+        "Energy": [
+          2.85
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.14
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -126,26 +161,106 @@
           }
         ],
         "FetterType": 0,
-        "FetterGroupName": "Estrella guía del viaje",
+        "FetterGroupName": "Estrella pionera",
         "AccessId": 202030,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
         "SortId": 27,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA1.T_IconElementAttriFireA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA1.T_IconElementAttri128_FireA1"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 30,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 302
+          },
+          {
+            "Key": 5,
+            "Value": 305
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Deseos de una nevada tranquila",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 30,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceA1.T_IconElementAttriIceA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceA1.T_IconElementAttri128_IceA1"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Carrete de recuerdos empalmados",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
   ],
   "FetterDetails": {
-    "Estrella guía del viaje": {
+    "Estrella pionera": {
       "EffectDescriptions": [
         "Daño Fusión +10%",
-        "Al aplicar Estallido de fusión o Impacto de Tonalidad: Transición a los enemigos, el portador aumenta su Prob. CRIT un 20% y su Bonif. de Daño Fusión un 20% durante 8 s."
+        "Al aplicar Estallido de fusión o Impacto de Tonalidad: Transición a los enemigos, el portador aumenta la Prob. CRIT un 20% y la Bonif. de Daño Fusión un 20% durante 8 s."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Deseos de una nevada tranquila": {
+      "EffectDescriptions": [
+        "Daño Gelio +10%",
+        "Al aplicar Rozadura gélida a los enemigos, el portador aumenta su Daño Gelio un 10% durante 15 s y obtiene el efecto Nevada durante 15 s. Este efecto puede activarse una vez cada 25 s. Mientras Nevada esté activo:<br>· Al infligir daño de Liberación de resonancia, se elimina Nevada y la Prob. CRIT del portador aumenta un 25% durante 6 s. Durante este efecto, volver a infligir daño de Liberación de resonancia prolonga su duración en 4 s. Este efecto puede activarse una vez cada 0.5 s, hasta un máximo de 6 veces por cada eliminación de Nevada.<br>· Al lanzar la Habilidad Outro, se elimina Nevada y aumenta el Daño Gelio del personaje entrante un 25% durante 15 s.<br>Cada vez que se elimina Nevada, solo se activa uno de los efectos anteriores."
+      ],
+      "DefineDescriptions": [
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Carrete de recuerdos empalmados": {
+      "EffectDescriptions": [
+        "ATQ +10%",
+        "Al aplicar Impacto de Tonalidad: Transición o Tensión de Tonalidad: Transición a los enemigos, el Impulso de Ruptura de Tonalidad de los personajes del equipo aumenta en 20 puntos durante 30 s. Los efectos del mismo nombre no se acumulan."
+      ],
+      "DefineDescriptions": [
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

@@ -1,0 +1,854 @@
+{
+  "Id": 938750000,
+  "Name": "修理の心",
+  "Description": "甲大王に状況を聞く",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 938750000,
+  "ShowQuestList": [],
+  "QuestDesc": "甲大王に状況を聞く",
+  "Conditions": [
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 259750002
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750021
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750022
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750025
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750024
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750026
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750027
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750028
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750029
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750030
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750031
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750032
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750033
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750034
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 150750035
+    },
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 259750003
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "修理済みの取偶匣を調べる"
+    },
+    {
+      "Title": "隠れている子どもを見つけ出す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "……あっ！ご、ごめんなさい！わざとじゃないんです……ぼく……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "{Male=お兄ちゃん;Female=お姉ちゃん}……この取偶匣、もう直らないの……？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 209,
+              "PlotLineKey": "まだ希望はあるよ。",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 210,
+              "PlotLineKey": "もうすぐ直るよ。",
+              "PlayVoice": false,
+              "JumpToId": 4
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "そっか……ぼ、ぼく……ごめんなさい。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 5
+        },
+        {
+          "Id": 4,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "よかった！でも……ぼ、ぼく……ごめんなさい。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 5
+        },
+        {
+          "Id": 5,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "これが動かないのは、ぼくのせいかもしれないんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "この取偶匣、もうすぐ廃棄されるって、前に大人が話しているのを聞いたんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "ぼく、普段からからくり細工の本を読むのが好きで……。だから、自分で直してみようと思ったんだけど。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "なんでだろう、ちゃんと本の通りにやったのに、何の反応もなくて。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "すごい{Male=お兄ちゃん;Female=お姉ちゃん}たちでも直せないなら、ぼくがあの時、何か余計なことをしちゃったせいなんじゃないかって……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=そうとは限らないぞ。;Female=そうとは限らないよ。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=さっき中で詰まっていたものは、明らかにあなたのような子供1人で動かせる代物じゃなかった。;Female=さっき中で詰まっていたものは、明らかにあなたのような子供1人で動かせる代物じゃなかった。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=きっと、別の原因があるはずだ。;Female=きっと、別の原因があるはず。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "まずは修理担当の人のところに戻って、聞いてみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "甲大王と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "諸君らよ、こちらへ参れ！この大王から頼みがある！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "近頃、わたしはとある哀れな機偶の泣き声を耳にした。そやつは渦に囚われてどうしても抜け出せず、このままでは渦に沈み、二度と戻れなくなってしまう……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "これはわたし……いや！この大王の臣民の苦しみじゃ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "この大王みずから出向きたいところじゃが、いかんせん、ここには調整と訓練を待つ機偶たちが、これほど大勢おる……ああ、なんと悩ましいことか……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "ゆえに、おぬしに託すほかあるまい。この大王の代役として、あの哀れな臣民を救い出し、連れ戻してくれ。……頼んだぞ、よいな？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 58,
+              "PlotLineKey": "いいよ。",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 59,
+              "PlotLineKey": "{Male=「お願いします」じゃないのか？;Female=「お願いします」じゃないの？}",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "機巧帝国の復興という大業、これにはまさにおぬしのような者の助けが必要なのじゃ。事が成った暁には、必ずや厚く報いようぞ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "……あ、あの……お、お願い……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "（甲大王があなたを脇へ引っ張っていく……）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "ごめんなさい、さっきは……だって、臣民たちの前だったから……この大王、じゃなくて、わたし、王様としての威厳を保たなきゃいけないでしょ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "甲大王（こうだいおう）",
+          "PlotLineKey": "どうかお願いします。本当に助けてほしいの。うまくいったら、ちゃんとお礼するから！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "累陶と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "腕が良いですね。さあ、例の壊れた取偶匣を見に行きましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "累陶に報告する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "本当にお疲れさまです。あと数分もすれば、また使えるようになるはずです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "アブ",
+          "PlotLineKey": "よかったー！それはそうと、{PlayerName}、あそこにいる小さい子が、さっきからずっとこっちを見ているぞ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（ここにずっといたっていうあの子だろうか……）;Female=（ここにずっといたっていうあの子かな……）}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "見に行ってみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "累陶と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "すごい、本当に直ちゃった！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "これで、うちの娘にも報告できますね。この取偶匣が直ったと知ったら、あの子もきっと喜びます。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "ぼ、ぼくも、その子のとこに遊びに行ってもいい？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "いいとも。同じ趣味の友達がいると知ったら、あの子もきっと喜ぶよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "そうだ、{PlayerName}さん、これが今回の報酬です。娘から渡すようにと預かったものですよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "今回は、本当にありがとうございました。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "取偶匣を調べる"
+    },
+    {
+      "Title": "取偶匣を試してみる"
+    },
+    {
+      "Title": "霄巡りの記録で、不審な人影を調べる"
+    },
+    {
+      "Title": "累陶に状況を報告する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "{PlayerName}さん、できましたよ……ん？この坊やは？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "ぼくは……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "ゆっくりでいいよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "あなたがなだめると、賀玉は事の経緯を累陶にもう一度話した。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "そういうことでしたか。どうりで……さっき{PlayerName}さんが中にいる間に、私も一通り点検したのですが、確かに後から補ったような部品がいくつかあったんです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "本当にごめんなさい……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "いえいえ、いいんですよ。むしろ君が部品をいくつか補ってくれたおかげで、この古い相棒も廃棄を免れたんですから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "動かなかったのは、出口に残留物が詰まっていたからです。たぶん、前にメンテナンスを担当した職人が置き忘れたものでしょうね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "君はこういう機偶が好きなのかい？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "好き！こういう機偶のフィギュアをたくさん集めていて、家にもいっぱいあるんだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "賀玉（ホーユー）",
+          "PlotLineKey": "ぼくはただ、これがこのまま廃棄されて、誰にも見てもらえない場所に捨てられるのが嫌で……それで……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "君を見ていると、うちの娘を思い出すよ。あの子も小さい頃からこういう機偶が大好きでね。分解しては組み直すことを繰り返していたんだ。口を開けば「機巧帝国を築くんだ」なんて言っていてね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "もしかしたら、良い友達になれるかもしれない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "さて、せっかく苦労して直した取偶匣の様子を見てみましょうか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "{PlayerName}さん、遊んでみますか？",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "累陶に返答する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=何の反応もないようだ。;Female=何の反応もないようね。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "どうやら、何かが取偶匣の出口を塞いでいるようです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "うーん……何が起きたのか分かればいいんですが。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（それなら、現場の状況を遡ってみるか。）;Female=（それなら、現場の状況を遡ってみよう。）}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "甲大王が言っていた機偶に心当たりのある人を探す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "ああ、来てくれたんですね。うちの娘に頼まれたんでしょう？「甲大王」は何か言っていましたか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 134,
+              "PlotLineKey": "機偶を1体、助けてほしいと……",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 135,
+              "PlotLineKey": "{Male=俺を「臣民」だと。;Female=私を「臣民」って。}",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "なるほど、それなら話は早いです。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 3,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "ええと、その……あの子、ごっこ遊びが好きなものでして。どうか大目に見てやってください。まったく、家に帰ったらよく言い聞かせないとダメですね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "たぶんあの子は、壊れた取偶匣の修理を手伝ってほしかったんだと思います。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "少し前、このあたりにある取偶匣が1台故障したという知らせを受けましてね。本来なら廃棄処分なのですが、もしかしたら直せるかもしれないと思いまして。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "それで、ここへ見に来ることにしたんです。ただ、修理するには助手が1人必要でして、それを娘にこぼしたところ……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 136,
+              "PlotLineKey": "{Male=俺に頼んできた、と。;Female=私に頼んできた、と。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "どうやら、そのようですね。{PlayerName}さんは以前、取偶匣で遊んだことはありますか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 137,
+              "PlotLineKey": "ない。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 138,
+              "PlotLineKey": "ちょうど試してみたかった。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "ちょうどここに取偶匣が1台あります。少し遊んでみませんか？",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "累陶と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "ああ、来てくれたんですね。うちの娘に頼まれたんでしょう？「甲大王」は何か言っていましたか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 122,
+              "PlotLineKey": "機偶を1体、助けてほしいと……",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 123,
+              "PlotLineKey": "{Male=俺を「庶民」だと。;Female=私を「庶民」って。}",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "なるほど、それなら話は早いです。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 3,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "ええと、その……あの子、ごっこ遊びが好きなものでして。どうか大目に見てやってください。まったく、家に帰ったらよく言い聞かせないとダメですね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "たぶんあの子は、壊れた取偶匣の修理を手伝ってほしかったんだと思います。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "少し前、こちらにある取偶匣が1台故障したという知らせを受けましてね。本来なら廃棄処分なのですが、もしかしたら直せるかもしれないと思いまして。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "それで、見に来ることにしたんです。ただ、修理するには助手が1人必要でして、それを娘にこぼしたところ……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 124,
+              "PlotLineKey": "{Male=俺に頼んできた、と。;Female=私に頼んできた、と。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "どうやら、そのようですね。{PlayerName}さんは以前、取偶匣で遊んだことはありますか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 125,
+              "PlotLineKey": "ある。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "では、さっそく見に行きましょう！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "甲大王が言っていた機偶に心当たりのある人を探す"
+    },
+    {
+      "Title": "壊れた取偶匣のところへ行く"
+    },
+    {
+      "Title": "取偶匣を調べる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "これですね。うーん……この状態では何とも判断がつきません。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "{PlayerName}さん、今からこれを起動しますので、試しに少し動かしてみてください。どこに問題があるか見てみましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "累陶と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=何の反応もないようだ。;Female=何の反応もないようね。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "どうやら、何かが取偶匣の出口を塞いでいるようです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "累陶（ルイトウ）",
+          "PlotLineKey": "うーん……何が起きたのか分かればいいんですが。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（それなら、現場の状況を遡ってみるか。）;Female=（それなら、現場の状況を遡ってみよう。）}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "横の入口から取偶匣の中に入る"
+    },
+    {
+      "Title": "詰まりを除去する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（これは……子供1人で動かせるような代物じゃないな。）;Female=（これは……子供1人で動かせるような代物じゃないね。）}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（とにかく、まずはこれを片付けてしまおう。）",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "残りの詰まりも取り除く"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（通信中）",
+          "PlotLineKey": "{PlayerName}さん、こちらからも見えましたよ。入口を塞いでいたものを片付けてくれたんですね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "累陶（通信中）",
+          "PlotLineKey": "あとは、中に積まれたガラクタを少し取り除けば大丈夫です！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "累陶（通信中）",
+          "PlotLineKey": "できました！お疲れさまでした、もう出てきていいですよ。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "取偶匣から出る"
+    },
+    {
+      "Title": "甲大王を探す"
+    },
+    {
+      "Title": "甲大王を探す"
+    }
+  ]
+}

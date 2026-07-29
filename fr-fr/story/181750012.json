@@ -1,0 +1,912 @@
+{
+  "Id": 181750012,
+  "Name": "Merci, et adieu, mon autre moi",
+  "Description": "Près de l'infirmerie, vous apercevez un étudiant qui a apposé une affiche de recherche sur lui-même...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 181750012,
+  "ShowQuestList": [],
+  "QuestDesc": "Près de l'infirmerie, vous apercevez un étudiant qui a apposé une affiche de recherche sur lui-même...",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 181750015,
+      "PreQuestName": "Quest_181750015_QuestName_181_1"
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Ce ne serait pas toi « Daigo » ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 183,
+              "PlotLineKey": "Tu veux t'attraper toi-même ? Tu es sûr que ça va ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 184,
+              "PlotLineKey": "Je sais que cela peut paraître étrange… mais ne crains rien…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Je vais te raconter ce qu'il s'est passé il y a quelques jours… J'étais parti cueillir quelques herbes rares sur les plaines de glace, mais je me suis retrouvé en plein blizzard. J'ai failli mourir. Par chance, j'ai été sauvé par une équipe de sauvetage.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Une fois rétabli, j'ai entendu les autres dire qu'ils ne comprenaient rien à cette histoire, car ils m'avaient vu tous les jours à l'institut de recherche pendant tout ce temps.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Les médecins étaient témoins de ma présence à l'hôpital ces derniers jours, car j'étais dans le coma… Ma conclusion est qu'il est fort probable qu'il y ait un autre « moi » à l'académie !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Tu paieras vraiment le repas ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 185,
+              "PlotLineKey": "C'est vrai, tout ça ? Tu as piqué ma curiosité !",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 186,
+              "PlotLineKey": "C'est vrai ! Tout le monde croit que j'ai perdu la tête… Tu es la première personne prête à m'aider…",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Merci ! Tout le monde croit que j'ai perdu la tête… Tu es la première personne prête à me croire…",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Daigo",
+          "PlotLineKey": "C'est juste que… mis à part le fait qu'il y ait « un autre moi actif dans le monde », je n'ai aucune piste pour l'instant…",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Et si on se penchait d'abord sur ce que « tu » as fait ces derniers temps ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 187,
+              "PlotLineKey": "Hmm… Bonne idée ! Pas mal de gens l'ont repéré près de l'institut de recherches, alors commençons par là !",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Hmm... c'est une bonne idée ! Comme la plupart des gens l'ont vu près de l'Institut, ce sera notre premier arrêt !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Collecter des informations à l'Institut de recherches"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Varta",
+          "PlotLineKey": "Tiens, si ce n'est pas notre héros Daigo ! On dirait que tu as recouvré la parole ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Daigo",
+          "PlotLineKey": "La parole ? Recouvrée ? Quoi ? Qu'est-ce que j'ai fait ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Varta",
+          "PlotLineKey": "La parole, oui, mais quant à la mémoire, nous y reviendrons ! Toi alors, impossible d'avoir l'esprit tranquille quand tu es dans les parages.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Varta",
+          "PlotLineKey": "Puisque nos partenaires peuvent logiquement nous soumettre leurs demandes, nous recevons occasionnellement des commandes pour de «char léger portatif » ou des « cascades débordantes sur les plaines glacées »…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Varta",
+          "PlotLineKey": "En l'absence du doyen, si nous ne disposions pas des fonds fournis par notre sponsor, les frères de l'institut seraient furieux mais n'oseraient rien dire.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Varta",
+          "PlotLineKey": "Je ne m'y attendais absolument pas, j'ai toujours pensé que tu étais timide et hésitant sur tout. Mais, cette fois-là, tu as fait entendre ta voix…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Varta",
+          "PlotLineKey": "Même si je n'ai rien compris à tes « couinements » lorsque tu montrais du doigt leurs exigences, eux ont saisi, rien qu'à ton ton, l'aspect déraisonnable de leurs demandes et ont fini par s'excuser.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Varta",
+          "PlotLineKey": "Tu as vraiment soulagé les frères de l'institut. À partir de maintenant, je te considère avec plus de respect.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Oh… Haha ! Si seulement c'est ce que j'avais fait… Comment oserais-je faire une chose pareille ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Daigo explique l'histoire d'un autre lui dans le monde…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Varta",
+          "PlotLineKey": "Tu veux dire que ce n'était pas toi ? Vu la tête que tu fais, tu as l'air sérieux… Hmmm, ça ne m'étonne pas. Comment quelqu'un peut-il changer de personnalité de façon aussi radicale ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Varta",
+          "PlotLineKey": "Si tu as besoin d'aide, je te donnerai un coup de main. J'ai eu beau te traiter de « rival », je méprise encore plus ceux qui prétendent être quelqu'un d'autre sans raison…",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Collecter des informations à l'Institut de recherches"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Umi",
+          "PlotLineKey": "Ah, Frère Daigo, qu'avez-vous prévu après votre départ de l'institut ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Daigo",
+          "PlotLineKey": "J'ai passé quelques jours dans le coma, mais je devrais bientôt pouvoir reprendre le travail.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Umi",
+          "PlotLineKey": "Mais vous venez de remettre votre démission au professeur Bohr, n'est-ce pas ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Quoi ?!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Umi",
+          "PlotLineKey": "Oui, avant-hier.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Umi",
+          "PlotLineKey": "Je vous ai vu à la recherche du professeur Bohr avec un morceau de papier à la main, vous « bippiez et racontiez » je ne sais quoi… J'ai juste vu le visage du professeur Bohr s'assombrir !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Umi",
+          "PlotLineKey": "Plus tard, j'ai récupéré la feuille couverte de symboles étranges qui ne ressemblaient pas à un langage humain. J'ai passé la moitié de la nuit à l'étudier et j'ai fini par le décrypter : les gros caractères signifiaient « Je souhaite démissionner » !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Daigo",
+          "PlotLineKey": "C'est fini, c'est fini, c'est fini…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Umi",
+          "PlotLineKey": "Frère Daigo, ce n'est pas la première fois que vous parlez de démissionner. D'ailleurs, j'ai moi-même eu le sentiment que vous n'étiez pas trop à votre place à l'institut…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Umi",
+          "PlotLineKey": "Nous concentrons actuellement nos recherches sur l'analyse climatique, mais vos idées créatives pour améliorer les motos d'expédition scientifique et votre enthousiasme pour la cartographie des terrains des plaines glaciaires… cela reflète votre « esprit d'aventure » !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Umi",
+          "PlotLineKey": "D'ailleurs, quand pensez-vous parler à mademoiselle Nanami ? Vous étiez parti cueillir des herbes pour elle, juste avant, n'est-ce pas ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Stop, ça suffit ! Nous reparlerons de tout ça plus tard ! Il y a des affaires plus urgentes…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Daigo explique l'histoire d'un autre lui dans le monde…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Umi",
+          "PlotLineKey": "En effet, quand j'y repense, « vous » vous êtes comporté bizarrement ces derniers jours…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Umi",
+          "PlotLineKey": "Frère Daigo, ne vous en faites pas. Je vais vous aider, moi aussi !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Collecter des informations à l'Institut de recherches"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Héhé, c'est toi, le jeune Daigo ! Quand est-ce qu'on se refait une course ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Ne t'inquiète pas pour ta moto d'expédition scientifique qui a fini dans le fossé glacé hier. Je te l'ai récupérée !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Merci, merci ! Pardon, mais… qui es-tu ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Tu as déjà oublié ce qu'il s'est passé hier ? Les jeunes devraient se coucher plus tôt le soir.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Hier soir, tu roulais super vite avec ta moto d'expédition scientifique sur les plaines de glace. Tu dérapais dans les virages grâce à l'inertie, c'était trop stylé !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "J'étais en train d'observer du haut de la montagne et je ne sais pas pourquoi, mais soudain, mes partenaires qui vivent sous terre avec moi ont foncé vers toi… Quand j'ai vu ça, je les ai rejoints en traîneau !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "On a fait la course sur les plaines de glace. Une fois, je me souviens avoir dérapé comme un éclair dans les aurores boréales… J'étais jeune ! Grâce à toi, j'ai l'impression de retrouver cette jeunesse !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Mais la prochaine fois, couvre-toi plus. J'avais froid rien qu'en te voyant si légèrement vêtu ! Héhé, c'est tellement chouette, la jeunesse… toute cette vigueur…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Mince, si A.E.G.I.S. enregistre ça, ma note de performance risque de prendre un coup… mais déjà, merci… et puis…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Daigo explique l'histoire d'un autre lui dans le monde…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Héhé, il se passe des choses drôlement étranges ! Comme on dit, « on apprend de ses erreurs » !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Si tu découvres quoi que ce soit, pense à m'appeler. Je serais heureux d'aider !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Merci à tous pour votre aide ! J'y pense, maintenant, on peut résumer les actions de « mon autre moi » dans le monde…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Défier les collaborateurs, remettre ma démission, faire de la moto à fond la caisse… tout ça ne semble pas avoir de lien.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 279,
+              "PlotLineKey": "Quel est le point commun de toutes ces actions ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 280,
+              "PlotLineKey": "Que signifient particulièrement ces actions pour toi ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Daigo",
+          "PlotLineKey": "À première vue, il n'y en a pas... et vu ce qui s'est passé, « mon autre moi » ne semble pas faire tout cela dans un but précis...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Daigo",
+          "PlotLineKey": "En revanche, toutes ces actions sont des choses « que j'ai toujours voulu faire sans jamais oser »…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 281,
+              "PlotLineKey": "Réfléchissons…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 282,
+              "PlotLineKey": "Qu'est-ce que tu as toujours voulu faire sans jamais franchir le pas ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Ce que j'ai toujours voulu faire sans oser ? Essaies-tu de prédire sa prochaine apparition ? Tu ne crois pas que tu idéalises un peu ce genre d'indice ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Varta",
+          "PlotLineKey": "Je trouve que c'est une bonne approche. Et puis, c'est le seul indice qu'on a pour l'instant, alors autant essayer.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Umi",
+          "PlotLineKey": "Je suis d'accord, moi aussi ! Si on peut l'attraper, ce sera super. Sinon, tant pis, on n'a rien à perdre !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Héhé, comme on dit, personne ne se connaît mieux que soi-même !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Je comprends… Dans ce cas, suivez-moi !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 283,
+              "PlotLineKey": "Qu'est-ce qu'on fait ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 284,
+              "PlotLineKey": "On ne doit pas enfreindre les règles de l'académie.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Daigo",
+          "PlotLineKey": "J'aimerais… déclarer ma flamme… à une fille qui me plaît… en l'invitant à déjeuner… un truc comme ça… Arrêtez vos questions ! Allons juste à la cafétéria universitaire…",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Attraper le faux Daïgo !"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Quoi ? On l'a trouvé ! Vite, attrapez-le !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Daigo",
+          "PlotLineKey": "C'est… mademoiselle Nanami ! Attention !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Se rendre à l'Institut de recherches"
+    },
+    {
+      "Title": "Attraper le faux Daïgo !"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 2,
+          "Speaker": "Daigo ?",
+          "PlotLineKey": "Enfin… je t'ai attrapé. Où comptes-tu aller, maintenant ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Daigo ?",
+          "PlotLineKey": "Hein ? Pourquoi tu me regardes comme ça… Oh non, je suis devenu le remplaçant ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Daigo ?",
+          "PlotLineKey": "Tu dois savoir faire la différence !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 223,
+              "PlotLineKey": "Celui qui parle est le vrai, celui qui est muet est le faux.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 224,
+              "PlotLineKey": "Celui qui a les cheveux bleus est le vrai, celui qui a les yeux jaunes est le faux.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 225,
+              "PlotLineKey": "Impossible, je n'en ai aucune idée…",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Daigo ?",
+          "PlotLineKey": "C'est vrai ! Celui-là n'a rien dit depuis un moment. Si je t'appelle, oseras-tu répondre ?",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 6,
+          "Speaker": "Daigo ?",
+          "PlotLineKey": "N'est-ce pas ? C'est impossible de les distinguer !",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Daigo ?",
+          "PlotLineKey": "Non ! Je sais ! Celui-là n'a encore rien dit ! Si je t'appelle, oseras-tu répondre ?",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Daigo ?",
+          "PlotLineKey": "Clac clac ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Abby",
+          "PlotLineKey": "Quel vacarme ! Qu'est-ce qui se passe ? Laissons Ben renifler, et on aura la réponse !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Abby",
+          "PlotLineKey": "Sniff sniff… celui-ci ! Celui qui est « hésitant » est le vrai ! C'est lui ! Celui qui sent le « tas de ferraille » est le faux !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Varta",
+          "PlotLineKey": "Voyons voir… Celui-ci ressemble juste à une « création mécanique »… Ce modèle… pourrait-il être le corps officiel de B.1.N.G.O ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 226,
+              "PlotLineKey": "B.1.N.G.O ? C'est pas la machine qui collecte les déchets de l'institut ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 227,
+              "PlotLineKey": "B.1.N.G.O ? Pas étonnant qu'il ait une telle puissance de combat…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Varta",
+          "PlotLineKey": "À vrai dire, d'après le plan original, B.1.N.G.O. aurait dû avoir un corps plus adapté au combat. Mais comme certains composants n'étaient plus disponibles à l'époque, et que les capacités de production du département d'ingénierie étaient limitées…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Varta",
+          "PlotLineKey": "L'institut de recherches ne pouvait qu'assembler temporairement B.1.N.G.O. en une « machine de collecte des déchets ». Une fois le corps officiel terminé, celui-ci a annoncé qu'il s'était déjà habitué à cette « configuration » et a refusé de migrer ses données.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Umi",
+          "PlotLineKey": "Mais qui aurait le « mauvais goût » de remplacer le corps officiel par un truc pareil… Puisqu'on a dévoilé sa véritable identité, tout ce que nous pouvons faire, c'est le renvoyer à l'institut pour réparation.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Oh, je comprends… Apparemment, il y a une autre chose qui n'est pas aboutie…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Nanami",
+          "PlotLineKey": "Daigo… tu…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Mademoiselle Nanami, je ne suis pas… je n'ai pas… c'était un « autre moi dans le monde »… Ne va pas croire que…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Je… Oh, et puis tant pis. « J'ai » déjà fait tant de choses, je… je vais mettre le paquet, cette fois !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Mademoiselle Nanami ! Tu me plais depuis longtemps. Veux-tu sortir avec moi ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Je m'en doutais… tu ne veux pas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Nanami",
+          "PlotLineKey": "Pfiou…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 22,
+          "Speaker": "Nanami",
+          "PlotLineKey": "Au début, je me suis beaucoup inquiétée… si je n'osais exprimer mes sentiments, on risquait de se louper à jamais…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Mademoiselle Nanami !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 24,
+          "Speaker": "Varta",
+          "PlotLineKey": "Félicitations !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 25,
+          "Speaker": "Umi",
+          "PlotLineKey": "Félicitations !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 26,
+          "Speaker": "« L'autre Daigo dans le monde »",
+          "PlotLineKey": "Clac clac !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 228,
+              "PlotLineKey": "Félicitations !",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 229,
+              "PlotLineKey": "C'était donc ça la chose que tu voulais à tout prix faire sans jamais oser.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 230,
+              "PlotLineKey": "Tu devrais remercier « ton autre toi dans le monde ».",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 27,
+          "Speaker": "Daigo",
+          "PlotLineKey": "C'est donc « un autre moi dans le monde » qui m'a aidé à réaliser mon souhait ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 28,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Même si « un autre toi dans le monde » t'a poussé à agir, fondamentalement, cet « autre toi » vient tout de même de toi. Haha !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 29,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Je comprends… Merci pour ton aide ! Comme promis, je paierai tes repas ce semestre. Voici ma carte de cantine, prends-la !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 231,
+              "PlotLineKey": "Un repas suffira.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 232,
+              "PlotLineKey": "Garde-la et offre plutôt les repas à mademoiselle Nanami.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 30,
+          "Speaker": "Daigo",
+          "PlotLineKey": "Merci ! Si tu as besoin de quoi que ce soit plus tard, que ce soit à manger ou de l'aide aux devoirs, viens me voir !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 31,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "Héhé, c'est beau !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 32,
+          "Speaker": "Nicholas",
+          "PlotLineKey": "J'ai dit ça comme ça, mais c'est quand même étrange : pourrait-il y avoir un robot parfaitement identique à quelqu'un ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 33,
+          "Speaker": "Varta",
+          "PlotLineKey": "J'ai fait un scan rapide. Pour se transformer en Daigo, il a utilisé une sorte de technique de « projection holographique ».",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 34,
+          "Speaker": "Varta",
+          "PlotLineKey": "Par ailleurs, on l'a « artificiellement nourri » de données spécifiques concernant Daigo, il a analysé et appris les habitudes comportementales et psychologiques de Daigo, même s'il existe quelques différences subtiles…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 35,
+          "Speaker": "Umi",
+          "PlotLineKey": "Tout cela requiert une « puissance informatique considérable » et des « données individuelles extrêmement précises »… Je me demande qui a pu faire ça…",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "D'un bond, Daigo fonça en avant et se bagarra avec « son autre lui dans le monde »… Malgré les coups incessants de ce dernier, Daigo parvint à vaincre son adversaire grâce à sa détermination…",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Une « puissance de calcul considérable » et des « données individuelles extrêmement précises »… Je crois savoir qui est derrière tout ça maintenant…)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Il y a une « unité TARD-E » pas loin… je vais aller lui poser la question…)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Se rendre au cafétéria"
+    }
+  ]
+}

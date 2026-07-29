@@ -1,0 +1,629 @@
+{
+  "Id": 182750000,
+  "Name": "潜在リスク：うまい儲け話・二",
+  "Description": "簡集は、基金名義で集めた資金とともに突如として姿を消した。資金を持ち逃げしたのか、それとも何か別の理由があるのだろうか？",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 182750000,
+  "ShowQuestList": [],
+  "QuestDesc": "簡集は、基金名義で集めた資金とともに突如として姿を消した。資金を持ち逃げしたのか、それとも何か別の理由があるのだろうか？",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 147000006,
+      "PreQuestName": "潜在リスク：うまい儲け話・一"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "簡集に投資の詳細を聞く"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "……よし、資金もだいぶ集まりました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "これから行商の方に連絡して、できるだけ早く出発してもらいます。物資も早く届くといいんですが。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 492,
+              "PlotLineKey": "{Male=その行商に会えるか？;Female=その行商人に会える？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "もちろんです。ただ、今は商隊の者たちと出発前の最終準備中で、とても忙しいんです。そうですね……二日後なら大丈夫だと思います。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "ちょうどその日は、みんなで見送りの会を開く予定なんです。道中の無事を願って。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "お時間があれば、ぜひ参加してください、{PlayerName}さん。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 493,
+              "PlotLineKey": "{Male=分かった。;Female=うん。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 494,
+              "PlotLineKey": "{Male=必ず行く。;Female=絶対行くね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "はい、それでは当日お待ちしています！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "二日後まで待つ"
+    },
+    {
+      "Title": "簡集を捜す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（簡集はいない。商隊の姿も見えない……おかしいな。）;Female=（簡集はいない……商隊も見当たらないし、おかしい……）}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（近くの人たちに事情を聞いてみるか。）;Female=（近くの人たちに何があったか聞いてみよう。）}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "近くの住民に簡集の行方を尋ねる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "……そ、そんなはずないわ……簡集がみんなを騙すなんて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "苛立たしげな男",
+          "PlotLineKey": "浮綾、お前が簡集と昔からの付き合いなのは分かってる。でも、あいつの言ってた商隊はどこだ？俺たちの金はどうなった？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "途中で何かあったのかもしれない……もしかしたら……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 518,
+              "PlotLineKey": "{Male=何があった？;Female=どうしたの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "……あっ、{PlayerName}……簡集を見かけなかった？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "数日前から、行商たちの見送りをするって話してたの。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "でも、ずっと待ってるのに全然来なくて……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 519,
+              "PlotLineKey": "{Male=何かに巻き込まれたのかもな。;Female=何かに巻き込まれたのかも。}",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 520,
+              "PlotLineKey": "{Male=金を持って逃げた可能性は？;Female=お金を持って逃げた可能性は？}",
+              "PlayVoice": false,
+              "JumpToId": 8
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "き、きっとそうよ！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 8,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "そんなわけない、簡集がそんなことするはずがないわ！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 9,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "簡集はずっと近所に住んでたし、昔から面倒見のいい優しい人なの。誰かが困ってたら、必ず助けてくれて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "お金のためにみんなを騙すなんて……そんなの私だけじゃない、簡集を知ってる人なら誰だって信じないよ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=……落ち着け。簡集の行き先に心当たりはあるか？最近、変わったこととかなかったか？;Female=……落ち着いて。簡集の行き先に心当たりはあるの？最近、変わったこととか？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "変なことって言えば……やっぱりあの商隊かな。玄方城で騒ぎが起こる前から足止めされてた行商だって言ってたけど、商売してるところを誰も見たことないの。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "私も変だとは思ったけど、簡集があの人たちは信用できるって言うから……気にしてなかった。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 521,
+              "PlotLineKey": "{Male=確かに怪しいな。;Female=たしかに怪しいね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 522,
+              "PlotLineKey": "他には？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "あとは……えっと……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "……今朝、簡集の家の近くを通った時、誰かと揉めてるみたいな声が聞こえたの。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "ちゃんとは聞こえなかったけど、見送りの準備を頼まれてたから、そのまま向かって……それからずっと、簡集を見てない。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 523,
+              "PlotLineKey": "{Male=……簡集の家はどこだ？;Female=……簡集の家はどこ？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "すぐ近くだよ。ってことは……揉めてた相手が関係してるの？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 524,
+              "PlotLineKey": "{Male=可能性はある。;Female=あり得るね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 525,
+              "PlotLineKey": "{Male=今はそれしか手がかりがない。;Female=今はそれくらいしか手がかりないね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "簡集……危険な目に遭ってたりしないよね……？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "浮綾（フリョウ）",
+          "PlotLineKey": "……お願い、{PlayerName}！絶対に簡集を見つけて！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "現場に向かって調査する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "興奮する中年",
+          "PlotLineKey": "ほ、ほら見たか！言った通りだろ！二割だぞ、二割！たった数日でだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "冷静な若者",
+          "PlotLineKey": "……待ってください。今州から商品を運ぶ行商はもちろん、ブブ物流でも二日では郵便は届きませんよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "興奮する中年",
+          "PlotLineKey": "ちゃんと調べたさ！これは近所の人たちが言ってた「先物取引」ってやつさ！現物はすぐ届かなくても、配当だけ先に出すことはできるんだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "冷静な若者",
+          "PlotLineKey": "……はぁ。やっぱり外事府へ報告しておきます。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "疑い深そうな男",
+          "PlotLineKey": "配当が予定通り支払われたか……まあ、驚くほどのことでもない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "疑い深そうな男",
+          "PlotLineKey": "釣り人も竿を垂らす前に、まずは撒き餌で魚を集めるものだからな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "疑い深そうな男",
+          "PlotLineKey": "もし配当が一か月後だったなら、まだ綿密に考えられた計画で、詐欺ではない可能性もあったかもしれない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "考え込む男",
+          "PlotLineKey": "ああ。たった数日でここまで急ぐとなると……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "考え込む男",
+          "PlotLineKey": "だが、簡集という男なら俺も知っている。玄方生まれ玄方育ちで、普段は真面目で実直な人間だ。こんな詐欺を思いつくような男じゃない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "考え込む男",
+          "PlotLineKey": "おそらく、利用されているだけだ。だとしたら、この仕組みを作ったのは一体誰なんだ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "疑い深そうな男",
+          "PlotLineKey": "……面白い。ここまで来たら、じっくり糸を垂らして黒幕を釣り上げるしかないな……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "厳しい表情の女性",
+          "PlotLineKey": "弟さんの怪我はどう？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "悲しげな女性",
+          "PlotLineKey": "命に別状はないけど、やっぱり少しね……はぁ、定玄衛に入る前から、いつかこうなるとは思ってた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "悲しげな女性",
+          "PlotLineKey": "でも……昨日のメッセージでは、回復は順調だって言ってたの。薬不足の話なんて、一言もなかった……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "厳しい表情の女性",
+          "PlotLineKey": "……変ね。街の物価も上がってない。本当に物資不足なら、こんな様子にはならないはずよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "悲しげな女性",
+          "PlotLineKey": "簡集が私たちを騙すとは思えないけど……軍策府や外事府が、みんなを不安にさせないよう動いてるのかも？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "厳しい表情の女性",
+          "PlotLineKey": "その可能性もあるかも……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "定玄衛と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "ああ、{PlayerName}。簡集から通報を受けた。詐欺犯を捕らえたそうだな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "こいつらか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 653,
+              "PlotLineKey": "{Male=今州から来た元流放者だ。;Female=今州から来た元流放者。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "……ああ。行商を装って城に入り込んでいたようだ。調べたところ、所持していた証明書も偽造品だったらしい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "幸い、騙し取られた金は回収できた。被害額を確認したうえで、できるだけ早く返還する。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 654,
+              "PlotLineKey": "{Male=簡集は？;Female=簡集はどうしてる？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "怪我はない……かなり怯えてはいたが。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "我々が到着した時には、すでに両親に連れ帰られていた。あとでしっかり叱ると言っていたな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "……すべてが彼の責任というわけではない。だが、人を信じすぎたのは確かだ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 655,
+              "PlotLineKey": "{Male=ああ、その通りだ。;Female=うん、その通り。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 656,
+              "PlotLineKey": "{Male=無事で済んでよかった。;Female=何事もなくてよかった。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "では、容疑者たちはこちらで拘束しておく。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "真面目な巡方使",
+          "PlotLineKey": "外事府への協力に感謝する。また会おう、{PlayerName}。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "簡集を捜す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（どうやら、簡集という人物は約束を破ってはいないみたいだな……）;Female=（どうやら、簡集って人は約束を破ってないみたい……）}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（前と同じだ。まずは周囲から話を聞いてみよう。）;Female=（前と同じ。まずは周囲から話を聞いてみよう。）}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "簡集と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "——おお、ようこそ！{PlayerName}さん！配当のお受け取りですか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 472,
+              "PlotLineKey": "{Male=配当？もうなのか？;Female=配当？もう出るの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "はい。あの行商の方が、皆さんの積極的な寄付に感銘を受けたそうで。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "「この商売は確実に利益が出る」と仰って、自身の資金で一部の配当を先に立て替えてくださったんです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "皆さんに安心していただくためでもありますし、追加支援への期待も込められています。資金が多いほど、購入できる物資も増えますから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "追加でご支援いただける場合は、いつでもお声がけください！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "ああ、それと……あの行商の方が運んできた商品がありまして、資金集めのため、出発前に一部を現地販売することになりました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "簡集（カンシュウ）",
+          "PlotLineKey": "ご興味があれば、ぜひご覧ください。価格には自信があります！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "隣の人に事情を聞く"
+    },
+    {
+      "Title": "最後の目撃地点の付近を調べる"
+    }
+  ]
+}

@@ -1,0 +1,770 @@
+{
+  "Id": 162800000,
+  "Name": "Où regarder le feu d'artifice ?",
+  "Description": "À l'Académie, vous croisez un étudiant qui semble être aux prises avec une unité TARD-E récalcitrante…",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 162800000,
+  "ShowQuestList": [],
+  "QuestDesc": "À l'Académie, vous croisez un étudiant qui semble être aux prises avec une unité TARD-E récalcitrante…",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 915000001,
+        "ChildQuestId": 324
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Unité TARD-E sérieuse",
+          "PlotLineKey": "Alerte ! Alerte ! Plusieurs réquisitions non autorisées de matériel de laboratoire ont été détectées. Conformément au règlement de l'académie, vous êtes placé en état d'arrestation pour suspicion de vol.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "M-Mais c'était pour le projet ! Comment pouvez-vous parler de vol alors que c'était pour le projet de recherche?!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Unité TARD-E sérieuse",
+          "PlotLineKey": "J'ai passé en revue tous les projets enregistrés. Aucun contenu correspondant n'a été trouvé.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "C-C'est parce qu'on n'a pas encore eu le temps de l'enregistrer… Ce projet a été approuvé au dernier moment.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Unité TARD-E sérieuse",
+          "PlotLineKey": "En outre, j'ai relevé de nombreux incidents — incendies de laboratoire, explosions et autres infractions — qui vous sont imputables. Afin de préserver l'ordre académique et celui de la recherche, et de prévenir tout risque pour la sécurité, une « enquête disciplinaire d'une journée » sera menée conformément au règlement de l'académie…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Une enquête disciplinaire d'une journée ?! Attendez, attendez, attendez ! Tout sauf ça ! J'ai quelque chose de très important demain…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Unité TARD-E sérieuse",
+          "PlotLineKey": "À moins que quelqu'un ne puisse témoigner en votre faveur…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Oui, oui ! Ici même ! {Male=Il;Female=Elle} peut prouver que tout ce que j'ai dit est vrai !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 20,
+              "PlotLineKey": "Hein ? En quoi ça me regarde, tout ça ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 21,
+              "PlotLineKey": "Oh non… On me mêle à tout ça alors que je ne faisais que regarder.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Unité TARD-E sérieuse",
+          "PlotLineKey": "Ah, c'est {PlayerName}. Bonjour. Pouvez-vous confirmer que tout ce que Frantz a dit est vrai ? La réquisition du matériel de laboratoire était-elle exclusivement destinée au projet de recherche ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "À côté de vous, Frantz vous observe, les yeux tristes, et ne cesse de vous implorer du regard…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Et pourtant, vous ignorez totalement ce qu'il se passe. L'impitoyable unité TARD-E ne vous laisse pas la moindre chance de « discuter » en privé…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Que faire… ? À présent, il ne vous reste plus que votre instinct et votre conscience…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 23,
+              "PlotLineKey": "(Aider à cacher la vérité)",
+              "PlayVoice": false,
+              "JumpToId": 13
+            },
+            {
+              "TextId": 24,
+              "PlotLineKey": "(Dénoncer Frantz)",
+              "PlayVoice": false,
+              "JumpToId": 15
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "Unité TARD-E sérieuse",
+          "PlotLineKey": "Bien compris. Frantz, veuillez rapporter le matériel à l'endroit prévu à cet effet une fois le projet terminé.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Bien reçu !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Unité TARD-E sérieuse",
+          "PlotLineKey": "Compris. Frantz, veuillez vous présenter au bureau des affaires académiques dans les 24 heures afin de vous soumettre à cette enquête. Dans le cas contraire, je me verrai dans l'obligation de prendre les mesures nécessaires !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Frantz",
+          "PlotLineKey": "D-D'accord…",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Frantz pour découvrir ce qui s'est passé"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Merci, merci infiniment, {PlayerName} !",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 39,
+              "PlotLineKey": "Explique-moi ce qui se passe.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Voilà… Mon mentor, Edgar, prendra sa retraite de l'académie demain.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "C'est le professeur le plus réputé de la filière de synthèse des noyaux énergétiques cristallisés, et moi, je suis son élève le moins doué… un peu dissipé, si je puis dire.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Pendant que tous les autres travaillaient à augmenter la capacité de stockage de l'énergie, moi, je me suis acharné à étudier la détonation des noyaux énergétiques cristallisés.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Et j'ai aussi causé pas mal de soucis à l'académie pendant toutes ces années. Les incendies et les explosions dans le labo étaient monnaie courante, et c'est toujours le professeur Edgar qui devait réparer mes bêtises…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Frantz",
+          "PlotLineKey": "J'ai toujours voulu remercier mon mentor pour tout ce qu'il m'a appris. Après y avoir bien réfléchi, j'ai décidé… d'organiser un grand feu d'artifice pour le départ du professeur Edgar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Mais comme cette idée m'est venue à la dernière minute, je n'avais pas le temps d'attendre l'approbation de l'académie, et je ne voulais pas non plus que le professeur soit mis au courant. Je n'ai donc eu d'autre choix que d'emprunter du matériel au laboratoire…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 40,
+              "PlotLineKey": "L'intention était louable, mais cela reste une infraction au règlement de l'académie.",
+              "PlayVoice": false,
+              "JumpToId": 8
+            },
+            {
+              "TextId": 41,
+              "PlotLineKey": "Tu as obtenu une autorisation pour le feu d'artifice ?",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Le professeur Edgar m'a appris qu'un véritable érudit se doit d'être honnête… Une fois tout cela terminé, j'avouerai mes fautes à l'académie et j'en accepterai la sanction !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Cependant, en raison de la nature particulière de mon domaine de recherche, je dispose bien d'une autorisation spéciale pour les feux d'artifice ! Enfin… uniquement sur les terrains d'entraînement tactique.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Cependant, en raison de la nature particulière de mon domaine de recherche, je dispose bien d'une autorisation spéciale pour les feux d'artifice ! Enfin… uniquement sur les terrains d'entraînement tactique.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Le professeur Edgar m'a appris qu'un véritable érudit se doit d'être honnête… Une fois tout cela terminé, j'avouerai mes fautes à l'académie et j'en accepterai la sanction !",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Frantz",
+          "PlotLineKey": "{PlayerName}, si ça ne te dérange pas, pourrais-tu passer aux terrains d'entraînement tactique demain pour assister à la cérémonie d'adieu du professeur Edgar ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Le professeur adore les grandes fêtes, avec énormément de monde. Plus il y a d'invités, mieux c'est ! Et puis, j'aimerais aussi que tu viennes voir le feu d'artifice pour te remercier !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Frantz",
+          "PlotLineKey": "T'inquiète pas, j'ai déjà testé ces feux d'artifice plein de fois. Ils sont complètement sûrs, tu peux me faire confiance !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Frantz pour découvrir ce qui s'est passé"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Pff… J'imagine que je n'ai pas le choix, je vais devoir me soumettre à l'enquête… Du coup, je ne pourrai pas assister à la cérémonie d'adieu…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Je suis désolé, {PlayerName}. Ce serait trop te demander de témoigner en ma faveur sans même savoir ce qui s'est passé…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 58,
+              "PlotLineKey": "Explique-moi ce qui se passe.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Voilà… Mon mentor, Edgar, prendra sa retraite de l'académie demain.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "C'est le professeur le plus réputé de la filière de synthèse des noyaux énergétiques cristallisés, et moi, je suis son élève le moins doué… un peu dissipé, si je puis dire.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Pendant que tous les autres travaillaient à augmenter la capacité de stockage de l'énergie, moi, je me suis acharné à étudier la détonation des noyaux énergétiques cristallisés.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Et j'ai aussi causé pas mal de soucis à l'académie pendant toutes ces années. Les incendies et les explosions dans le labo étaient monnaie courante, et c'est toujours le professeur Edgar qui devait réparer mes bêtises…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Frantz",
+          "PlotLineKey": "J'ai toujours voulu remercier mon mentor pour tout ce qu'il m'a appris. Après y avoir bien réfléchi, j'ai décidé… d'organiser un grand feu d'artifice pour le départ du professeur Edgar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Mais comme cette idée m'est venue à la dernière minute, je n'avais pas le temps d'attendre l'approbation de l'académie, et je ne voulais pas non plus que le professeur soit mis au courant. Je n'ai donc eu d'autre choix que d'emprunter du matériel au laboratoire…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 59,
+              "PlotLineKey": "L'intention était louable, mais cela reste une infraction au règlement de l'académie.",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 60,
+              "PlotLineKey": "Tu as obtenu une autorisation pour le feu d'artifice ?",
+              "PlayVoice": false,
+              "JumpToId": 11
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Le professeur Edgar m'a appris qu'un véritable érudit se doit d'être honnête… Une fois tout cela terminé, j'avouerai mes fautes à l'académie et j'en accepterai la sanction !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Cependant, en raison de la nature particulière de mon domaine de recherche, je dispose bien d'une autorisation spéciale pour les feux d'artifice ! Enfin… uniquement sur les terrains d'entraînement tactique.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 11,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Cependant, en raison de la nature particulière de mon domaine de recherche, je dispose bien d'une autorisation spéciale pour les feux d'artifice ! Enfin… uniquement sur les terrains d'entraînement tactique.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Le professeur Edgar m'a appris qu'un véritable érudit se doit d'être honnête… Une fois tout cela terminé, j'avouerai mes fautes à l'académie et j'en accepterai la sanction !",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Tu pourrais aller demain à la cérémonie d'adieu aux terrains d'entraînement tactique à ma place? S'il te plaît, aide-moi à y apporter le feu d'artifice. Je veux au moins que le professeur puisse profiter de ce cadeau.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Frantz",
+          "PlotLineKey": "T'inquiète pas, j'ai déjà testé ces feux d'artifice plein de fois. Ils sont complètement sûrs, tu peux me faire confiance !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Et… s'il te plaît, ne dis rien au professeur Edgar sur ce qui m'est arrivé. Je ne veux vraiment pas lui faire honte encore une fois…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Je suis vraiment désolé ! Je t'en demande peut-être trop ! Oublie ce que je viens de dire ! Fais comme tu veux !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Se rendre aux Terrains d'entraînement tactique le lendemain 18 h"
+    },
+    {
+      "Title": "Se rendre aux Terrains d'entraînement tactique pour parler au professeur Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Quand je ne serai plus là, il n'y aura plus personne pour éteindre les incendies du labo derrière toi, Frantz. Sois désormais particulièrement prudent avec tes expériences.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Et n'oublie pas de rendre ta mémoire à temps. La dernière fois, une unité TARD-E est même venue me trouver à ce sujet…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Hé hé… J'y ferai très attention… Merci infiniment pour tout ce que vous avez fait pour moi toutes ces années, professeur Edgar !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professeur Edgar, j'ai un cadeau à vous offrir…",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Prendre une photo pour Frantz et prof. Edgar"
+    },
+    {
+      "Title": "Se rendre aux Terrains d'entraînement tactique le lendemain 18 h"
+    },
+    {
+      "Title": "Se rendre aux Terrains d'entraînement tactique pour parler au professeur Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Tu dois être… {PlayerName} ? C'est un honneur. Ta réputation te précède dans toute l'académie !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Tu voulais me consulter au sujet de questions académiques concernant les noyaux énergétiques cristallisés ? Quel dommage, le moment est mal choisi. Aujourd'hui est mon dernier jour à l'académie.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Je retourne à la Nouvelle Fédération. Si tu as besoin de quoi que ce soit, voici mes coordonnées. Tu pourras me joindre sur le Canal de Marée…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Je suis ici de la part de Frantz. En raison de circonstances imprévues, il ne pourra pas assister à ta cérémonie d'adieu…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 140,
+              "PlotLineKey": "(Se fendre d'un petit mensonge)",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 141,
+              "PlotLineKey": "(Dire la vérité)",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Tu dis que ses accomplissements académiques ont attiré l'attention de l'institut de recherches, et qu'il travaille actuellement sur un mystérieux projet soumis à la plus stricte confidentialité ? Je savais bien que le talent de cet enfant finirait par être reconnu…",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Je vois… Il a choisi l'honnêteté. J'en suis fier. Compte tenu de ses intentions, l'académie ne devrait pas se montrer trop sévère avec lui.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 137,
+              "PlotLineKey": "Il m'a demandé de te remettre un cadeau.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Parlez à Frantz et le prof. Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professeur Edgar… Snif…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Allons, allons, ce n'est pas un adieu définitif. Pas la peine de pleurer…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professeur… je vous promets que j'accomplirai de grandes choses et que je ferai honneur à votre enseignement !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Ce n'est pas nécessaire. Si jamais tu t'attires encore des ennuis à l'avenir, évite simplement de mentionner le nom de ton mentor.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Ah ah ah… D'accord, professeur Edgar ! Je vous le promets !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Quand tu reverras Frantz, transmets-lui ceci de ma part : s'il en a le temps, il peut venir me rendre visite, et…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Il a toujours été l'élève dont j'étais le plus fier.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parlez à Frantz et le prof. Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "L'ajout d'une poudre de substance malléable aux noyaux énergétiques cristallisés en modifie la forme de détonation, ce qui permet d'en contrôler l'ampleur et l'intensité… Il n'y avait bien que toi pour avoir une idée aussi saugrenue.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Eh bien, vous me connaissez. De tous vos élèves, c'est moi qui ai le domaine de recherche le plus atypique, qui progresse le plus lentement, qui rends toujours mes rapports en retard, et qui cause sans arrêt des problèmes au labo…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "J'ai toujours eu l'impression d'être le pire élève que vous ayez jamais eu… mais je tenais quand même à vous témoigner ma gratitude, à ma manière…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "La détonation des noyaux énergétiques cristallisés est une technique extrêmement novatrice, mais aussi particulièrement difficile à maîtriser. Il est donc naturel qu'elle impose des exigences encore plus strictes aux chercheurs.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "La voie que tu as choisie est bien plus difficile que toutes les autres. Il y a eu des moments où j'ai craint que tu ne perdes courage, mais à présent, il semble que…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Je n'ai donc plus tant de souci à me faire. Considère ce feu d'artifice comme ton rapport de fin d'études.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Viens donc me rendre visite chez moi lorsque tu en auras le temps. Et il y a encore une chose que je tiens à ce que tu n'oublies pas…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Tu as toujours été l'élève dont je suis le plus fier.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professeur Edgar… Snif…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Allons, allons. Prenons une photo ensemble… {PlayerName}, peux‑tu nous rendre ce service ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 95,
+              "PlotLineKey": "Je m'en occupe !",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 96,
+              "PlotLineKey": "Frantz, dis « ouistiti » !",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Merci infiniment, {PlayerName} !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Snif… Oui… ouistiti… !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "L'ajout d'une poudre de substance malléable aux noyaux énergétiques cristallisés en modifie la forme de détonation, ce qui permet d'en contrôler l'ampleur et l'intensité… Il n'y avait bien que lui pour avoir une idée aussi saugrenue.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "La détonation des noyaux énergétiques cristallisés est une technique extrêmement novatrice, mais aussi particulièrement difficile à maîtriser. Il est donc naturel qu'elle impose des exigences encore plus strictes aux chercheurs.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "La voie que Frantz a choisie est bien plus difficile que toutes les autres. Il y a eu des moments où j'ai craint qu'il ne perde courage, mais à présent, il semble que…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Je n'ai donc plus tant de souci à me faire. Que ce feu d'artifice constitue son rapport de fin d'études.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Quand tu le reverras, transmets-lui ceci de ma part : s'il en a le temps, il peut venir me rendre visite, et…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Professeur Edgar",
+          "PlotLineKey": "Il a toujours été l'élève dont j'étais le plus fier.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

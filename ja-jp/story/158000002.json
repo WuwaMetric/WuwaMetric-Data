@@ -1,0 +1,391 @@
+{
+  "Id": 158000002,
+  "Name": "追いついたなら……",
+  "Description": "手がかりが見つかった！消えたメカを追うため、リンネーは実験棟での合流を提案している。数々の奇妙な痕跡は、まさに「非日常」の証拠。これは危険な予兆か、それともただの取り越し苦労か？<br>リンネーと一緒に、事件の真相を推理しよう。",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 158000002,
+  "ShowQuestList": [],
+  "QuestDesc": "なんか状況、マズいかも……マジで急がないとヤバいって！",
+  "Conditions": [],
+  "Chapters": [
+    {
+      "Title": "リンネーと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "リンネー",
+          "PlotLineKey": "記録によると、信号が途切れてるのはこのあたりだね。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "リンネー",
+          "PlotLineKey": "まず、この辺りを探してみよっか。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "リンネーと一緒に調査する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=これは……タイヤの跡か？;Female=これは……タイヤの跡？}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "リンネー",
+          "PlotLineKey": "しかも、かなりグリップ力が強いね。んー、HWTシリーズじゃないかな……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "リンネー",
+          "PlotLineKey": "こういう特殊な無限軌道が付いてるタイプって、よく特殊なメカに使われるんだよね。例えば、<ano=じゅうかき>重火器</ano>を積んだ防衛用メカとかヴォイドストームが出た時の救助用で……",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 1218,
+              "PlotLineKey": "<ano=じゅうかき>重火器</ano>って……",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 1219,
+              "PlotLineKey": "救助用？",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "リンネー",
+          "PlotLineKey": "あの子がくれた資料には、一言も書いてなかったけど……",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 5,
+          "Speaker": "リンネー",
+          "PlotLineKey": "うん、資料に書かれてた調査用とは違うよね？",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1220,
+              "PlotLineKey": "{Male=彼は何か隠してるようだ……;Female=彼は何か隠してるようね……}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "リンネー",
+          "PlotLineKey": "うん……あたしもそう思う。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "リンネー",
+          "PlotLineKey": "プレップ・プログラムの課題で、氷原の探索や<ano=じゅうかき>重火器</ano>関連の内容に触れることはない。だから、こういうパーツは扱わないはずなんだけど……",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 1221,
+              "PlotLineKey": "{Male=なのに、リンネーは詳しいみたいだな？;Female=なのに、リンネーは詳しいみたいだね？}",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "リンネー",
+          "PlotLineKey": "コホン、そろそろ次の手がかりを探さないと……！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "リンネー",
+          "PlotLineKey": "……もう、分かったよ！乗り物を改造する時に、ちょーっと試してみただけだって……でも、バイクを走らせてたら、すぐS.I.G.M.A.さんに捕まっちゃったけどね。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "リンネーと一緒に調査する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=こんなに深い跡が壁に……;Female=こんなに深い跡が壁に……}",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "リンネーと一緒に調査する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "これは……メカのパーツの<ano=はへん>破片</ano>？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "リンネー",
+          "PlotLineKey": "……見た感じ、ハイスピードでぶつかって壊れたみたい。待って、なんかホバーカノンの一部に似てる気が……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "リンネー",
+          "PlotLineKey": "やっぱり、武器積んでるじゃん。でも、こんな簡単に取れちゃうとか……強度ヤバすぎでしょ……たぶん、いろんなところから集めてきたパーツなんじゃない？",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "リンネー",
+          "PlotLineKey": "うーん、先生に内緒でメカを改造したって感じかな……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "……それで予想外の暴走事故を起こした、と。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "リンネー",
+          "PlotLineKey": "もし学園にバレたら絶対処分されるし、最悪の場合は<ano=じょせき>除籍</ano>だよね。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "リンネー",
+          "PlotLineKey": "そっち系の研究がしたいなら、工学部に上がってからでもチャンスはあるのに。焦る必要なくない……？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 675,
+              "PlotLineKey": "学園に危害を加えたかったとか？",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 676,
+              "PlotLineKey": "自分の力を早く証明したかったとか？",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "リンネー",
+          "PlotLineKey": "あたしも最初は疑ったけど、あの子の研究記録を見たんだよね。そしたら、すごいアイディアがいっぱいあってさ。どれも方向性はいいんだけど、実現するための経験が足りてないみたいな……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "リンネー",
+          "PlotLineKey": "もし何か企んでるなら、そもそもこんなことする必要ないはずだし……",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 7,
+          "Speaker": "リンネー",
+          "PlotLineKey": "確か……アンセルム教授の研究グループに早く入りたかったみたいだね。ずっと教授にお願いしてたけど、断られちゃったとか。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "リンネー",
+          "PlotLineKey": "でも、自分を証明する方法がメカに武器を取り付けること……？なんか違う気がする。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 9,
+          "Speaker": "リンネー",
+          "PlotLineKey": "どっちにしろ、あの子が隠し事をしてるのは間違いないけど……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "リンネー",
+          "PlotLineKey": "あの子、写真について話してる時の顔……何かに取り<ano=つ>憑</ano>かれたような、普通じゃない気配を感じたんだよね。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 677,
+              "PlotLineKey": "何か口に出せない事情が……？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "リンネー",
+          "PlotLineKey": "……うん。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "リンネー",
+          "PlotLineKey": "あー、もしかしたら、あたしの考えすぎかもしれないけどさ。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 678,
+              "PlotLineKey": "{Male=そう思うなんて、リンネーらしくないな。;Female=そう思うなんて、リンネーらしくないね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 679,
+              "PlotLineKey": "{Male=隠し事といったら、リンネーはプロだろ？;Female=隠し事といったら、リンネーはプロでしょ？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "リンネー",
+          "PlotLineKey": "あはは……今のあたしは、青春を楽しんでる普通の学生だってば。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "リンネー",
+          "PlotLineKey": "あの子の慌てっぷりを見てると、昔のあたしを思い出すね……ここに残るために、嘘で嘘を塗り固めるのって、結構キツいんだよね。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "リンネー",
+          "PlotLineKey": "お<ano=せっかい>節介</ano>だと思われてもいいんだけど――あの子が何を隠してるのか知りたい。自分自身と向き合うためのきっかけを作ってあげたいんだ。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "リンネー",
+          "PlotLineKey": "もうちょっと、あたしのわがままに付き合ってくれる？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 680,
+              "PlotLineKey": "{Male=もちろんだ、約束したからな。;Female=もちろん、約束したから。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 681,
+              "PlotLineKey": "{Male=俺も理由が気になってきた。;Female=私も理由が気になってきた。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 682,
+              "PlotLineKey": "{Male=学園にとってもリスクだから、防がないとな。;Female=学園にとってもリスクだから、防がないとね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "リンネー",
+          "PlotLineKey": "ありがとっ！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "リンネー",
+          "PlotLineKey": "それじゃ――あらためて、よろしくね！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "リンネー",
+          "PlotLineKey": "ぐずぐずしてる場合じゃない。早くメカの居場所を突き止めないと……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "リンネー",
+          "PlotLineKey": "あたし、先輩たちに連絡して、監視カメラのデータを見せてもらうよ。状況からして、たぶん会場の中にはいないと思うし。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "リンネー",
+          "PlotLineKey": "……ん、返事が来た！{PlayerName}{Male=君;Female=ちゃん}は、ちょっと休んどいて！後で連絡するから！",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "リンネーからのメッセージを見る"
+    }
+  ]
+}

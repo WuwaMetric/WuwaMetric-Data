@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1WuChangluMd00601/CommonAnim/Stand2_yingzi.Stand2_yingzi",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_YZ_33015_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_YZ_33015_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_YZ_33015_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_YZ_33015_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_YZ_33015_UI.T_IconMonsterHead732_YZ_33015_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_YZ_33015_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_YZ_33015_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -128,15 +129,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_995_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_995_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_995_UI.T_MstSkil_995_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28001901,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "22.5%",
+          "27%",
+          "31.5%",
+          "36%",
+          "40.5%"
+        ],
+        "Energy": [
+          0.56
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.225
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "อิเล็กโทร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -156,8 +189,10 @@
         "FetterGroupName": "ม่านแห่งรัตติกาล",
         "AccessId": 202019,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 12,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDarkAssist.T_IconElementAttriDarkAssist",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_DarkAssist.T_IconElementAttri128_DarkAssist"
       },
       "Fetter": {
         "Id": 12,
@@ -183,11 +218,15 @@
     "ม่านแห่งรัตติกาล": {
       "EffectDescriptions": [
         "ความเสียหายฮาวอคเพิ่มขึ้น 10%",
-        "เมื่อเรโซเนเตอร์ใช้สกิลเอาต์โทรออกจากสนามต่อสู้ จะสร้างความเสียหายฮาวอค 480% เพิ่มเติมให้กับศัตรูที่อยู่รอบๆ ซึ่งความเสียหายนี้นับเป็นความเสียหายสกิลเอาต์โทร และจะทำให้เรโซเนเตอร์ที่กำลังจะลงสนามได้รับโบนัสความเสียหายฮาวอคเพิ่มขึ้น 15% เป็นเวลา 15 วินาที"
+        "เมื่อเรโซเนเตอร์ใช้สกิลเอาท์โทรออกจากสนามต่อสู้ จะสร้างความเสียหายฮาวอค 480% เพิ่มเติมให้กับศัตรูที่อยู่รอบๆ ซึ่งความเสียหายนี้นับเป็นความเสียหายสกิลเอาท์โทร และจะทำให้เรโซเนเตอร์ที่กำลังจะลงสนามได้รับโบนัสความเสียหายฮาวอคเพิ่มขึ้น 15% เป็นเวลา 15 วินาที"
       ],
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

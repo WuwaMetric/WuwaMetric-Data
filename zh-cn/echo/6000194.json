@@ -2,7 +2,7 @@
   "ItemId": 60001945,
   "MonsterId": 6000194,
   "ParentMonsterId": 0,
-  "MonsterName": "敬请期待",
+  "MonsterName": "共鸣回响·冠顶苍隼",
   "ElementType": [
     5
   ],
@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/ElitePro/MP1YingSunMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "声骸",
   "AttributesDescription": "装备后可以获得属性、主动技能和特定效果加成。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32060_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32060_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32060_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32060_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32060_UI.T_IconMonsterHead732_32060_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32060_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32060_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -62,15 +63,14 @@
     "SettleIds": [
       20013001,
       20013003,
-      20013005,
       20013006
     ],
     "BuffEffects": [],
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "使用声骸技能，幻形为冠顶苍隼，飞向高空对敌人造成至多八段8.04%和两段24.13%的气动伤害，随后跃下造成一段131.41%的气动伤害。<br>技能冷却：15秒",
-    "SimplyDescription": "使用声骸技能，幻形为冠顶苍隼，对敌人造成气动伤害。",
+    "DescriptionEx": "使用声骸技能，幻形为冠顶苍隼，飞向高空对敌人造成至多八段8.04%和两段24.13%的气动伤害，随后跃下造成一段155.55%的气动伤害。<br>技能冷却：15秒",
+    "SimplyDescription": "幻形为冠顶苍隼，对敌人造成气动伤害。",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -78,7 +78,7 @@
         "ArrayString": [
           "4.47%",
           "13.41%",
-          "73.01%",
+          "86.42%",
           "15"
         ]
       },
@@ -86,7 +86,7 @@
         "ArrayString": [
           "5.36%",
           "16.09%",
-          "87.61%",
+          "103.70%",
           "15"
         ]
       },
@@ -94,7 +94,7 @@
         "ArrayString": [
           "6.25%",
           "18.77%",
-          "102.21%",
+          "120.98%",
           "15"
         ]
       },
@@ -102,7 +102,7 @@
         "ArrayString": [
           "7.15%",
           "21.45%",
-          "116.81%",
+          "138.27%",
           "15"
         ]
       },
@@ -110,20 +110,112 @@
         "ArrayString": [
           "8.04%",
           "24.13%",
-          "131.41%",
+          "155.55%",
           "15"
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.png",
-    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.T_MstSkil_34020_UI",
-    "SpecialViewIcon": ""
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32060_UI.webp",
+    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32060_UI.T_MstSkil_32060_UI",
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20013001,
+        "Type": "声骸技能",
+        "DmgType": "Damage",
+        "PropertyName": "攻击",
+        "RateLv": [
+          "4.47%",
+          "5.36%",
+          "6.25%",
+          "7.15%",
+          "8.04%"
+        ],
+        "Energy": [
+          0
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.0447
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20013003,
+        "Type": "声骸技能",
+        "DmgType": "Damage",
+        "PropertyName": "攻击",
+        "RateLv": [
+          "13.41%",
+          "16.09%",
+          "18.77%",
+          "21.45%",
+          "24.13%"
+        ],
+        "Energy": [
+          0.03
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.1341
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 20013006,
+        "Type": "声骸技能",
+        "DmgType": "Damage",
+        "PropertyName": "攻击",
+        "RateLv": [
+          "86.42%",
+          "103.7%",
+          "120.98%",
+          "138.27%",
+          "155.55%"
+        ],
+        "Energy": [
+          1.25
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.8642
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "衍射",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -145,8 +237,8 @@
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
         "SortId": 27,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA1.T_IconElementAttriFireA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA1.T_IconElementAttri128_FireA1"
       },
       "Fetter": null
     },
@@ -169,8 +261,8 @@
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
         "SortId": 28,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA2.T_IconElementAttriFireA2",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA2.T_IconElementAttri128_FireA2"
       },
       "Fetter": null
     }
@@ -184,16 +276,24 @@
       "DefineDescriptions": [
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。",
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "斑驳粉饰之沫": {
       "EffectDescriptions": [
         "热熔伤害提升10%",
-        "角色为敌人添加【聚爆效应】时，自身获得下述效果：热熔伤害提升10%，持续15秒。持续期间内施放延奏技能后，下一个变奏技能登场的角色热熔伤害提升25%，持续15秒，若切换至其他角色则该效果提前结束。"
+        "角色为敌人添加【聚爆效应】时，自身获得下述效果：热熔伤害提升10%，持续15秒。持续期间内施放延奏技能后，下一个变奏技能登场的角色热熔伤害提升25%，持续15秒。"
       ],
       "DefineDescriptions": [
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。",
         "看似平静却暗藏力量的和鸣，属于能执掌雷电的强者。风暴不会发出警告，但没人能忽视它的先兆。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

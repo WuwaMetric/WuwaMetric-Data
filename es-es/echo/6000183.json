@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1SheNiuMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32053_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32053_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32053_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32053_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32053_UI.T_IconMonsterHead732_32053_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32053_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32053_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,9 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    24
+    24,
+    30,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -67,8 +70,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "Transforma en un Ironhoof para embestir a los enemigos, infligiendo 53.64% daño de Fusión. Al final de la embestida, desata un ataque de cornada que inflige 13.41% daño de Fusión 3 veces y 174.33% daño de Fusión una vez.<br><br>CD: 15s.",
-    "SimplyDescription": "Transfórmate en un Ironhoof para embestir a los enemigos, infligiendo daño de Fusión.",
+    "DescriptionEx": "Transfórmate en Pezuña Férrea para embestir a los enemigos, infligiendo un 53.64% de Daño Fusión. Al final de la embestida, desata un ataque de cornada que inflige un 13.41% de Daño Fusión 3 veces y un 174.33% de Daño Fusión una vez.<br>REU: 15 s",
+    "SimplyDescription": "Se transforma en Pezuña Férrea para embestir a los enemigos, infligiendo Daño Fusión.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -113,15 +116,107 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32053_UI.T_MstSkil_32053_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012001,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "29.8%",
+          "35.76%",
+          "41.72%",
+          "47.68%",
+          "53.64%"
+        ],
+        "Energy": [
+          0.14
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.298
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20012002,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "7.45%",
+          "8.94%",
+          "10.43%",
+          "11.92%",
+          "13.41%"
+        ],
+        "Energy": [
+          0
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.0745
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 20012003,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "96.85%",
+          "116.22%",
+          "135.59%",
+          "154.96%",
+          "174.33%"
+        ],
+        "Energy": [
+          1.57
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.4527
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -139,10 +234,60 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Pacto de neón saltón",
-        "AccessId": 202028,
+        "AccessId": 202029,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 24,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_LightWeakness.T_IconElementAttri128_LightWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 30,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 302
+          },
+          {
+            "Key": 5,
+            "Value": 305
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Deseos de una nevada tranquila",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 30,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceA1.T_IconElementAttriIceA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceA1.T_IconElementAttri128_IceA1"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Carrete de recuerdos empalmados",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
@@ -151,11 +296,43 @@
     "Pacto de neón saltón": {
       "EffectDescriptions": [
         "Daño Espectro +10%",
-        "Lanzar una Habilidad Outro aumenta el ATQ del Resonador entrante en 15%, con cada punto de Impulso de Ruptura de Tonalidad aumentando adicionalmente el ATQ en 0.3%, hasta un máximo de 15%. Este efecto dura 15s, o hasta que se cambie el Resonador."
+        "Al lanzar la Habilidad Outro, el ATQ del siguiente personaje que entre al campo con su Habilidad Intro aumenta en un 15%. Además, cada punto de Impulso de Ruptura de Tonalidad del personaje entrante aumenta adicionalmente su ATQ en un 0.3%, hasta un máximo del 15%, durante 15 s. El efecto termina al cambiar de personaje."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Deseos de una nevada tranquila": {
+      "EffectDescriptions": [
+        "Daño Gelio +10%",
+        "Al aplicar Rozadura gélida a los enemigos, el portador aumenta su Daño Gelio un 10% durante 15 s y obtiene el efecto Nevada durante 15 s. Este efecto puede activarse una vez cada 25 s. Mientras Nevada esté activo:<br>· Al infligir daño de Liberación de resonancia, se elimina Nevada y la Prob. CRIT del portador aumenta un 25% durante 6 s. Durante este efecto, volver a infligir daño de Liberación de resonancia prolonga su duración en 4 s. Este efecto puede activarse una vez cada 0.5 s, hasta un máximo de 6 veces por cada eliminación de Nevada.<br>· Al lanzar la Habilidad Outro, se elimina Nevada y aumenta el Daño Gelio del personaje entrante un 25% durante 15 s.<br>Cada vez que se elimina Nevada, solo se activa uno de los efectos anteriores."
+      ],
+      "DefineDescriptions": [
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Carrete de recuerdos empalmados": {
+      "EffectDescriptions": [
+        "ATQ +10%",
+        "Al aplicar Impacto de Tonalidad: Transición o Tensión de Tonalidad: Transición a los enemigos, el Impulso de Ruptura de Tonalidad de los personajes del equipo aumenta en 20 puntos durante 30 s. Los efectos del mismo nombre no se acumulan."
+      ],
+      "DefineDescriptions": [
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

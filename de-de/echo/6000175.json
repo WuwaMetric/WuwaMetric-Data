@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1XiongFeng1Md00401/CommonAnim/Stand02.Stand02",
   "TypeDescription": "Echo",
   "AttributesDescription": "Nach dem Ausrüsten werden Attribute, aktive Skills und spezifische Effektboni erhalten.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31077_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31077_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31077_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31077_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31077_UI.T_IconMonsterHead732_31077_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31077_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31077_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -52,7 +53,9 @@
   "RedDotDisableRule": 0,
   "FetterGroup": [
     24,
-    26
+    26,
+    29,
+    31
   ],
   "PhantomType": 1,
   "Skill": {
@@ -113,15 +116,75 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31077_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31077_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_31077_UI.T_MstSkil_31077_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012601,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "36%",
+          "43.2%",
+          "50.4%",
+          "57.6%",
+          "64.8%"
+        ],
+        "Energy": [
+          0.45
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.36
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20012602,
+        "Type": "Echo-Skill",
+        "DmgType": "Heal",
+        "PropertyName": "LP",
+        "RateLv": [
+          "2%",
+          "2.4%",
+          "2.8%",
+          "3.2%",
+          "3.6%"
+        ],
+        "Energy": [],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          0
+        ],
+        "ToughLv": [
+          0
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Spectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -139,10 +202,12 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Pakt des Neonlight-Sprungs",
-        "AccessId": 202028,
+        "AccessId": 202029,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 24,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightWeakness.T_IconElementAttriLightWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_LightWeakness.T_IconElementAttri128_LightWeakness"
       },
       "Fetter": null
     },
@@ -163,8 +228,58 @@
         "FetterGroupName": "Ritus der güldenen Offenbarung",
         "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 26,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttackWeakness.T_IconElementAttriAttackWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriAttackWeakness.T_IconElementAttriAttackWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_AttackWeakness.T_IconElementAttri128_AttackWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 29,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 292
+          },
+          {
+            "Key": 5,
+            "Value": 295
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Ruf des wahren Namens",
+        "AccessId": 202031,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 29,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindVision.T_IconElementAttriWindVision",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindVision.T_IconElementAttri128_WindVision"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 31,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 312
+          },
+          {
+            "Key": 5,
+            "Value": 315
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Filmrolle der fragmentierten Erinnerungen",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 31,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport1.T_IconElementAttriSupport1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support1.T_IconElementAttri128_Support1"
       },
       "Fetter": null
     }
@@ -173,11 +288,15 @@
     "Pakt des Neonlight-Sprungs": {
       "EffectDescriptions": [
         "Erhöht den Spectro-SCH um 10%",
-        "Das Ausführen des Outro-Skills erhöht den ANG des als Nächstes eingewechselten Resonators um 15%, wobei jeder Punkt des Harmoniebruchs den ANG zusätzlich um 0.3% erhöht, bis zu einem Maximum von 15%. Dieser Effekt hält 15 s lang an und endet vorzeitig, wenn der Resonator ausgewechselt wird."
+        "Der Einsatz des Outro-Skills erhöht den ANG des als Nächstes eingewechselten Resonators um 15%, wobei jeder Punkt des Harmoniebruchs den ANG zusätzlich um 0.3% erhöht, bis zu einem Maximum von 15%. Dieser Effekt hält 15 s lang an und endet vorzeitig, wenn der Resonator ausgewechselt wird."
       ],
       "DefineDescriptions": [
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Ritus der güldenen Offenbarung": {
@@ -188,6 +307,38 @@
       "DefineDescriptions": [
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
         "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Ruf des wahren Namens": {
+      "EffectDescriptions": [
+        "Aero-SCH +10%",
+        "Fügt der Träger Echo-Skill-SCH zu, erhöhen sich die Krit. Rate seines Echo-Skills um 20% und sein Aero-SCH um 15%. Dauer: 5 Sek."
+      ],
+      "DefineDescriptions": [
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Filmrolle der fragmentierten Erinnerungen": {
+      "EffectDescriptions": [
+        "ANG + 10%.",
+        "Das Verursachen von Klangriss: Verschiebung oder Klanglast: Verschiebung auf Feinde erhöht die Harmoniebruch-Verstärkung der Resonatoren im Team um 20 für 30 Sek. Effekte mit dem gleichen Namen können nicht gestapelt werden."
+      ],
+      "DefineDescriptions": [
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren.",
+        "Eine scheinbar ruhige, aber mächtige Sonate, die den Mächtigen gehört, die den Donner manipulieren können. Stürme geben keine Warnung, aber niemand kann ihr Omen ignorieren."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Boss/MB1Wuguanzhe00601/CommonAnim/Layer3/Stand2_yingzi.Stand2_yingzi",
   "TypeDescription": "Apariencia Fantasma",
   "AttributesDescription": "Desbloquea la Apariencia Fantasma del Eco correspondiente.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33018_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_33018_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_33018_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33018_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_SG_33018_UI.T_IconMonsterHead732_SG_33018_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_33018_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_33018_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04BS.SM_Pro_Roc_04BS",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -72,7 +73,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 12,
-    "DescriptionEx": "Se transforma en Pesadilla: Destronado y ataca a los enemigos al frente, infligiendo un 264.60% de Daño Destrucción.<br>El personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Destrucción en un 12.00% y la Bonif. de Ataque básico en un 12.00%.<br>Comienzas con 3 usos, que aumentan en 1 cada 12 s hasta un máximo de 3. Cuando Pesadilla: Destronado golpea a un objetivo, su daño aumenta un 20.00% durante 2 s, sin posibilidad de acumulación.<br>REU: 12 s",
+    "DescriptionEx": "Transfórmate en Pesadilla: Destronado y ataca a los enemigos al frente, infligiendo un 264.60% de Daño Destrucción.<br>El personaje con este Eco equipado en su ranura principal aumenta la Bonif. de Daño Destrucción en un 12.00% y la Bonif. de Ataque básico en un 12.00%.<br>Comienzas con 3 usos, que aumentan en 1 cada 12 s hasta un máximo de 3. Cuando Pesadilla: Destronado golpea a un objetivo, su daño aumenta un 20.00% durante 2 s, sin posibilidad de acumulación.<br>REU: 12 s",
     "SimplyDescription": "Se transforma en Pesadilla: Destronado y ataca a los enemigos al frente, infligiendo Daño Destrucción. El personaje con este Eco equipado en su ranura principal aumenta las Bonif. de Daño Destrucción y de Ataque básico.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
@@ -138,15 +139,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_UI.T_MstSkil_Z_B8_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28002201,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "147%",
+          "176.4%",
+          "205.8%",
+          "235.2%",
+          "264.6%"
+        ],
+        "Energy": [
+          3.67
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.47
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "Electro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -166,8 +199,10 @@
         "FetterGroupName": "Eclipse de sol en descenso",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 6,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Dark.T_IconElementAttri128_Dark"
       },
       "Fetter": {
         "Id": 6,
@@ -198,6 +233,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

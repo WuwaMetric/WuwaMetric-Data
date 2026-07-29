@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Boss/MB1ZhenwuguanzheMd00601/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Echo",
   "AttributesDescription": "Nach dem Ausrüsten werden Attribute, aktive Skills und spezifische Effektboni erhalten.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_998_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_998_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_998_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_998_UI.webp",
+  "IconBig": "",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_998_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_998_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04BS.SM_Pro_Roc_04BS",
   "QualityId": 2,
   "MaxCapcity": 999999999,
@@ -63,8 +64,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 20,
-    "DescriptionEx": "Verwandle dich in den Traumlosen, fügt 826.59% Chaos-SCH zu und erhöht den <color=#ffd12f>ANG</color> für nahe Teammitglieder um 30.00%. Es stellt auch 3 Concerto-Energie pro Sekunde wieder her und erhöht Resonanz-Skill-SCH gegen immobilisierte Ziele um 100.00%. Hält 20s an. Abkühlzeit: 30s.",
-    "SimplyDescription": "Verwandle dich in den Traumlosen, fügt {0} Chaos-SCH zu und erhöht den <color=#ffd12f>ANG</color> für nahe Teammitglieder um {1}. Es stellt auch {2} Concerto-Energie pro Sekunde wieder her und erhöht Resonanz-Skill-SCH gegen immobilisierte Ziele um {3}. Hält {4}s an. Abkühlzeit: {5}s.",
+    "DescriptionEx": "Verwandle dich in den Traumlosen, fügt 826.59% Chaos-SCH zu und erhöht den <color=#ffd12f>ANG</color> für nahe Teammitglieder um 30.00%. Es stellt auch 3 Concerto-Energie pro Sekunde wieder her und erhöht Resonanzskill-SCH gegen immobilisierte Ziele um 100.00%. Hält 20s an. Abkühlzeit: 30s.",
+    "SimplyDescription": "Verwandle dich in den Traumlosen, fügt {0} Chaos-SCH zu und erhöht den <color=#ffd12f>ANG</color> für nahe Teammitglieder um {1}. Es stellt auch {2} Concerto-Energie pro Sekunde wieder her und erhöht Resonanzskill-SCH gegen immobilisierte Ziele um {3}. Hält {4}s an. Abkühlzeit: {5}s.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -119,15 +120,16 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_1_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_1_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B8_1_UI.T_MstSkil_Z_B8_1_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": []
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp",
   "Element": {
     "Id": 6,
     "Name": "Chaos",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementDark1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -147,8 +149,10 @@
         "FetterGroupName": "Chaos-Eklipse",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 6,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriDark.T_IconElementAttriDark",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Dark.T_IconElementAttri128_Dark"
       },
       "Fetter": {
         "Id": 6,
@@ -158,9 +162,9 @@
           30000003002
         ],
         "AddProp": [],
-        "EffectDescription": "Beim Einsatz vom Schweren Angriff oder Resonanz-Skill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal.",
+        "EffectDescription": "Beim Einsatz vom Schweren Angriff oder Resonanzskill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal.",
         "FetterIcon": "/Game/Aki/UI/UIResources/Common/Image/IconElement/T_IconElementIce1.T_IconElementIce1",
-        "SimplyEffectDesc": "Beim Einsatz vom Schweren Angriff oder Resonanz-Skill wird Electro-SCH erhöht.",
+        "SimplyEffectDesc": "Beim Einsatz vom Schweren Angriff oder Resonanzskill wird Electro-SCH erhöht.",
         "EffectDescriptionParam": [
           "15%",
           "15"
@@ -179,6 +183,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

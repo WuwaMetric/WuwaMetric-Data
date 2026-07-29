@@ -1,0 +1,302 @@
+{
+  "Id": 165800003,
+  "Name": "รายงานการทดลองสารเสริมโภชนาการ",
+  "Description": "ในขณะที่เหล่านักเรียนกำลังเพลิดเพลินกับงานฉลอง เหล่าอาจารย์ต่างก็กำลังวุ่นวายกับงานของตน แม้ว่า Mornye จะต้องทำงานถึงสิบสามอย่างในเวลาเดียวกัน แต่เธอก็ยังส่งข้อความแสดงความห่วงใยมาให้ในช่วงที่ยุ่งวุ่นวาย<br>ตอบรับความห่วงใยนี้ และนำอาหารอร่อยที่ Mornye ต้องการไปให้เธอผู้ไม่รู้จักการผ่อนคลายกันเถอะ",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800003,
+  "ShowQuestList": [],
+  "QuestDesc": "สารเสริมโภชนาการสูตรใหม่... ข้อมูลตอบรับจากกลุ่มทดลองอยู่ในเกณฑ์ที่คาดหวัง",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 166
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "ไปยังโต๊ะที่ปรึกษาของ Mornye ในแผนกเกษตรกรรม"
+    },
+    {
+      "Title": "หยิบ \"สารเสริมโภชนาการไฮเปอร์คิวบ์\""
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "\"สารเสริมโภชนาการไฮเปอร์คิวบ์\" เวอร์ชันทดลองวิจัยและพัฒนา",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "สารเสริมโภชนารสชาติใหม่ที่ Mornye พูดถึง น่าจะเป็นอันนี้แหละ",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 43,
+              "PlotLineKey": "หยิบไป",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "ทำไมบนซองถึงมีภาพตัดขวางของปลาด้วยละเนี่ย?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "...ช่างเถอะ เอาไปสองซอง ตามที่ Mornye บอกก็แล้วกัน",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "คุยกับ Mornye"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "รับไปสิ \"สารเสริมโภชนาการไฮเปอร์คิวบ์\" ที่เธอฝากฉันเอามาให้",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Mornye",
+          "PlotLineKey": "ขอบคุณค่ะ ขอโทษที่รบกวนนะคะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Mornye ดื่มหมดไปหนึ่งซองอย่างรวดเร็ว แต่เมื่อจะดื่มซองที่สอง เธอก็ดูลังเลใจ",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Mornye",
+          "PlotLineKey": "...รุ่นพี่หิวไหมคะ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 73,
+              "PlotLineKey": "หิว",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 74,
+              "PlotLineKey": "ไม่หิว",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Mornye",
+          "PlotLineKey": "พอดีเลย! งั้นลองชิมดูหน่อยไหมคะ?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 6,
+          "Speaker": "Mornye",
+          "PlotLineKey": "งั้นเหรอ...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Mornye",
+          "PlotLineKey": "แต่ถึงแม้จะไม่ใช่เวลาอาหาร ก็เสริมโภชนาการได้นะคะ",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Mornye",
+          "PlotLineKey": "\"สารเสริมโภชนาการไฮเปอร์คิวบ์\" นี้เป็นผลิตภัณฑ์ใหม่ที่พัฒนาโดยแผนกเกษตรกรรม พวกเขาเชิญลูกค้าประจำอย่างฉันมาให้คำแนะนำ เกี่ยวกับส่วนประกอบทางโภชนาการของผลิตภัณฑ์นี้น่ะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Mornye",
+          "PlotLineKey": "มันมีรสชาติหลากหลายแบบเลยนะ แถมยังเพิ่มพลังงานได้ดีด้วย นอกจากนี้ยังเพิ่มสารกระตุ้นการตื่นตัว ช่วยให้ทำงานได้อย่างมีประสิทธิภาพ โดยไม่รู้สึกง่วงเลยล่ะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Mornye",
+          "PlotLineKey": "มันมีชื่อรสว่า \"น้ำผึ้งสนธยาหมักสเกลเลแคนท์\" ฉันเปิดให้ดีไหมคะ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 75,
+              "PlotLineKey": "ไม่ต้องหรอก!",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 76,
+              "PlotLineKey": "ได้เลย",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Mornye",
+          "PlotLineKey": "เอ๋ ไม่ชอบรสนี้เหรอ...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Mornye",
+          "PlotLineKey": "ไม่เป็นไรค่ะ ถ้ามีรสอื่นที่อยากลอง บอกฉันได้เลยนะ ฉันจะพยายามปรุงรสนั้นออกมาให้เต็มที่",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "คุณดื่มสารเสริมโภชนาการซองนั้น ของเหลวสีอำพันประกายรุ้งได้ไหลเข้าสู่ปากคุณ",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "ความรู้สึกแรกราวกับถูกความหวานเคล้ากลิ่นควันรมไปทั่ว ตามด้วยกลิ่นคาวที่เข้มข้นของปลาดิบที่อบอวลอยู่ในปาก คุณเคี้ยวโดยสัญชาตญาณ แต่ของเหลวเย็นเหนียวหนืดนั้นไหลลงคอไปแล้ว เหลือเพียงกลิ่นน้ำมันอันเป็นเอกลักษณ์ของสเกลเลแคนท์ที่ติดอยู่บนเพดานปาก",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "...รสชาติดีทีเดียว",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Mornye",
+          "PlotLineKey": "รุ่นพี่คิดว่าเป็นยังไงบ้างคะ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "รสชาติแรกเหมือนน้ำผึ้งสนธยาหอมหวาน จากนั้นก็มีรสปลารมควัน และตบท้ายด้วยกลิ่นหอมของน้ำมันที่เป็นเอกลักษณ์ของสเกลเลแคนท์ ไอเดียดีมากเลย รสชาติดีทีเดียวนะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Mornye",
+          "PlotLineKey": "ดีจังเลย...!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Mornye",
+          "PlotLineKey": "ขอโทษนะ ฉันตื่นเต้นไปหน่อย... ฉันหมายถึงถ้ารุ่นพี่ชอบ พอทำเสร็จแล้ว ฉันจะเก็บไว้ให้หนึ่งลัง",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 20,
+          "Speaker": "Mornye",
+          "PlotLineKey": "ขอบคุณสำหรับคำแนะนำนะคะ พอได้เติมพลังงานแล้ว ความคิดของฉันก็แจ่มใสขึ้นมาเลย",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Mornye",
+          "PlotLineKey": "แถมตอนนี้... รู้สึกผ่อนคลายขึ้นเยอะเลย ถ้าเริ่มทำงานอีกครั้งด้วยความคิดที่แจ่มใสแบบนี้ คงทำงานได้ดีขึ้นเยอะเลยแหละ",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 77,
+              "PlotLineKey": "งั้นก็ดีแล้ว",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Mornye",
+          "PlotLineKey": "งั้นฉันกลับไปทำงานต่อก่อนนะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Mornye",
+          "PlotLineKey": "ถ้าอย่างนั้นแบบแปลนของ \"Sylph\" ก็คงมีความคืบหน้าขึ้นมาบ้าง...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 78,
+              "PlotLineKey": "\"Sylph\"?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 79,
+              "PlotLineKey": "เป็นโปรเจกต์แบบเดียวกับเฮลิออสใช่ไหม?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Mornye",
+          "PlotLineKey": "เกี่ยวกับเจ้าสิ่งนี้... รอให้มีความคืบหน้าที่ชัดเจนก่อน แล้วค่อยบอกคุณดีกว่า",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 25,
+          "Speaker": "Mornye",
+          "PlotLineKey": "แล้วเจอกันใหม่นะคะรุ่นพี่",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ตรวจสอบข้อความจาก Mornye"
+    }
+  ]
+}

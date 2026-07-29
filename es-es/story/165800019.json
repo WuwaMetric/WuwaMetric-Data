@@ -1,0 +1,349 @@
+{
+  "Id": 165800019,
+  "Name": "Terapia con gofres",
+  "Description": "Aprovechando la inmejorable ocasión de la Celebración del Nuevo Sol, Luuk Herssen ha preparado una nueva tanda de gofres. La invitación, tan esponjosa como un gofre y reconfortante como un latte, llega a tu terminal como un rayo de sol.<br>El día también acompaña; si tienes un momento, pásate por la enfermería para probar su última creación.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800019,
+  "ShowQuestList": [],
+  "QuestDesc": "Recuerda descansar de vez en cuando. Una buena merienda siempre sienta bien.",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 209
+      }
+    },
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 304
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Lee el mensaje de Luuk Herssen."
+    },
+    {
+      "Title": "Ve a la enfermería, encuentra a Luuk Herssen."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ya has llegado, {PlayerName}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "¿Estaba el campus lleno cuando viniste? Escuché que el Consejo Estudiantil montó un arco de globos enorme, pero que la cuerda se voló con el viento, y los chicos la persiguieron por medio campus. ¡Ah, la juventud...!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "La enfermería también ha estado ocupada estos últimos días. Ha habido un flujo constante de pacientes con desmayos, cortes y moretones. Probablemente me habría saltado el almuerzo si no hubiera hecho algo de comer esta mañana.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Aquí tienes, gofres recién hechos.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Modifiqué la receta para hacerla un poco más especial: algo menos de azúcar y un toque más de ralladura de limón y mantequilla. ¿Quieres probar uno?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Luuk Herssen coloca los gofres y una taza de café con leche frente a ti. Puedes ver las líneas doradas de la rejilla de los gofres brillando ligeramente. El azúcar en polvo se derrite lentamente con el calor a lo largo de los bordes crujientes, liberando un suave aroma a caramelo.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 730,
+              "PlotLineKey": "¡Saben genial!",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 731,
+              "PlotLineKey": "Creo que... hay margen de mejora.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "¿En serio? Me alegra saberlo. Parece que mi pequeño experimento funcionó.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Estaba bastante seguro del zumo de limón. Después de todo, los tonos dorados son lo mío. Puedes distinguir el equilibrio entre dulce y agrio de un vistazo.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "*Mmm*, tal vez pueda probar este enfoque con otros postres y platos. ¿Serías mi {Male=catador;Female=catadora} oficial?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 10,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Oh, ¿en serio?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Parece que la dieta baja en azúcar no es realmente para mí. Solo consideraré esto un experimento divertido.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "La próxima vez, probaré un enfoque diferente. Si no te importa ser mi {Male=catador;Female=catadora} otra vez, seguro que notarás una mejora real.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 732,
+              "PlotLineKey": "Pero...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 733,
+              "PlotLineKey": "¿No tienes aún trabajo que terminar?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Por supuesto. La Academia está patas arriba con todos los preparativos de la celebración. Tenía una fila de estudiantes esperando con golpes y moretones que llegaba hasta las escaleras...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Y luego hay quienes están perfectamente bien y solo vienen a charlar, a comer un dulce o a recibir un poco de ánimo. Así que aquí estoy, vendando a unos pacientes por un lado y animando suavemente a los demás a que vuelvan a clase.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Hasta NANA ha estado tan ocupada que sus reacciones se han ralentizado, así que tengo que recalibrar su sistema de vez en cuando. Ahora que lo pienso, si no hubiera sido doctor, podría haber sido un ingeniero aceptable.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Pero estar ocupado así hace las cosas interesantes, para variar.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "He estado ocupado antes; tanto que necesitabas reservar una cita solo para verme. Qué tiempos, cuando el trabajo y perseguir a los Fractsidus se apoderaba de cada hora de vigilia... Ya no es así, ¿sabes?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Después de todo, estoy en deuda contigo. Si no me hubieras traído a Lahai-Roi, podría seguir ahí, de pie, fuera de un quirófano esterilizado, bostezando ante informes fríos.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "¿A qué viene esa mirada? ¿Te preguntas si la vida en la Academia me ha conquistado?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 734,
+              "PlotLineKey": "Pareces encajar perfectamente.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Definitivamente. Oh, tengo que hablarte sobre un alumno que vino ayer. Juró que estaba poseído por un espíritu y que podía escuchar a alguien cantando toda la noche, a veces lejos y a veces cerca, pero no podía escapar del sonido...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 735,
+              "PlotLineKey": "¿Realmente hay fantasmas en la Academia?",
+              "PlayVoice": false,
+              "JumpToId": 23
+            },
+            {
+              "TextId": 736,
+              "PlotLineKey": "Eso no puede ser real.",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 23,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "¿Quién sabe? El chico dijo que ya había escuchado la canción antes, cerca de la torre de radio. Tenía tanto miedo que no se movió ni un pelo en toda la noche, y vino a mí a la mañana siguiente para pedirme un exorcismo. Lamentablemente, yo solo tengo pastillas, nada de talismanes.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 24,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Bueno, pues al final resultó que se había dejado la música puesta y se había mezclado con sus sueños.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ah, otra vez lo mismo. No te he asustado ni tan siquiera un poquito. Resultó que simplemente se había dejado la música puesta y se había entrelazado en sus sueños.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Muy bien, suficientes historias de fantasmas por hoy. ¿Te apetece algo de comer? ¿Un filete? ¿Bacalao a la plancha? ¿O tal vez un plato de Huanglong?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "¿Sabes qué? Me encantaría aprender más sobre la comida de Huanglong. Como pasaste bastante tiempo allí, debes estar bastante {Male=familiarizado;Female=familiarizada} con la gastronomía local.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 737,
+              "PlotLineKey": "Un poco.",
+              "PlayVoice": false,
+              "JumpToId": 28
+            },
+            {
+              "TextId": 738,
+              "PlotLineKey": "¡Vas a convertir la enfermería en un restaurante!",
+              "PlayVoice": false,
+              "JumpToId": 29
+            }
+          ]
+        },
+        {
+          "Id": 28,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Estupendo. ¿Te importaría darme algunos consejos? Estoy intentando diversificar mis habilidades culinarias. Después de todo, preferiría que la gente viniera por una buena comida antes que por un buen vendaje.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 30
+        },
+        {
+          "Id": 29,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Quizás no fuera tan mala idea. Preferiría que vinieran por una buena comida antes que por un buen vendaje.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 30
+        },
+        {
+          "Id": 30,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Sea como sea, seguiré mejorando estos gofres. Quiero que sean más dulces y crujientes, y con un chorrito de jarabe de arce y fruta cortadita por encima. Tengo la sensación de que eso los mejoraría. La próxima vez puedes...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 31,
+          "Speaker": "Estudiante voluntario",
+          "PlotLineKey": "¡Dr. Herssen! ¡Alguien acaba de desmayarse en la celebración!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 32,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Parece que tendremos que dejar así nuestra hora del té de hoy. Lo siento mucho, más que nada porque te invité yo.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 739,
+              "PlotLineKey": "Debes ocuparte de los alumnos primero.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 740,
+              "PlotLineKey": "Siempre hay una próxima vez.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 33,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "De acuerdo, hasta la próxima. En cuanto termine, te invitaré a una cena como es debido.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

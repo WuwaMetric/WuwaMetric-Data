@@ -2,7 +2,7 @@
   "ItemId": 60000185,
   "MonsterId": 390077021,
   "ParentMonsterId": 0,
-  "MonsterName": "นักรบหินผา",
+  "MonsterName": "Stonewall Bracer",
   "ElementType": [
     0
   ],
@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1QunJingMd00001/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_181_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_181_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_181_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_181_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_185_UI.T_IconMonsterHead732_185_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_181_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_181_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -57,14 +58,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 390077021,
-    "Name": "นักรบหินผา",
+    "Name": "Stonewall Bracer",
     "TypeDescrtption": "ทาเซ็ตดิสคอร์ด - สายพันธุ์ธรรมชาติ",
     "Intensity": "ระดับอีลีท",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [อัตราคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจกายภาพ]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. Rate] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายกายภาพ]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เปลี่ยนร่างเป็นนักรบหินผาแล้วพุ่งไปข้างหน้า ทำดาเมจกายภาพในแต่ละครั้ง กดสกิลค้างแล้วจะชาร์จนานขึ้น",
+    "Descrtption2": "เปลี่ยนร่างเป็น Stonewall Bracer แล้วพุ่งไปข้างหน้า สร้างความเสียหายกายภาพในแต่ละครั้ง กดสกิลค้างแล้วจะชาร์จนานขึ้น",
     "Scale": [
       0.75,
       0.75,
@@ -149,15 +150,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B4_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B4_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B4_UI.T_MstSkil_Z_B4_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20000101,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "70.4%",
+          "80.96%",
+          "91.52%",
+          "102.08%",
+          "112.64%"
+        ],
+        "Energy": [
+          1.76
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.704
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20000102,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "105.6%",
+          "121.44%",
+          "137.28%",
+          "153.12%",
+          "168.96%"
+        ],
+        "Energy": [
+          2.64
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.056
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementZero1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementZero1_UI.webp",
   "Element": {
     "Id": 0,
     "Name": "กายภาพ",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementZero1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementZero1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -177,8 +240,10 @@
         "FetterGroupName": "แสงเรืองรองฟื้นฟู",
         "AccessId": 202015,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 7,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cure.T_IconElementAttri128_Cure"
       },
       "Fetter": {
         "Id": 7,
@@ -218,8 +283,10 @@
         "FetterGroupName": "เมฆต้องแสงจันทร์",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 8,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cloud.T_IconElementAttri128_Cloud"
       },
       "Fetter": {
         "Id": 8,
@@ -234,7 +301,7 @@
         "EffectDescriptionParam": [
           "30%"
         ],
-        "EffectDefineDescription": "โซนาตาที่เลือนลางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์",
+        "EffectDefineDescription": "โซนาตาที่เลือนรางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์",
         "Priority": 8
       }
     }
@@ -248,6 +315,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "เมฆต้องแสงจันทร์": {
@@ -258,6 +329,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

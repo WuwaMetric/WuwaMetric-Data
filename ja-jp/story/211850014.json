@@ -1,0 +1,427 @@
+{
+  "Id": 211850014,
+  "Name": "ライトアレイ学科群の研究状況を確認する",
+  "Description": "ガードナーの研究成果がどこかへ消えてしまったようだ……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850014,
+  "ShowQuestList": [],
+  "QuestDesc": "ガードナーの研究成果がどこかへ消えてしまったようだ……",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 211850003,
+      "PreQuestName": "スペーストレック育成プロジェクト"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "ガードナーと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "ピーちゃんは植物好き……近くで草木が多い場所を探してみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ピーちゃんどこに行っちゃったんだ？どうしよう……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 241,
+              "PlotLineKey": "{Male=何があった？;Female=何があったの？}",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 242,
+              "PlotLineKey": "ピーちゃんって？",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ピーちゃんが見つからない……",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 3,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ピーちゃんは太陽の精霊で、俺たちの研究対象なんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "エネルギー貯蓄結晶育成学に新たな道を切り拓く存在……ライトアレイ学科群の未来そのものなんだ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 243,
+              "PlotLineKey": "{Male=なんでそんなに重要なんだ？;Female=なんでそんなに重要なの？}",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 244,
+              "PlotLineKey": "{Male=全然わからないんだが……;Female=何全然わからないんだけど……}",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 245,
+              "PlotLineKey": "{Male=わかりやすく説明してくれ……;Female=わかりやすく説明して……}",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "すまない、つい一人で喋りすぎてしまった……",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "すまない、つい一人で喋りすぎてしまった……",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "簡単に言うと、エネルギー貯蓄結晶で太陽の精霊に「充電」する技術を実現したんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "これまでは太陽の精霊はドライブに照らされてエネルギーを吸収し、極めて長いプロセスを経てやっと成熟状態に達する必要があったんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "でもドライブが届かないディマー・プレーンズでは、太陽の精霊はどうやってエネルギーを得るのか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "そこから俺たちは大胆な仮説を立てたの。ディマー・プレーンズにいる太陽の精霊は、別の方法でエネルギーを補えるんじゃないかって。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "その仮説をもとに、エネルギー貯蓄結晶の改造を始めた。途中19回も失敗したけど……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "最終的に、太陽の精霊にエネルギーをリロードできる結晶を一つ作り出せたんだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "完璧じゃないけどね……実験室でも今のところ効くのはピーちゃんだけで、ほかの太陽の精霊にはまったく効果がない……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "でも、これは間違いなく飛躍的な一歩だよ！ビヤートル・ウーズで成熟まで何年もかかっていた太陽の精霊が、ピーちゃんはたった2週間で済んだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "今日はエムに研究報告を出す日なんだ、でも……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 246,
+              "PlotLineKey": "でもピーちゃんがいなくなった……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 16,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ああ……ピーちゃん、一体どこに行っちゃったんだ。あの子がいなきゃ、俺たちの学科群の未来は真っ暗だよ……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 247,
+              "PlotLineKey": "{Male=何時いなくなったんだ？;Female=何時いなくなったの？}",
+              "PlayVoice": false,
+              "JumpToId": 19
+            },
+            {
+              "TextId": 248,
+              "PlotLineKey": "{Male=何か手がかりはないのか？;Female=何か手がかりはないの？}",
+              "PlayVoice": false,
+              "JumpToId": 17
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ピーちゃんは草むらみたいな場所が大好きで、植物のそばにいるのが一番落ち着くみたいだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "今、無事でいてくれたらいいんだけど……危ないところには行ってほしくないな……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ちょうど一時間前、俺が実験報告を書き終えたところでいなくなった……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ピーちゃんは草むらみたいな場所が大好きで、植物のそばにいるのが一番落ち着くみたい……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "今、無事でいてくれたらいいんだけど……危ないところには行ってほしくないな……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "植物が生い茂る場所を調べる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ピーちゃんを探している研究員",
+          "PlotLineKey": "ピーちゃん、どこにいるの、ピーちゃん！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（ピーちゃんは、ここにはいないみたいだ……ほかの場所を当たろう。）;Female=（ピーちゃんは、ここにはいないみたい……ほかの場所を当たろう。）}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "別の植物が生い茂る場所を調べる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=この光……植物の中に何か隠れているみたいだ。;Female=この光……植物の中に何か隠れているみたい。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "音骸顕現でイワグモに探らせてみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "音骸顕現・イワグモS4を使う"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ピーちゃん",
+          "PlotLineKey": "チュル？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=やっと見つけたぞ、ピーちゃん。;Female=やっと見つけたよ、ピーちゃん。}",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 306,
+              "PlotLineKey": "{Male=誰かさんがずっと探してるぞ。;Female=誰かさんがずっと探してるよ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 307,
+              "PlotLineKey": "{Male=早く戻るんだ。;Female=早く戻らないと。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "ピーちゃん",
+          "PlotLineKey": "チュチュ～",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ガードナーと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "もう、ピーちゃん！どこ行ってたんだ……ずっと探してたんだぞ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "ピーちゃん",
+          "PlotLineKey": "チュルル～",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 283,
+              "PlotLineKey": "{Male=俺もけっこう探した。;Female=私もけっこう探したよ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ピーちゃんを見つけてくれたんだね？本当にありがとう！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "ピーちゃんはきっとライトアレイ学科群の未来を変える、そんな予感がする！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "俺たちがエネルギー貯蓄結晶でピーちゃんに充電できたことは、いつか逆に、太陽の精霊がエネルギー貯蓄結晶に充電できるようになるかもしれない！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "これまではソーラーレンズみたいな大型設備でしか、ドライブを吸収してエネルギー貯蓄結晶に蓄えることはできなかった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "でも太陽の精霊が吸収したドライブも使えるなら、移動できる小型ソーラーレンズを無数に手に入れたのと同じことになるんだ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 284,
+              "PlotLineKey": "太陽の精霊を電池扱いするなんて……",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 285,
+              "PlotLineKey": "{Male=ちょっと可哀そうじゃないか……？;Female=ちょっと可哀想じゃない……？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "コホン、あくまで一つの方向性の話だよ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "さらに言えば、太陽の精霊がドライブをエネルギーに変換する原理を解明できれば、超小型のソーラーレンズだって作れるかもしれない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "そうなったら、ラハイロイは本当の意味でエネルギーの自由を手にするんだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "ガードナー",
+          "PlotLineKey": "こうした展望はもう全部、実験報告書に書き込んだよ。いつか実現する日が来るといいな。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "ItemId": 60001945,
   "MonsterId": 6000194,
   "ParentMonsterId": 0,
-  "MonsterName": "Stay tuned",
+  "MonsterName": "Résidu résonnant : Griffouronne",
   "ElementType": [
     5
   ],
@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/ElitePro/MP1YingSunMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Écho",
   "AttributesDescription": "Après l'équipement, vous obtenez les bonus des statistiques, des compétences actives et d'effets particuliers.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32060_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32060_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32060_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32060_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32060_UI.T_IconMonsterHead732_32060_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32060_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32060_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -62,15 +63,14 @@
     "SettleIds": [
       20013001,
       20013003,
-      20013005,
       20013006
     ],
     "BuffEffects": [],
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "Stay tuned",
-    "SimplyDescription": "Stay tuned",
+    "DescriptionEx": "Lance la Compétence d'Écho pour se transformer en Griffouronne. Il se lance en l'air et effectue jusqu'à 8 coups qui inflige 8.04% de Dégâts Aero et deux coups qui infligent 24.13% de Dégâts Aero. Puis, il descend et lance un coup qui inflige 155.55% de Dégâts Aero<br><br>Temps de recharge : 15 secondes",
+    "SimplyDescription": "Se transformer en Griffouronne et infliger des Dégâts Aero.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -78,7 +78,7 @@
         "ArrayString": [
           "4.47%",
           "13.41%",
-          "73.01%",
+          "86.42%",
           "15"
         ]
       },
@@ -86,7 +86,7 @@
         "ArrayString": [
           "5.36%",
           "16.09%",
-          "87.61%",
+          "103.70%",
           "15"
         ]
       },
@@ -94,7 +94,7 @@
         "ArrayString": [
           "6.25%",
           "18.77%",
-          "102.21%",
+          "120.98%",
           "15"
         ]
       },
@@ -102,7 +102,7 @@
         "ArrayString": [
           "7.15%",
           "21.45%",
-          "116.81%",
+          "138.27%",
           "15"
         ]
       },
@@ -110,20 +110,112 @@
         "ArrayString": [
           "8.04%",
           "24.13%",
-          "131.41%",
+          "155.55%",
           "15"
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.png",
-    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.T_MstSkil_34020_UI",
-    "SpecialViewIcon": ""
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32060_UI.webp",
+    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32060_UI.T_MstSkil_32060_UI",
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20013001,
+        "Type": "Compétence d'Écho",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "4.47%",
+          "5.36%",
+          "6.25%",
+          "7.15%",
+          "8.04%"
+        ],
+        "Energy": [
+          0
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.0447
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20013003,
+        "Type": "Compétence d'Écho",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "13.41%",
+          "16.09%",
+          "18.77%",
+          "21.45%",
+          "24.13%"
+        ],
+        "Energy": [
+          0.03
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.1341
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 20013006,
+        "Type": "Compétence d'Écho",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "86.42%",
+          "103.7%",
+          "120.98%",
+          "138.27%",
+          "155.55%"
+        ],
+        "Energy": [
+          1.25
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.8642
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Spectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -140,13 +232,13 @@
           }
         ],
         "FetterType": 0,
-        "FetterGroupName": "Stay tuned",
+        "FetterGroupName": "Étoile novatrice",
         "AccessId": 202030,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
         "SortId": 27,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA1.T_IconElementAttriFireA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA1.T_IconElementAttri128_FireA1"
       },
       "Fetter": null
     },
@@ -164,30 +256,44 @@
           }
         ],
         "FetterType": 0,
-        "FetterGroupName": "Stay tuned",
+        "FetterGroupName": "Mousse chromatique",
         "AccessId": 202030,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
         "SortId": 28,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA2.T_IconElementAttriFireA2",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA2.T_IconElementAttri128_FireA2"
       },
       "Fetter": null
     }
   ],
   "FetterDetails": {
-    "Stay tuned": {
+    "Étoile novatrice": {
       "EffectDescriptions": [
-        "Stay tuned",
-        "Stay tuned",
-        "Stay tuned",
-        "Stay tuned"
+        "Les Dégâts Fusion sont augmentés de 10%.",
+        "Quand le personnage applique l'Effet de l'explosion fusion ou la Rupture d'accord - Basculement à une cible, son Taux critique augmente de 20%, ses dégâts Fusion augmentent de 20% pendant 8 secondes."
       ],
       "DefineDescriptions": [
         "Une Sonata apparemment calme mais puissante appartient à une personne qui peut manipuler le tonnerre. Les tempêtes n'émettent pas d'avertissement, mais personne ne peut ignorer leur présage.",
-        "Une Sonata apparemment calme mais puissante appartient à une personne qui peut manipuler le tonnerre. Les tempêtes n'émettent pas d'avertissement, mais personne ne peut ignorer leur présage.",
+        "Une Sonata apparemment calme mais puissante appartient à une personne qui peut manipuler le tonnerre. Les tempêtes n'émettent pas d'avertissement, mais personne ne peut ignorer leur présage."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Mousse chromatique": {
+      "EffectDescriptions": [
+        "Les Dégâts Fusion sont augmentés de 10%.",
+        "Quand le personnage applique l' « Effet de l'explosion fusion » à l'ennemi, il obtient des bonus suivants : Les Dégâts Fusion sont augmentés de 10% pendant 15 secondes. Pendant cette durée, les Dégâts Fusion du prochain membre actif qui a lancé une Compétence d'Intro augmentent de 25% pendant 15 secondes après le lancement de la Compétence d'Outro."
+      ],
+      "DefineDescriptions": [
         "Une Sonata apparemment calme mais puissante appartient à une personne qui peut manipuler le tonnerre. Les tempêtes n'émettent pas d'avertissement, mais personne ne peut ignorer leur présage.",
         "Une Sonata apparemment calme mais puissante appartient à une personne qui peut manipuler le tonnerre. Les tempêtes n'émettent pas d'avertissement, mais personne ne peut ignorer leur présage."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

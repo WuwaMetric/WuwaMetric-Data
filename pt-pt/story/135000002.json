@@ -1,0 +1,927 @@
+{
+  "Id": 135000002,
+  "Name": "Investigue o roubo dos suprimentos do acampamento",
+  "Description": "Descobrir o paradeiro dos suprimentos do acampamento",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 135000002,
+  "ShowQuestList": [],
+  "QuestDesc": "Descobrir o paradeiro dos suprimentos do acampamento",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100005,
+      "PreQuestName": "A Estrela Sombria"
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Rover? Que surpresa agradável. Ouvi muito sobre você!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Sou Beigu, capitão do acampamento. Atualmente estou envolvido numa investigação sobre um caso de roubo.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 121,
+              "PlotLineKey": "Precisa da minha ajuda?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Beigu",
+          "PlotLineKey": "A Logística Lollo regularmente entrega suprimentos para o acampamento, que cobrem todas as nossas necessidades. Quando descarregaram os suprimentos, as quantidades corresponderam perfeitamente ao nosso pedido.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Beigu",
+          "PlotLineKey": "No entanto, durante a verificação noturna do inventário, um membro da equipe responsável pela contagem notou que faltava uma caixa, embora não fosse algo importante.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 122,
+              "PlotLineKey": "Bem, ainda precisamos descobrir aonde ela foi parar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Tem razão. Está cheio dos pratos favoritos de todos da cidade natal.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Para tratar os soldados aqui, secretamente pedi a Panhua para preparar um lote de pratos pré-prontos…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 123,
+              "PlotLineKey": "Ei, pare!",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 124,
+              "PlotLineKey": "Você está me deixando com fome.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Desculpe. Faz tempo desde a última vez que visitei Jinzhou. Sinto muita falta dos pratos da cidade natal.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Enfim, espero que você possa manter nossa conversa entre nós. Infelizmente, não posso investigar por mim mesmo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Para os soldados aqui, a confiança é muitas vezes é mais valiosa a vida. Ela é construída através de experiências e superação de desafios compartilhados. Não quero que este incidente plante a menor semente de dúvida sequer.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 125,
+              "PlotLineKey": "Então quer que eu descubra a verdade para você?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 126,
+              "PlotLineKey": "Vamos falar sobre o pagamento.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Como gratidão, vou lhe oferecer um banquete no Restaurante da Panhua.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 127,
+              "PlotLineKey": "Combinado!",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Sem mais delongas, você pode começar no posto de guarda. Investigue os registros de entrada e saída de ontem à tarde até agora.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Pergunte detalhes ao soldado na torre de vigia"
+    },
+    {
+      "Title": "Procure por pistas"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Duying",
+          "PlotLineKey": "Oi, Rover! Que posso fazer por você?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 135,
+              "PlotLineKey": "(Expresse a sua intenção)",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Duying",
+          "PlotLineKey": "Ah, quer verificar os registros de entrada e saída, hein?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Duying",
+          "PlotLineKey": "Embora eu tenha começado neste posto hoje de manhã, posso verificar o registro de serviço para você. Ele lista toda a entrada e saída de pessoal. Só um momento.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "",
+          "PlotLineKey": "…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Duying",
+          "PlotLineKey": "Além do pessoal de entrega da Logística Lollo, não há outros registros de entrada e saída.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 136,
+              "PlotLineKey": "Por que você me ajudou?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 137,
+              "PlotLineKey": "Não quer saber por que há uma investigação em andamento?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Duying",
+          "PlotLineKey": "O General Jiyan pediu a todos os membros dos Patrulheiros da Meia-noite para ajudá-lo como fosse possível.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Duying",
+          "PlotLineKey": "Então, seja qual for o seu motivo, estou feliz por poder ajudar.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 138,
+              "PlotLineKey": "Obrigad{Male=o;Female=a}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 139,
+              "PlotLineKey": "Você é uma pessoa honesta.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Procure por pistas"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Wujing",
+          "PlotLineKey": "Quem diabos fez isso?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 164,
+              "PlotLineKey": "O que aconteceu?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Wujing",
+          "PlotLineKey": "Alguém derramou a comida pelo caminho. As Gaivotas-de-crista-cinza sentiram o cheiro e vieram em bando — não consigo afastá-las!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Wujing",
+          "PlotLineKey": "Foi um grande esforço limpar tudo aqui. Olhe o que esses pássaros fizeram comigo!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 165,
+              "PlotLineKey": "Você está no comando aqui?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Wujing",
+          "PlotLineKey": "Bem, neste caso, você deve procurar a Mingyi. Ela é a responsável pela área de armazenagem no acampamento.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Wujing",
+          "PlotLineKey": "Normalmente, a Mingyi cuida de verificar o inventário e estocar suprimentos, enquanto Tianlang e Wuheng cuidam de carregar e descarregar suprimentos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Wujing",
+          "PlotLineKey": "Ah, você me lembrou. Vou precisar perguntar a Mingyi. Vou descobrir quem fez isso!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Patrulheiro da Meia-Noite",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 0,
+          "Speaker": "Patrulheiro da Meia-Noite",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Patrulheiro da Meia-Noite",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "",
+          "PlotLineKey": "Passos pesados e pouco espaçados, como se estivessem carregando algo pesado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "",
+          "PlotLineKey": "As pegadas nos calcanhares mostram inúmeras rachaduras, sinalizando desgaste significativo na parte de trás dos sapatos — a pessoa caminhava inclinada para trás.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Procure por pistas"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 183,
+              "PlotLineKey": "Há algo que quero lhe perguntar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Tianlang",
+          "PlotLineKey": "Desculpe, mas ainda estou contando os uniformes de campo recém-chegados.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 184,
+              "PlotLineKey": "Eles vieram com os suprimentos de ontem?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Tianlang",
+          "PlotLineKey": "Sim. Substituímos regularmente os uniformes de campo dos soldados. Há algum tempo, coletamos pedidos de uniformes novos e algumas justificativas dos pedidos eram até… engraçadas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Tianlang",
+          "PlotLineKey": "Havia motivos como calças rasgadas pelas presas de um Javali-Sabrino ou um chapéu roubado pelos Mico-Chefes na Floresta Obscura…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Tianlang",
+          "PlotLineKey": "Coloquei todos esses formulários de inscrição na mesa no canto. Se tiver interesse, pode dar uma olhada lá.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 185,
+              "PlotLineKey": "O que aconteceu durante o abastecimento?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Tianlang",
+          "PlotLineKey": "Mingyi saiu para fazer outra coisa por um tempo e, nesse período, ajudei a contar o inventário.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Tianlang",
+          "PlotLineKey": "Outra membra da equipe, Wuheng, ficou responsável por carregar e descarregar os suprimentos fora do armazém sozinha. Não notei nada incomum no depósito.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 186,
+              "PlotLineKey": "Talvez os formulários de inscrição possam ser um ponto de partida.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Procure por pistas"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 199,
+              "PlotLineKey": "…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Patrulheiro da Meia-Noite Jovem",
+          "PlotLineKey": "O que… o que posso fazer por você?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 200,
+              "PlotLineKey": "As manchas de óleo nas suas roupas…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Patrulheiro da Meia-Noite Jovem",
+          "PlotLineKey": "Argh, voltei para Jinzhou não faz muito tempo. Caiu um pouco por acidente enquanto eu comia no Restaurante da Panhua.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 201,
+              "PlotLineKey": "Não há necessidade de perguntar mais.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Procure por pistas"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Mingyi",
+          "PlotLineKey": "Rover? O capitão Beiwang enviou você?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Mingyi",
+          "PlotLineKey": "Relatei os suprimentos desaparecidos. Me afastei por um momento durante a estocagem e… aconteceu.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 173,
+              "PlotLineKey": "Você se afastou por um momento?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 174,
+              "PlotLineKey": "Aonde você foi?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Mingyi",
+          "PlotLineKey": "Quando me afastei, pedi a Tianlang para me substituir.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Mingyi",
+          "PlotLineKey": "Tianlang e Duying podem ambos confirmar por mim! Tenho um álibi!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 175,
+              "PlotLineKey": "Por que o Duying estava envolvido?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Mingyi",
+          "PlotLineKey": "Havia um pacote para o Duying nos suprimentos, então… então simplesmente acabei levando para ele.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Mingyi",
+          "PlotLineKey": "Eu não tinha outras intenções suspeitas! Prometo!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 176,
+              "PlotLineKey": "Ah, a juventude.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "",
+          "PlotLineKey": "Vou procurar Tianlang em seguida.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Procure por pistas"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "",
+          "PlotLineKey": "A caixa de suprimentos da Logística Lollo. Quando se a abre, espalha-se uma fragrância pungente, mas a caixa infelizmente está vazia.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "",
+          "PlotLineKey": "No fundo da caixa, resta um leve brilho de óleo. O aroma delicioso… é inconfundível: é o Frango Escalfado do Restaurante da Panhua.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "",
+          "PlotLineKey": "Quanto mais você inala, maior a sua fome. Provavelmente o melhor é deixar o local rapidamente. Talvez uma conversa com os Patrulheiros da Meia-noite esclareça quaisquer observações que tenham feito.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Líder do Acampamento",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 0,
+          "Speaker": "Líder do Acampamento",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Líder do Acampamento",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Relate o que você encontrou para Beigu"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Ninguém entrou nem saiu do acampamento.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Talvez eu deva me preparar para o pior. Se for esse o caso, o ladrão só pode ser alguém de dentro do acampamento.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Enquanto você estava verificando os registros de entrada e saída, aproveitei para analisar a filmagem de vigilância no momento da carga e descarga dos suprimentos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Mingyi, Tianlang e Wuheng estiveram presentes durante todo o processo de carga, descarga e armazenagem de suprimentos. Você pode começar com eles para ver se consegue descobrir alguma pista útil.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Ah, a propósito, a área de descarga é um ponto cego na vigilância. Rover, você pode descobrir algumas pistas escondidas lá. Conto com você!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "",
+          "PlotLineKey": "Candidato: Duying<br>Pedido: substituição da peça superior<br>Motivo: ao resgatar um pesquisador sequestrado pelos Exilados, a peça superior ficou perfurada por balas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "",
+          "PlotLineKey": "Candidata: Kelin<br>Pedido: substituição do chapéu<br>Motivo: ofendeu acidentalmente as Gaivotas-de-crista-cinza e, portanto, foi premiada com chuvas de excrementos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "",
+          "PlotLineKey": "Parece que Wujing também vai enfrentar alguns desafios…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "",
+          "PlotLineKey": "Candidata: Wuheng<br>Pedido: substituição das botas<br>Motivo: o transporte de cargas pesadas desgastou seriamente os calcanhares, causando quedas frequentes.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "",
+          "PlotLineKey": "A descrição parece alinhar-se com as características da pegada perto da caixa de suprimentos. Só para ter certeza, vá e confirme com a pessoa envolvida.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Pergunte detalhes ao soldado na torre de vigia"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Relate o que você encontrou para Beigu"
+    },
+    {
+      "Title": "Procure por pistas"
+    },
+    {
+      "Title": "Deduza o que aconteceu no incidente junto com Beigu."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 206,
+              "PlotLineKey": "(Conte a Beigu sua dedução)",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Bem, também tenho uma especulação preliminar. Rover, quem você acha que levou os suprimentos?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 207,
+              "PlotLineKey": "Mingyi",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 208,
+              "PlotLineKey": "Tianlang",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 209,
+              "PlotLineKey": "Wuheng",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Beigu",
+          "PlotLineKey": "É um pouco diferente do que eu esperava. Talvez seja outra pessoa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Beigu",
+          "PlotLineKey": "É um pouco diferente do que eu esperava. Talvez seja outra pessoa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Parece que concordamos. Vamos falar com a Wuheng.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Identifique o Suspeito"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Beigu",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 0,
+          "Speaker": "Beigu",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Patrulheiro da Meia-Noite Jovem",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Patrulheiro da Meia-Noite Jovem",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Patrulheiro da Meia-Noite Jovem",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Patrulheiro da Meia-Noite Jovem",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Patrulheiro da Meia-Noite Jovem",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 212,
+              "PlotLineKey": "",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Beigu",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Recupere os suprimentos perdidos"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 0,
+          "Speaker": "",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Devolva os suprimentos para Beigu"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Rover, obrigado pela sua ajuda.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 219,
+              "PlotLineKey": "Sobre a Wuheng…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Ela deixou sua cidade natal ainda jovem e ficou lotada no acampamento por anos. Ninguém nunca a ensinou a lidar com erros, por isso ela os enfrentou de maneira tão direta.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Como soldado, ela deixou seu posto sem permissão, tentando resolver um problema que estava além de sua capacidade. Ela deveria ter confiado mais em seus colegas. Ainda há muito para ela aprender.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Quanto à comida derramada, vou deixar a Wuheng compensar isso cozinhando para nós.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Beigu",
+          "PlotLineKey": "Rover, quando eu voltar para Jinzhou, vamos nos reencontrar no Restaurante da Panhua!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Use o painel de controle para baixar o nível da água"
+    }
+  ]
+}

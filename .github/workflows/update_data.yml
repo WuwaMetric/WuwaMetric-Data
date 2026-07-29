@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: auto-data-update
+  cancel-in-progress: false
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -19,13 +24,15 @@ jobs:
         uses: astral-sh/setup-uv@v7
         with:
           enable-cache: true
-          cache-dependency-glob: "wuthering_spider.py"
+          cache-dependency-glob: "uv.lock"
 
       - name: Install dependencies
         run: uv sync
 
       - name: Run Spider
-        run: uv run wuthering_spider.py --out .
+        run: >-
+          uv run wuthering_spider.py --out . --no-progress
+          --concurrency 40 --language-concurrency 4
 
       - name: Commit and Push
         run: |

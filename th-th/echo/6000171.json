@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1AWukakaMd00601/CommonAnim/Stand2_yingzi.Stand2_yingzi",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31075_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31075_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31075_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31075_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_31075_UI.T_IconMonsterHead732_31075_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_31075_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_31075_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -123,15 +124,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_095_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_095_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_095_UI.T_Mstskil_095_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20000701,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "42.8%",
+          "49.22%",
+          "55.64%",
+          "62.06%",
+          "68.48%"
+        ],
+        "Energy": [
+          1.07
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.428
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20000702,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "64.2%",
+          "73.83%",
+          "83.46%",
+          "93.09%",
+          "102.72%"
+        ],
+        "Energy": [
+          1.6
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.642
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "สเปกโตร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -147,8 +210,10 @@
         "FetterGroupName": "ด้ายชะตาที่ขาดสะบั้น",
         "AccessId": 202027,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 23,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriQianXiao.T_IconElementAttriQianXiao"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriQianXiao.T_IconElementAttriQianXiao",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_QianXiao.T_IconElementAttri128_QianXiao"
       },
       "Fetter": null
     }
@@ -156,10 +221,13 @@
   "FetterDetails": {
     "ด้ายชะตาที่ขาดสะบั้น": {
       "EffectDescriptions": [
-        "เมื่อเรโซเนเตอร์มอบ [เอฟเฟกต์ฮาวอคทำลายล้าง] ให้กับศัตรู ATK ของคนจะเพิ่มขึ้น 20% และโบนัสความเสียหายการปลดปล่อยเรโซแนนซ์จะเพิ่มขึ้น 30% เป็นเวลา 5 วินาที"
+        "เมื่อเรโซเนเตอร์มอบ [เอฟเฟกต์ฮาวอคทำลายล้าง] ให้กับศัตรู ATK ของตนจะเพิ่มขึ้น 20% และโบนัสความเสียหายการปลดปล่อยเรโซแนนซ์จะเพิ่มขึ้น 30% เป็นเวลา 5 วินาที"
       ],
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        3
       ]
     }
   }

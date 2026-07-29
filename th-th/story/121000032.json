@@ -1,13 +1,13 @@
 {
   "Id": 121000032,
   "Name": "ใต้ต้นไทรแสงจันทร์",
-  "Description": "คุณได้เรียนรู้เรื่องราวของอสูรกรุ๊งกริ๊งจากหลิงหยาง ว่ากันว่าพวกมันเคยอาศัยอยู่บริเวณใกล้เคียงกับต้นไทรสีม่วงในป่าสลัว ลองไปดูกันไหม",
+  "Description": "คุณได้เรียนรู้เรื่องราวของอสูรกรุ๊งกริ๊งจาก Lingyang ว่ากันว่าพวกมันเคยอาศัยอยู่บริเวณใกล้เคียงกับต้นไทรสีม่วงในป่าสลัว ลองไปดูกันไหม",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 121000032,
   "ShowQuestList": [],
-  "QuestDesc": "คุณได้เรียนรู้เรื่องราวของอสูรกรุ๊งกริ๊งจากหลิงหยาง ว่ากันว่าพวกมันเคยอาศัยอยู่บริเวณใกล้เคียงกับต้นไทรสีม่วงในป่าสลัว ลองไปดูกันไหม",
+  "QuestDesc": "คุณได้เรียนรู้เรื่องราวของอสูรกรุ๊งกริ๊งจาก Lingyang ว่ากันว่าพวกมันเคยอาศัยอยู่บริเวณใกล้เคียงกับต้นไทรสีม่วงในป่าสลัว ลองไปดูกันไหม",
   "Conditions": [
     {
       "Type": "PreQuest",
@@ -22,28 +22,333 @@
   ],
   "Chapters": [
     {
+      "Title": "ไปที่ต้นไทรสีม่วง"
+    },
+    {
       "Dialogues": [
         {
           "Id": 0,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "ไง {PlayerName} ไม่เจอกันนานเลยนะ! จำฉันได้ไหม",
+          "Speaker": "NPC 1",
+          "PlotLineKey": "คงตัวใหญ่น่าดูเนอะ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 1,
+          "Speaker": "NPC 2",
+          "PlotLineKey": "ใช่ เขี้ยวยาว กรงเล็บแหลม และร่องรอยของพลังเรโซแนนซ์...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "NPC 3",
+          "PlotLineKey": "นี่เป็นการค้นพบครั้งสำคัญ พอให้เขียนรายงานได้อีกหลายฉบับเลย",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "NPC 4",
+          "PlotLineKey": "มาเก็บตัวอย่างและตรวจสอบบริเวณนี้อย่างละเอียดกันเถอะ",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "NPC 5",
+          "PlotLineKey": "ระวังด้วยล่ะ! อย่าให้แหล่งเก็บหลักฐานเสียหาย",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "สำรวจรอบต้นไทรสีม่วง"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 0,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "โธ่เอ๊ย ฉันทิ้งของสำคัญแบบนั้นไว้ได้ไงนะ...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4027,
+              "PlotLineKey": "ฉันกังวลว่ากลองเจ็ดดาราจะดังเกินไป...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 1,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "อ้าว {PlayerName}?! ทะ...ทำไมคุณมาอยู่ที่นี่ล่ะ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4028,
+              "PlotLineKey": "ไม่รู้สิ ฉันเดินเรื่อยเปื่อยมาถึงนี่",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "จะ...จริงเหรอ ฉันก็เหมือนกัน! บังเอิญจัง ฮ่าฮ่าฮ่า...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "รู้รึยัง? ทีมของ Bei Shi เพิ่งเจอร่องรอยที่อสูรกรุ๊งกริ๊งทิ้งไว้ น่าแปลกใจเนอะ!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ว่าแต่คุณรู้เรื่องนั้นจากไหนน่ะ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4029,
+              "PlotLineKey": "จาก คอลเลกชันคำอวยพร ที่เราเจอในโพรงไม้",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "จริงเหรอ? แปลกแฮะ! คงมีใครวางลืมไว้ในนั้นแหละ!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "แบบว่า... อสูรกรุ๊งกริ๊งเรียนคำอวยพรเนี่ยนะ? ใครจะไปคิด...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4030,
+              "PlotLineKey": "นั่นสิ มันจะเรียนไปเพื่ออะไร?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 4031,
+              "PlotLineKey": "Lingyang รู้เหตุผลมั้ย?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ฉันเหรอ? ไม่รู้เลย...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "มันอาจจะอยากให้ผู้คนมีความสุข อยากเข้าพวก...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ใครๆ ก็ชอบคำอวยพรนี่ จริงมั้ย? ฮ่าฮ่าฮ่า...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4032,
+              "PlotLineKey": "เรื่องโคมจันทรา...",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 4114,
+              "PlotLineKey": "เรื่องสปอร์พิษ...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 16,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "มีอยู่วันหนึ่ง จู่ๆ สปอร์ประหลาดก็ปรากฏในป่าสลัว หลังเกิดอาดูรการณ์",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "มันเปลี่ยนผืนป่าที่เคยสงบสุขให้กลายเป็นแดนมรณะ สิ่งมีชีวิตที่อาศัยอยู่ในป่าต้องทิ้งบ้านของพวกมันไป",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ฉันพยายามชำระล้างป่า แต่ตัวคนเดียวทำไม่สำเร็จ...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4115,
+              "PlotLineKey": "เรื่องนั้นฉันจัดการแล้ว",
+              "PlayVoice": false,
+              "JumpToId": 19
+            },
+            {
+              "TextId": 4116,
+              "PlotLineKey": "ได้ยินว่าตอนนี้ป่าปลอดมลทินแล้วนะ",
+              "PlayVoice": false,
+              "JumpToId": 21
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "จริงเหรอ?! {PlayerName} คุณทำได้ยังไง ไม่อยากเชื่อ... คุณทำเรื่องที่ฉันได้แต่ฝันไปวันๆ จนสำเร็จ... สุดยอดไปเลย!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ขอบคุณนะ {PlayerName}! ฉันกับผืนป่าจะไม่ลืมบุญคุณนี้เลย!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4118,
+              "PlotLineKey": "",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 21,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ใช่แล้ว! สงสัยจังว่าใครชำระล้างป่า... ต้องเป็นคนที่น่าทึ่งมากแน่ๆ...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 22,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ถ้ามีโอกาส ฉันต้องขอบคุณเขาด้วยตัวเอง ฉันกับผืนป่าจะไม่ลืมบุญคุณนี้เลย",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4119,
+              "PlotLineKey": "",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ถ้าอสูรกรุ๊งกริ๊งเคยอาศัยอยู่ที่นี่จริง... มันอาจจะแขวนโคมจันทราไว้ตรงนี้ก็ได้?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ไม่แน่ว่าพออยู่ในที่มืดนานเข้า แม้แต่อสูรกรุ๊งกริ๊งก็คงต้องการแสงสว่างบ้าง...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ต่อให้เป็นแค่แสงจันทร์จำลอง... ก็คงช่วยคลายเหงาให้มันได้",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 4056,
+              "PlotLineKey": "ตอนนี้มันไม่เดียวดายแล้วสิ",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ใช่แล้วละ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Lingyang",
+          "PlotLineKey": "ฉันมั่นใจว่ามันจะไม่รู้สึกเดียวดาย... ไม่อีกต่อไป",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "คุยกับ Beishi"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 0,
+          "Speaker": "NPC 1",
+          "PlotLineKey": "นี่มันเรื่องอะไรกัน...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 1,
+          "Speaker": "NPC 1",
+          "PlotLineKey": "ชวนงงจริงๆ...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 0,
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "ไง {PlayerName} ไม่เจอกันนานเลยนะ! จำฉันได้มั้ย?",
           "PlayVoice": true,
           "Options": [
             {
               "TextId": 4048,
-              "PlotLineKey": "ชอบสิ ฉันเป็นทาสแมว",
+              "PlotLineKey": "จำได้สิ",
               "PlayVoice": false,
               "JumpToId": 1
             },
             {
               "TextId": 4049,
-              "PlotLineKey": "ไม่มี",
+              "PlotLineKey": "จำไม่ได้",
               "PlayVoice": false,
               "JumpToId": 2
             },
             {
               "TextId": 4050,
-              "PlotLineKey": "คุณนี่เอง! เฉียวมู่!",
+              "PlotLineKey": "เธอนี่เอง! Qiaomu!",
               "PlayVoice": false,
               "JumpToId": 3
             }
@@ -51,8 +356,8 @@
         },
         {
           "Id": 1,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "ฉันกับพี่ชายซึ้งใจมากที่คุณกับหลิงหยางช่วยเหลือ ขอขอบคุณอีกครั้งนะ!",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "ฉันกับพี่ชายซึ้งใจมากที่คุณกับ Lingyang ช่วยเหลือ ขอบคุณอีกครั้งนะ!",
           "PlayVoice": true,
           "Options": [
             {
@@ -65,8 +370,8 @@
         },
         {
           "Id": 2,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "ฉันเอง เป้ยซือ! ฉันกับพี่ชายซึ้งใจมากที่คุณกับหลิงหยางช่วยเหลือ ขอขอบคุณอีกครั้งนะ",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "ฉันเอง Bei Shi ไง! ฉันกับพี่ชายซึ้งใจมากที่คุณกับ Lingyang ช่วยเหลือ ขอบคุณอีกครั้งนะ!",
           "PlayVoice": true,
           "Options": [
             {
@@ -79,13 +384,13 @@
         },
         {
           "Id": 3,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "นั่นใครน่ะ... นี่ฉันเอง เป้ยซือ! ฉันกับพี่ชายซึ้งใจมากที่คุณและหลิงหยางช่วยเหลือ ขอขอบคุณอีกครั้งนะ!",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "นั่นใครน่ะ... นี่ฉันเอง Beishi! ฉันกับพี่ชายซึ้งใจมากที่คุณและหลิงหยางช่วยเหลือ ขอขอบคุณอีกครั้งนะ!",
           "PlayVoice": true,
           "Options": [
             {
               "TextId": 4051,
-              "PlotLineKey": "คุณมาทำอะไรตรงนี้",
+              "PlotLineKey": "มาทำอะไรที่นี่เหรอ?",
               "PlayVoice": false,
               "JumpToId": null
             }
@@ -93,89 +398,92 @@
         },
         {
           "Id": 4,
-          "Speaker": "เป้ยซือ",
+          "Speaker": "Bei Shi",
           "PlotLineKey": "พวกเราในสมาคมผู้บุกเบิกกำลังวางแผนตรวจสอบเรื่องลี้ลับของอสูรกรุ๊งกริ๊งอย่างละเอียด",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 5,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "ช่วงนี้้ฉันได้อ่านตำราโบราณเกี่ยวกับหัวข้อนี้เยอะเลย",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "ช่วงนี้ฉันได้อ่านตำราโบราณเกี่ยวกับหัวข้อนี้เยอะเลย",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 6,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "ตำราเล่าว่าอสูรกรุ๊งกริ๊งเคยอาศัยอยู่ใกล้ต้นไทรสีม่วง ฉันเลยเสนอให้มาตรวจสอบที่นี่",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "ตำราบอกว่าอสูรกรุ๊งกริ๊งเคยอาศัยอยู่ใกล้ต้นไทรม่วง ฉันเลยเสนอให้มาตรวจสอบที่นี่",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 14,
-          "Speaker": "เป้ยซือ",
+          "Speaker": "Bei Shi",
           "PlotLineKey": "แต่แผนของเราต้องชะงัก เพราะแถวนี้มีสปอร์อันตราย",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 7,
-          "Speaker": "เป้ยซือ",
+          "Speaker": "Bei Shi",
           "PlotLineKey": "จนเมื่อไม่นานนี้ ทางสถาบันแจ้งว่าสปอร์หมดไปแล้ว พวกเราเลยรีบมาทันทีที่พวกเขาแจ้งว่าปลอดภัย!",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 15,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "รู้ไหม เราเจอร่องรอยของสิ่งมีชีวิตขนาดใหญ่ที่อาศัยอยู่ที่นี่จริง ๆ!",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "แล้วรู้อะไรมั้ย? เราเจอร่องรอยของสิ่งมีชีวิตขนาดใหญ่อาศัยอยู่ที่นี่จริงๆ!",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 8,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "นักวิจัยในทีมเราวิเคราะห์คร่าว ๆ และสรุปเบื้องต้นว่ามันต้องเป็นอสูรกรุ๊งกริ๊งแน่นอน",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "นักวิจัยในทีมเราวิเคราะห์คร่าวๆ และสรุปเบื้องต้นว่ามันเป็นอสูรกรุ๊งกริ๊งแน่นอน",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 9,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "ส่วนโคมจันทราบนต้นไม้... อสูรกรุ๊งกริ๊งไม่ก็ครอบครัวของมัน ต้องเอาไปแขวนไว้บนนั้นแน่ ๆ... พวกมันทำแบบนั้นทำไมกันนะ",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "ส่วนโคมจันทราบนต้นไม้... อสูรกรุ๊งกริ๊งไม่ก็ครอบครัวของมัน ต้องเอาไปแขวนไว้บนนั้นแน่ๆ... พวกมันทำแบบนั้นทำไมกันนะ?",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 10,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "และนี่... <span class=\"italic\">คอลเลกชันคำอวยพร</span>?!",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "และนี่... คอลเลกชันคำอวยพร?!",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 11,
-          "Speaker": "เป้ยซือ",
+          "Speaker": "Bei Shi",
           "PlotLineKey": "แปลกจัง!",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 12,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "อสูรกรุ๊งกริ๊งพูดได้อย่างนั้นเหรอ",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "อสูรกรุ๊งกริ๊งรู้ภาษามนุษย์แล้วเหรอ?",
           "PlayVoice": true,
           "Options": []
         },
         {
           "Id": 13,
-          "Speaker": "เป้ยซือ",
-          "PlotLineKey": "มีคำมากมาย ทำไมถึงเลือกเรียนคำอวยพรล่ะ...",
+          "Speaker": "Bei Shi",
+          "PlotLineKey": "แต่ทำไมมันถึงเลือกเรียนคำอวยพรโดยเฉพาะล่ะ...?",
           "PlayVoice": true,
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "คุยกับ Lingyang"
     }
   ]
 }

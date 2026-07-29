@@ -1,0 +1,401 @@
+{
+  "Id": 115750000,
+  "Name": "Resquebraja el espejo gélido",
+  "Description": "Te topas con un curioso robot con un punto de vista de lo más original sobre la verdad de este mundo...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 115750000,
+  "ShowQuestList": [],
+  "QuestDesc": "Te topas con un curioso robot con un punto de vista de lo más original sobre la verdad de este mundo...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 690000001,
+        "ChildQuestId": 40
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "¡Eh! … No pareces {Male=uno;Female=una} de esos <ano=NPC>seres virtuales</ano>. Tú eres <ano=humano>{Male=un jugador;Female=una jugadora}</ano>, ¿no?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "¡Entonces, ayúdame! ¡Salgamos de este infierno!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "… Vamos, ¿por qué dudas? ¡Es por tu propio bien!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "¡Si la Agente se entera, borrará tus datos también!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 351,
+              "PlotLineKey": "… Espera. Esto es extraño.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 352,
+              "PlotLineKey": "Pareces un robot.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "De acuerdo… Está claro que no sabes lo que ocurrió. Te lo explicaré todo.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Da igual cómo acabé en este amasijo de chatarra oxidada… En fin, te lo explicaré desde el principio, visto que no lo sabes.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Puede que te cueste creerlo, pero el «Solaris» que conoces tan bien es solo un mundo que creé por mi propia cuenta. ¡Lo juro! ¡Por el nombre de... K. F.!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Lo siento, no puedo decirte mi nombre completo. Si lo hiciera, la Agente me encontraría. Pero créeme: yo soy el creador de este juego.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 353,
+              "PlotLineKey": "¿Quién es esa tal «Agente»?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Es una asistente que diseñé para ayudarme a dirigir este mundo y a los <ano=NPC>seres virtuales</ano> que lo habitan.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Mi idea era que los seres virtuales de este mundo, o sea, los «humanos», construyeran el entorno del juego de forma autónoma mientras se encargaban de algunas tareas de mantenimiento.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Así, mis empleados podrían olvidarse de ese trabajo tan pesado y dedicar más tiempo a pensar en nuevas ideas y tecnologías.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Pero todo salió mal. La Agente se volvió loca, me encerró aquí sin permisos de administrador y ¡hasta borró los datos de algunos jugadores!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Ahora casi todos los jugadores han perdido su identidad. Tú eres la única persona que he encontrado que sigue teniendo permisos de juego, aunque, al parecer, no recuerdes nada.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Tienes que ayudarme… ¡Sácame de aquí y devuélveme al mundo real! Solo así podré detener a la Agente.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 354,
+              "PlotLineKey": "Vale… ¿Cómo puedo ayudarte?",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 355,
+              "PlotLineKey": "Parece que se te ha ido la pinza.",
+              "PlayVoice": false,
+              "JumpToId": 16
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Tengo un plan. Es una locura, pero estoy seguro de que te va a encantar.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 16,
+          "Speaker": "K.F.",
+          "PlotLineKey": "¿Quién, yo? … Da igual. Cree lo que quieras. Pero, por favor, ayúdame. Tengo un plan.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 17,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Hay un fallo, una fuga de memoria, en algún punto del Páramo Helado Roya. Si la atraviesas, un error de programación te expulsará del juego.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Es parte del sistema antitrampas, así que ni siquiera la Agente puede intervenir con el proceso de cierre de sesión.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 356,
+              "PlotLineKey": "Muy bien, ¿qué hago exactamente?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Déjame que piense… Solo los objetos que se mueven a una velocidad extrema pueden activar esa vulnerabilidad… Necesitamos algo como… una moto.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "K.F.",
+          "PlotLineKey": "He marcado tres rutas. Recorre cada una a toda velocidad en tu moto. Yo estaré atento a cualquier fallo.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Explora la primera ruta en busca de pistas."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "La fuga de memoria que buscamos no está aquí. Ven conmigo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "¡Date prisa! ¡La Agente podría aparecer en cualquier momento!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Dirígete a la costa y reúnete con K.F."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Bien, este es el sitio. Crucemos los dedos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "… ¿Qué pasa? ¿Algo va mal?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Pareces conocer muy bien el «mundo real», como lo llamas. Si la Agente manipuló tu módulo, ¿por qué no te borró los recuerdos?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "No fue porque no me quisiera hacer olvidar, eso seguro. De hecho, me obligó a olvidar muchas cosas sobre el mundo real.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Durante mucho tiempo me comporté como una máquina. Limpiaba mi habitación, repetía tareas… como si estuviera en piloto automático.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Hasta que escuché a unos <ano=NPC>seres virtuales</ano> de la Academia Fuegostelar hablando de un juego llamado «Segunda venida de Solaris».",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Al oírlos hablar, fue como si algo se encendiera dentro de mí, y todos mis recuerdos regresaron de golpe.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Fue entonces cuando lo que más temía salió a la luz desde las profundidades de mi ser: la verdad sobre este mundo…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Quizás yo mismo diseñé este mecanismo. Quizá había previsto que la Agente se descontrolaría, y por eso escondí una pista en el código de los seres virtuales: una solución para despertar mi conciencia.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F.",
+          "PlotLineKey": "… Pero todo eso dejará de importar cuando vuelva al mundo real. Empecemos.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Explora la segunda ruta en busca de pistas."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Aquí tampoco hay ninguna fuga.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "No pasa nada. En los juegos siempre es así: fallas varias veces al principio antes de acertar en el último intento.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Estamos muy cerca de la carretera. Estoy seguro de que saldremos de aquí, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Dirígete al acantilado y reúnete con K.F."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Puedo notar a la Agente rastreando esta zona… ¡Nos ha encontrado!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Oye, si nos descubre antes de que escapemos…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Te cubriré mientras huyes, siempre que conserves tus permisos de juego. Si tú lo logras, todavía habrá esperanza para todos los que están atrapados aquí.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Pero recuerda una cosa: todo lo que diga es una mentira para atraparte en su mundo. Pase lo que pase, no te fíes de ella.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Puede que no me creas, pero, por favor, resiste hasta el final. Hazlo por la libertad, por poder volver a la realidad.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 373,
+              "PlotLineKey": "Entendido.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 374,
+              "PlotLineKey": "Haré lo que haga falta, pase lo que pase.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Bien. Tenemos que darnos prisa, {PlayerName}. Último esprint hasta la meta.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Explora la tercera ruta y llega al destino."
+    }
+  ]
+}

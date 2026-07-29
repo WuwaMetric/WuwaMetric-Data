@@ -1,0 +1,1396 @@
+{
+  "Id": 936850001,
+  "Name": "Descobrindo Heróis do Passado",
+  "Description": "As nuvens acima testemunham os ecos de gritos de batalha, as terras selvagens lembram os passos dos guerreiros, e as correntes impetuosas carregam a paixão ardente dos corajosos. Aqui, cada canto guarda tributos brilhantes a uma história gloriosa. As cidades imponentes, torres e muralhas poderosas forjadas pelo povo de Septimont permanecem como prova duradoura de sua força e determinação.\n\nNo porto, você encontra um pai e uma filha brigando. Este encontro inesperado o coloca em uma viagem para descobrir a rica história de Septimont...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 936850001,
+  "ShowQuestList": [],
+  "QuestDesc": "As nuvens acima testemunham os ecos de gritos de batalha, as terras selvagens lembram os passos dos guerreiros, e as correntes impetuosas carregam a paixão ardente dos corajosos. Aqui, cada canto guarda tributos brilhantes a uma história gloriosa. As cidades imponentes, torres e muralhas poderosas forjadas pelo povo de Septimont permanecem como prova duradoura de sua força e determinação.\n\nNo porto, você encontra um pai e uma filha brigando. Este encontro inesperado o coloca em uma viagem para descobrir a rica história de Septimont...",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100021,
+      "PreQuestName": "Sombra da Glória"
+    },
+    {
+      "Type": "PreQuest",
+      "PreQuest": 11900018,
+      "PreQuestName": "Escama do Passado"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Encontre o pai e a filha discutindo"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "???",
+          "PlotLineKey": "Você é... {PlayerName}, {Male=o gladiador;Female=a gladiadora} que conquistou a coroa de campeão com a concorrente Lupa!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 238,
+              "PlotLineKey": "De fato, sou eu.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 239,
+              "PlotLineKey": "O que vocês estão discutindo aí?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Sou Nicus. Perdoe minha ousadia, mas você chegou na hora certa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Como {Male=campeão;Female=campeã}, você deve saber o que significa ser um gladiador de Septimont. Espero que consiga persuadi-la.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Eu também já fui gladiador. Depois de me aposentar, esperava que minha filha, Postúmia, carregasse meu manto, mas ela sempre...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Não quero ser gladiadora! Não adianta falar disso!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Postúmia faz uma careta para o pai, corre para o meio da multidão e desaparece.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Desculpe, eu não queria que você visse isso. Sempre que toco nesse assunto com ela a conversa termina em briga.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Mas como disse, talvez você possa convencê-la. O título de Campeão significa muito para os septimontanos, acredito que significa muito para Postúmia também.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Toda vez que brigamos, ela sai furiosa para a <span style=\"color:#ffd12f;\" class=\"font-bold\">Expansão de Osso Titânico</span> e fica fazendo birra. Vou te mandar as coordenadas.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 240,
+              "PlotLineKey": "Você não vai procurar por ela?",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 241,
+              "PlotLineKey": "Não se preocupa que algo possa acontecer com ela?",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Admito que frequentemente toco no assunto dos gladiadores com ela, por isso não é incomum ela sair furiosa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Eu poderia ir procurá-la, mas isso só pioraria as coisas. Preciso dar tempo para ela se acalmar.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 12,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Embora Postúmia não queira se tornar gladiadora, ela possui indubitavelmente as habilidades de uma. Um fato que me faz lamentar ainda mais a escolha dela.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Se ela pudesse se dedicar completamente ao treinamento gladiatório, o resultado seria espetacular.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 14,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Minhas recompensas podem ser insignificantes para {Male=um;Female=uma} {Male=campeão;Female=campeã}, mas ainda assim farei o melhor para te oferecer algo pelo esforço. Só espero que Postúmia volte ao caminho certo.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 242,
+              "PlotLineKey": "E se ela insistir que não quer ser uma gladiadora?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Nesse caso vou tentar de outras maneiras. Rezo para que um dia ela mude de ideia e aceite a honra.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 243,
+              "PlotLineKey": "Não vou forçá-la.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 244,
+              "PlotLineKey": "Quero ouvir a versão dela também.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 16,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Entendido. Não importa o que você disser, suas palavras deixarão uma impressão duradoura nela. Afinal, você é {Male=o campeão;Female=a campeã} de Septimont.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Vá até a Expansão de Osso Titânico"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Oh, é você... desculpe, perdi a cabeça.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Espero que entenda. Mesmo que eu não queira ser gladiadora, a profissão sempre teve meu respeito, especialmente gladiadores Campeões como você.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Deixa eu me apresentar de novo. Sou Postúmia, historiadora oficial em treinamento de Septimont!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 192,
+              "PlotLineKey": "Historiadora oficial?",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 193,
+              "PlotLineKey": "Então você não quer ser uma gladiadora?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Sim, quero registrar os anais da história de Septimont e passá-los para as gerações futuras.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 5,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Ele te disse para vir aqui, não foi? Sinto muito por ele ter te arrastado para essa confusão.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Olha só, no começo eu pensei que poderia apenas fingir nos treinos, e por fim dizer a ele que não gostava dos planos dele.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Mas daí ele aumentou as sessões de treinamento, e se convenceu de que o caminho do gladiador era o único para mim.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 194,
+              "PlotLineKey": "É porque você tem talento natural.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Sim, eu sei. Como disse, tenho imenso respeito pelos gladiadores. Mas não quero ser uma.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Quando criança, fiquei cativada pela história turbulenta de Septimont. Eu gostaria que cada visitante pudesse saber sobre aquele período difícil e sangrento, mas glorioso, que é uma demonstração do espírito inflexível de nosso povo!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Se pelo menos meu pai entendesse...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Espere, talvez ele possa! Se eu conseguir reunir todos os locais históricos de Septimont num livro e mostrar ao pai, ele entenderia!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Olhe onde estamos agora. A <span style=\"color:#ffd12f;\" class=\"font-bold\">Expansão de Osso Titânico</span> é onde os septimontanos pisaram na terra pela primeira vez.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Pilares de pedra se erguem aqui. Afloramentos rochosos pontilham a terra. Nossos ancestrais se sentiram perfeitamente em casa e em sintonia com este terreno acidentado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "É por isso que venho aqui quando estou chateada. Para contemplar a natureza selvagem e canalizar a alegria que deve ter surgido de nossos ancestrais quando terminaram a peregrinação e pisaram nesta terra. Nesses momentos, sinto como se o passado estivesse me encorajando.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Que tal? Vai me ajudar a tirar fotos para que eu possa terminar meu livro? Afinal, você é {Male=nosso campeão;Female=nossa campeã}.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Heh, tal pai, tal filha...)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Chegue ao 1º local de fotografia"
+    },
+    {
+      "Title": "Fotografe a Expansão de Osso Titânico"
+    },
+    {
+      "Title": "Chegue ao 2º local de fotografia"
+    },
+    {
+      "Title": "Fotografe a Cripta das Cinzas do Dragão"
+    },
+    {
+      "Title": "Vá até a Cripta das Cinzas do Dragão"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "\"Maré suja afoga os picos, e o grande dragão lamenta, pálido e murcho, cobrindo a terra.\" Li isso num livro escrito por nossos ancestrais. Relata a descoberta da Cripta das Cinzas do Dragão.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Sabe, nós septimontanos gostamos de falar de força e luta, já que elas moldaram nossa história até os tempos modernos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "O dragão diante de nós uma vez fez ninho nas Montanhas da Fronteira. Quando abria suas asas, escurecia o céu, e seu rugido era poderoso o suficiente para abalar toda a ilha. Ninguém jamais questionou sua força.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Mas depois que a Maré Sombria passou por ele. Tudo que restou foram os restos deles...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 259,
+              "PlotLineKey": "Septimont não compartilhará o destino deles.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Claro que não! Mesmo quando a Maré Sombria engoliu Septimont, as ondas por fim se chocaram contra as imponentes e imóveis Montanhas da Fronteira.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "As montanhas detiveram a Maré Sombria, mas a maré corroeu a fachada das montanhas, deixando-a pálida e medonha. Assim, Septimont foi poupada.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Consegue sentir? Em tempos de crise, não apenas o povo de Septimont lutará para proteger esta terra, mas a própria terra se erguerá para enfrentar a ameaça.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 260,
+              "PlotLineKey": "É isso que torna Septimont tão especial.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Hehe, sendo elogiada por {Male=um campeão;Female=uma campeã} de alhures... não posso evitar me sentir um pouco envergonhada.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Construímos o Vale da Glória para honrar os heróis que foram derrubados pela Maré Sombria. E também não esqueceremos os grandes dragões que se perderam na escuridão.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Pois compartilhamos este mundo com dragões. Devemos lembrar que uma vez possuíram grande poder digno de respeito, e deixar que sua morte sirva como aviso.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Vamos parar por aqui por enquanto, quero capturar o sacrifício das Montanhas da Fronteira nesta foto.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "E agora... vamos para o <span style=\"color:#ffd12f;\" class=\"font-bold\">Cânion Enlutado</span>, é um lugar meio perigoso, mas nada que não possamos lidar!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Ajude o Gladiador em apuros"
+    },
+    {
+      "Title": "Chegue ao 3º local de fotografia"
+    },
+    {
+      "Title": "Fotografe o Cânion Enlutado"
+    },
+    {
+      "Title": "Vá até a Estátua de Fábio, o Herói"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Quando eu era pequena, meu pai me levou para ver esta estátua gigante. Ele me contou como este \"Herói dos Heróis\" era forte e me falou das batalhas épicas que ele travou.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Talvez ele quisesse me motivar a treinar mais. Mas eu tinha outros planos em mente.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Os livros falam de Fábio, o Herói dos Heróis, lutando ao lado de Sentinela Imperator para conter a Maré Sombria. As passagens eram profundamente comoventes. Esta estátua serve como um testemunho perfeito dos grandes feitos de Fábio.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Preservar a história é garantir que as gerações futuras sempre se lembrem dele. Fábio era um guerreiro incrivelmente corajoso, e eu...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Slovik",
+          "PlotLineKey": "Esta senhora não é também uma gladiadora formidável? Olá, sou Slovik, recentemente enviado pela Costa Negra para trabalhar na Torre de Observação da Maré Sombria nas Montanhas da Fronteira.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 541,
+              "PlotLineKey": "Quase esqueci que você também estava aqui.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 542,
+              "PlotLineKey": "Deixou as Montanhas da Fronteira pra relaxar aqui?",
+              "PlayVoice": false,
+              "JumpToId": 8
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Slovik",
+          "PlotLineKey": "Pareceu rude interromper enquanto a jovem senhora aqui estava num momento de contemplação.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Slovik",
+          "PlotLineKey": "Também gosto de aprender a história, e realmente amo a cultura septimontana, então fiquei nas nuvens quando me disseram que eu seria enviado para cá.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 10
+        },
+        {
+          "Id": 8,
+          "Speaker": "Slovik",
+          "PlotLineKey": "Hehe, só aproveitando um tempinho livre, sabe? Realmente amo a cultura septimontana, então fiquei nas nuvens quando me disseram que eu seria enviado para cá.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Slovik",
+          "PlotLineKey": "Eu visito os pontos turísticos sempre que tenho tempo. E também vou assistir a uma partida de gladiadores durante o próximo feriado público.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 10
+        },
+        {
+          "Id": 10,
+          "Speaker": "Slovik",
+          "PlotLineKey": "Meu amor por Septimont só cresceu com o tempo, especialmente desde que a pesquisa na Torre de Observação passou a evoluir bem. Ao mesmo tempo, percebi como a Maré Sombria é aterrorizante.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Slovik",
+          "PlotLineKey": "É por isso que admiro Septimont por confrontar a Maré Sombria de frente. E claro, quem poderia esquecer os muitos gladiadores destemidos residindo nesta cidade, como a Srta. Postúmia.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Slovik",
+          "PlotLineKey": "Nós também estamos tentando apoiá-los da melhor forma possível, redobrando nossos esforços de pesquisa para entender a Maré Sombria.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Mas... sim, eu vou dar o meu melhor também.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Muito bem então, campeão, vá em frente e registre Fábio, o \"Herói dos Heróis\" que vigia eternamente a terra de Septimont.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Depois, vou levar você ao coração pulsante de Septimont, o <span style=\"color:#ffd12f;\" class=\"font-bold\">Morro Capitólio</span>.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Chegue ao 4º local de fotografia"
+    },
+    {
+      "Title": "Fotografe a Estátua de Fábio, o Herói"
+    },
+    {
+      "Title": "Vá até o Morro Capitólio"
+    },
+    {
+      "Title": "Fale com Postúmia (Opcional)"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Está pronto para atravessar as terras selvagens comigo em nossa viagem ao <span style=\"color:#ffd12f;\" class=\"font-bold\">Morro Capitólio</span>?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 376,
+              "PlotLineKey": "Sim, vamos em frente.",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 377,
+              "PlotLineKey": "Preciso de tempo pra me preparar.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Beleza! A vegetação do <span style=\"color:#ffd12f;\" class=\"font-bold\">Morro Capitólio</span> nos aguarda!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Sem problema! Vou te encontrar lá quando você estiver pronto.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Vá até o Morro Capitólio"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Cidade de Septimont, Morro Capitólio, Fortaleza do Grifo. Este lugar tem muitos nomes, e também incorpora as muitas qualidades dos septimontanos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Forasteiros que não entendem Septimont nos veem como orgulhosos e arrogantes, como se observássemos o horizonte da cidade à distância.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Mas quando passam a nos conhecer melhor, veem que nossa paixão queima como o sol, e nossa honra brilha com a mesma intensidade.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Não importa de onde veio, você sempre será {Male=bem-vindo;Female=bem-vinda} para se juntar a nós no coração próspero e vibrante de Septimont.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 565,
+              "PlotLineKey": "Tô {Male=familiarizado;Female=familiarizada} com a hospitalidade da cidade.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 566,
+              "PlotLineKey": "Eu sei, já sou septimontan{Male=o;Female=a}.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "\"{Male=Familiarizado;Female=Familiarizada} com a hospitalidade da cidade?\" Você é {Male=nosso campeão;Female=nossa campeã}! Claro que é {Male=um septimontano;Female=uma septimontana}!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Sem dúvida. {Male=O campeão;Female=A campeã} é {Male=um septimontano;Female=uma septimontana} que representa nossos valores!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Todos nós passamos por dificuldades na antiga Septimont, e agora este magnífico bastião da cidade se ergue como testemunho de nosso futuro glorioso.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Um \"futuro\" que é meu para registrar, que com o tempo se tornará o \"passado\" que nossos descendentes admirarão. Tal é meu trabalho como historiadora.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Mas... será que é suficiente? Se a crise espreita no \"futuro\" de Septimont, a cidade precisará de mais guerreiros.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Se for assim... estou só desperdiçando meu talento, como meu pai disse? Quando chegar a hora, vai me restar só o arrependimento?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 567,
+              "PlotLineKey": "Você não precisa carregar esse fardo pesado.",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 568,
+              "PlotLineKey": "O importante é fazer o que você quiser.",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Obrigada por me consolar, {Male=campeão;Female=campeã}. Mas meu pai, ele...",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 12,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Obrigada por me consolar, {Male=campeão;Female=campeã}... mas estou perdida. Será que eu devia ser uma gladiadora ou uma historiadora, eu só...",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Hein? Você ouviu um barulho estranho?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 569,
+              "PlotLineKey": "É, parece um grande par de orelhas batendo.",
+              "PlayVoice": false,
+              "JumpToId": 14
+            },
+            {
+              "TextId": 570,
+              "PlotLineKey": "Você tem uma audição aguçada.",
+              "PlayVoice": false,
+              "JumpToId": 15
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Como esperado {Male=do campeão;Female=da campeã}, você ouviu o voo do tcharã na mesma hora!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 16
+        },
+        {
+          "Id": 15,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Um gladiador deve manter os olhos aguçados e ouvidos abertos, especialmente quando se trata de ecos. Aquele voo deve ter sido feito pelas asas batendo do tcharã, certo?",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 16
+        },
+        {
+          "Id": 16,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Aquela coisinha provavelmente está perdida. Acho que gosta de lugares barulhentos. Como não havia ninguém por perto, ela deve ter ficado assustada. Vamos procurá-la.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Procure o Tcharã"
+    },
+    {
+      "Title": "Chegue ao 5º local de fotografia"
+    },
+    {
+      "Title": "Fotografe o Morro Capitólio"
+    },
+    {
+      "Title": "Vá até o Coliseu Olimpos"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Saudações, {Male=campeão;Female=campeã}. Vocês dois deram uma volta completa em Septimont. Bom trabalho.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 476,
+              "PlotLineKey": "Oh, como voávamos pela terra.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 477,
+              "PlotLineKey": "É uma jornada frutífera de conhecimento.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Ainda assim, devo te agradecer de coração, especialmente pelas fotos que tiraram e pelas histórias que Postúmia compartilhou. Não tinha percebido como é rica a história de Septimont.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Todo septimontano sabe daqueles anos difíceis, mas o que Postúmia disse sobre registrar nosso \"futuro\" para que se torne o \"passado\" que nossos descendentes admirarão... aquilo realmente me comoveu.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Seus talentos vão além da luta. Se ser uma historiadora lhe traz alegria, então devo apoiá-la.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Mas... Pai, agora entendo que ser uma gladiadora também carrega o espírito guerreiro de Septimont.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Durante o caminho, percebi o quanto o povo de Septimont é apaixonado por seus gladiadores. Não posso simplesmente abandonar o caminho agora.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Nicus",
+          "PlotLineKey": "As mudanças em mim e Postúmia não teriam sido possíveis sem sua ajuda. E aí, você acha que ela deveria ser uma gladiadora ou uma historiadora?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 478,
+              "PlotLineKey": "Um gladiador é livre pra fazer o que quiser.",
+              "PlayVoice": false,
+              "JumpToId": 8
+            },
+            {
+              "TextId": 479,
+              "PlotLineKey": "Ser um gladiador é mais flexível do que você imagina.",
+              "PlayVoice": false,
+              "JumpToId": 9
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Livre...? {Male=Campeão;Female=Campeã}, você está {Male=certo;Female=certa}, um gladiador tem liberdade de escolha!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 9,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Então... eu deveria ser uma gladiadora?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Ah, entendi. Você está me dizendo que o caminho de um gladiador não é tudo na vida.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 11,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Posso ser uma gladiadora, e muito mais.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Posso ser uma gladiadora-historiadora!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Postúmia... isso significa que você vai continuar com o treinamento gladiatório?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Sim, se posso me sair bem em ambos os mundos, por que desistir de um?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Embora o caminho possa ser árduo, nós septimontanos gostamos de encarar desafios. É o que fazemos, certo, {Male=campeão;Female=campeã}?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 480,
+              "PlotLineKey": "Sim, guerreira-estudiosa!",
+              "PlayVoice": false,
+              "JumpToId": 16
+            },
+            {
+              "TextId": 481,
+              "PlotLineKey": "Você já é uma excelente gladiadora.",
+              "PlayVoice": false,
+              "JumpToId": 17
+            }
+          ]
+        },
+        {
+          "Id": 16,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Hehe, você tem razão! Talvez eu até me torne o assunto de Septimont. Se eu pisar na arena, é melhor torcer por mim!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 18
+        },
+        {
+          "Id": 17,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Nossa, falando desse jeito, eu posso acabar me achando. É melhor você torcer por mim quando eu pisar na arena!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 18
+        },
+        {
+          "Id": 18,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "De qualquer forma, {Male=campeão;Female=campeã}, mais uma vez, você tem minha gratidão.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Obrigada por me acompanhar a todos os lugares que queria visitar, e obrigada por me ajudar a encontrar o caminho a seguir.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Vamos tirar uma última foto do Coliseu. Que a glória e os aplausos que ecoam nas paredes do Coliseu estejam sempre com você.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Chorando, nessa idade? Qual é, seus antigos apoiadores ficariam envergonhados se te vissem assim.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Eu que eu estou... estou muito feliz.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Chegue ao 6º local de fotografia"
+    },
+    {
+      "Title": "Fotografe o Coliseu Olimpos"
+    },
+    {
+      "Title": "Vá até o Cânion Enlutado"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Você percebe que a figura corpulenta, momentos atrás tão ansiosa para pular na batalha, fugiu após a luta.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Ufa. Olá, eu sou Kastus. Lutei contra essas coisas desde as cercanias mais periféricas até aqui. Estou exausto, que bom que vocês puderam me dar uma mão.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 292,
+              "PlotLineKey": "Este lugar é perigoso.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Sim, entendo. Como pode ver, a Maré Sombria deixou muitas monstruosidades no Cânion Enlutado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Mas onde há desafios, sempre haverá gladiadores como eu que interessados em aprimorar as habilidades de luta.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Mas acho que posso ter superestimado minhas habilidades. Sua forma em combate me mostrou que tenho muito espaço para melhorar.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 293,
+              "PlotLineKey": "Fique por perto e aprenda, amigo!",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 294,
+              "PlotLineKey": "Comece cada dia com 100 flexões.",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Já assisti sua partida com a concorrente Lupa tantas vezes que memorizei cada golpe. Mas te ver lutar pessoalmente de fato abriu a minha mente.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Kastus",
+          "PlotLineKey": "{Male=Um campeão;Female=Uma campeã} de verdade está me dando conselhos de treinamento. Entendido, devo começar com os fundamentos!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Já que vocês são gladiadores, como eu, aposto que estão todos impressionados com a paisagem aqui.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Eu só tive que lidar com as consequências da Maré Sombria, e isso me deixou exausto. E pensar que nossos heróis naquela época tiveram que enfrentá-la enquanto também garantiam a sobrevivência de Septimont.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Como septimontano dos dias atuais, não sinto nada além de respeito e admiração por eles.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Kastus",
+          "PlotLineKey": "Espero poder estar à altura da ocasião como um verdadeiro guerreiro em tempos de crise. Tenho certeza de que você sente o mesmo, não é?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Eu... sim, claro!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Bem, {Male=campeão;Female=campeã}, é hora de fotografar a corrupção do Cânion Enlutado causada pela Maré Sombria. Em seguida, devemos passar pela <span style=\"color:#ffd12f;\" class=\"font-bold\">Estátua de Fábio, o Herói</span>.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Fale com Nicus"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Obrigado pelo trabalho árduo.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 608,
+              "PlotLineKey": "Eu sabia que você estava nos seguindo este tempo todo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nicus",
+          "PlotLineKey": "É difícil esconder segredos de {Male=um campeão ;Female=uma campeã}, mas eu estava tão preocupado com minha filha que tive que encontrá-la. Sinto muito que ela tenha te levado para uma aula de história ambulante.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Mesmo assim, agora que você viu Postúmia em ação, vai ter que admitir que seria um desperdício se ela não entrasse na arena.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Ela que ama tanto Septimont deixaria melhor sua marca na história como gladiadora.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 609,
+              "PlotLineKey": "Ela não levou só a mim pra conhecer Septimont.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 610,
+              "PlotLineKey": "Você não prestou atenção aos sentimentos dela?",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Não levou só você? Quer dizer que ela sabia que eu estava seguindo ela?",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Eu sabia que ela sentia uma vocação para a história... Espera. Ela sabe que eu a estou seguindo?",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 611,
+              "PlotLineKey": "Aquelas histórias que ela contou eram para você ouvir.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Aquelas histórias... sobre o passado de Septimont?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Hmm... entendo. {Male=Campeão;Female=Campeã}, posso continuar seguindo Postúmia? E, por favor, não diga a ela que conversamos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Nicus",
+          "PlotLineKey": "Preciso de um tempo para pensar, e gostaria de concluir a jornada dela com você.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Nicus",
+          "PlotLineKey": "A história de Septimont... Postúmia... uma historiadora...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Uau, que foto maravilhosa, aposto que você também seria {Male=campeão;Female=campeã} em qualquer concurso de fotografia!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 218,
+              "PlotLineKey": "Eu sou especialista em praticamente tudo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Olha aí, essa confiança sossegaria as dúvidas de qualquer pessoa. Vamos partir agora!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Posso ser sua guia local e contar tudo sobre a história de Septimont. Prometo que não vai se entediar na jornada.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Próxima parada, <span style=\"color:#ffd12f;\" class=\"font-bold\">Montanhas da Fronteira</span>!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "",
+          "PlotLineKey": "Você estava prestes a seguir Postúmia, quando um barulho alto ecoa por trás. Você se vira para capturar a visão borrada de uma figura robusta desaparecendo nas sombras.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Algum problema?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 219,
+              "PlotLineKey": "Nenhum.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Isso vai ser interessante.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Use o Sensor para localizar o Tcharã"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Como este pequenino acabou perdido aqui? Vou levá-lo de volta para casa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Campeão, você deve saber que Ecos Públicos são valorizados em Rinascita, mas sabia que desde que o combate gladiatório se tornou popular aqui, eles também se tornaram uma parte insubstituível da história de Septimont?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Ai daquele que os maltratar. Enfim, me ajude a tirar uma foto da Cidade de Septimont.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Nossa última parada sem dúvida é o <span style=\"color:#ffd12f;\" class=\"font-bold\">Coliseu Olimpos</span>!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Mas primeiro, preciso levar o tcharã de volta à Aldeia do Descanso. Te vejo depois!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Use o Asa-raio (opcional)"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Postúmia",
+          "PlotLineKey": "Para chegar à <span style=\"color:#ffd12f;\" class=\"font-bold\">Estátua de Fábio, o Herói</span>, devemos primeiro atravessar este mar. Não é uma viagem curta, então vamos partir agora!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 615,
+              "PlotLineKey": "Sim, vamos em frente.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 616,
+              "PlotLineKey": "Preciso de tempo pra me preparar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

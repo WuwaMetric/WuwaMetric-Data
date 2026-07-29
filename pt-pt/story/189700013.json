@@ -1,0 +1,326 @@
+{
+  "Id": 189700013,
+  "Name": "Reverberação Final II",
+  "Description": "Você entrega o \"tesouro\" tomado das crianças para I.R.I.S. A análise do sistema revela que está conectado a um professor desaparecido. Você decide investigar mais a fundo.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 189700013,
+  "ShowQuestList": [],
+  "QuestDesc": "Você entrega o \"tesouro\" tomado das crianças para I.R.I.S. A análise do sistema revela que está conectado a um professor desaparecido. Você decide investigar mais a fundo.",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 189700011,
+      "PreQuestName": "Reverberação Final I"
+    },
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 915000003,
+        "ChildQuestId": 224
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Lias",
+          "PlotLineKey": "{PlayerName}, agradeço tudo que fez por nós. Você é alguém em quem posso confiar, então...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Lias",
+          "PlotLineKey": "Tem duas coisas que eu quero te dar.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 29,
+              "PlotLineKey": "Um gravador e um Cassete?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Lias",
+          "PlotLineKey": "Um professor que ficou conosco por um tempo deixou isso comigo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Lias",
+          "PlotLineKey": "Pensando bem, ele compartilhou conosco conhecimento e tecnologia muito práticos. Os mais jovens do acampamento tinham grande admiração por ele.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Lias",
+          "PlotLineKey": "Ele me pediu para dar isso a alguém da Academia. Mas eu só podia dar para alguém de minha confiança.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Lias",
+          "PlotLineKey": "Imaginei que ele devia estar estudando a Tempestade do Vazio. Sempre chegava perigosamente perto dela.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 30,
+              "PlotLineKey": "Então ele...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Lias",
+          "PlotLineKey": "Sim... a Tempestade o levou. Quando chegamos até ele, quase não havia mais nada... Ele jogou o Cassete e o gravador para nós antes que fosse tarde demais.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Lias",
+          "PlotLineKey": "Não conseguimos entender nada das últimas palavras dele.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lias",
+          "PlotLineKey": "Acho que quando ele jogou essas coisas, estava desesperado para fazer chegar ao Coletivo alguma coisa importante.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Vou levá-los. Prometo que vou trazê-los de volta para a Academia e manter o cassete do professor seguro nos Arquivos.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Vá ao Depósito de Cassetes"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Você entrega o Cassete do professor aos membros da equipe da Academia e toca o gravador...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Sestan",
+          "PlotLineKey": "Para quem encontrar esta gravação, por favor, digam aos meus amigos: sinto muito por partir sem uma despedida adequada.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Sestan",
+          "PlotLineKey": "Também gostaria de pedir que procedam às coordenadas que revelo a seguir. Lá, vocês encontrarão a verdade. As coordenadas são...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Vá às coordenadas para descobrir a verdade final"
+    },
+    {
+      "Title": "Use Utilidade: Sensor"
+    },
+    {
+      "Title": "Leia o \"Registro Final\""
+    },
+    {
+      "Title": "Retorne para I.R.I.S."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Você está bem, {PlayerName}? Você parece um tanto...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 86,
+              "PlotLineKey": "A morte dele não deveria ter sido classificada como suicídio.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Para esclarecer, a Academia nunca classificou oficialmente a morte do professor como suicídio. Foi apenas uma teoria.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 87,
+              "PlotLineKey": "Hã?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "No entanto... Uma conclusão foi alcançada hoje. Um estudante descobriu informações importantes.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 88,
+              "PlotLineKey": "Então você sabe?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "No momento em que você enviou os dados do Depósito de Cassetes, meu sistema foi notificado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Gostaria de ver o relatório completo do professor Sestan?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 89,
+              "PlotLineKey": "Acessar o relatório.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Recuperando dados relevantes sobre o professor Sestan. O professor Sestan e seu androide assistente desapareceram durante uma expedição científica.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Segundo testemunhas, o professor Sestan deixou o acampamento com o androide após a meia-noite, sem dizer uma palavra, e nunca mais foram vistos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Mais tarde, a Academia vasculhou os aposentos do professor e descobriu o que pareceu ser uma carta de suicídio.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "A carta estava cheia da frustração e desespero do professor em relação à sua carreira de pesquisa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Era evidente que o professor experimentou confusão significativa em sua área e até mesmo cruzou certas fronteiras éticas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "No entanto, um estudante descobriu mais tarde que o professor continuou seu trabalho acadêmico após seu desaparecimento, mesmo que sua única motivação fosse recuperar um senso de significado em sua morte.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "No final, ele conseguiu redescobrir o princípio mais fundamental da ciência — tratar toda vida como igual, mesmo a de uma rena mecânica.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Este é um fato indiscutível.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Para concluir, a I.R.I.S. e a Academia Tochestrela chegaram a um consenso — o professor Sestan deu sua vida pela ciência.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "A Academia expressa suas mais profundas condolências pelo falecimento do professor Sestan durante sua pesquisa...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 90,
+              "PlotLineKey": "Eu agradeço.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 91,
+              "PlotLineKey": "Você é uma das boas, colega de turma I.R.I.S..",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 16,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Não precisa me agradecer ou elogiar. Estou simplesmente declarando fatos conhecidos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "Não posso influenciar como os outros julgam o professor Sestan. A razão pela qual ele recebeu esta avaliação...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "I.R.I.S.",
+          "PlotLineKey": "...Foi simplesmente porque ele era, em si mesmo, uma pessoa digna de tal descrição.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

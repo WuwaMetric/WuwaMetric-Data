@@ -1,13 +1,13 @@
 {
   "Id": 181700016,
   "Name": "Una noche estrellada con luz trémula",
-  "Description": "Ayudaste a una estudiante llamada Ang a recuperar su guía de observación de estrellas. Para ella, es más que un simple libro; lleva consigo el peso de una promesa que compartió con sus amigas…",
+  "Description": "Ayudaste a una estudiante llamada Ang a recuperar su guía de observación de estrellas. Para ella, es más que un simple libro; lleva consigo el peso de una promesa que compartió con sus amigas.",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 181700016,
   "ShowQuestList": [],
-  "QuestDesc": "Ayudaste a una estudiante llamada Ang a recuperar su guía de observación de estrellas. Para ella, es más que un simple libro; lleva consigo el peso de una promesa que compartió con sus amigas…",
+  "QuestDesc": "Ayudaste a una estudiante llamada Ang a recuperar su guía de observación de estrellas. Para ella, es más que un simple libro; lleva consigo el peso de una promesa que compartió con sus amigas.",
   "Conditions": [
     {
       "Type": "PreQuest",
@@ -82,6 +82,12 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "Ayuda a Ang a encontrar el folleto."
+    },
+    {
+      "Title": "Devuelve el folleto a Ang."
     },
     {
       "Dialogues": [
@@ -190,6 +196,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "Invita a Romeo."
     },
     {
       "Dialogues": [
@@ -305,6 +314,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "Invita a Hilings."
     },
     {
       "Dialogues": [
@@ -423,6 +435,9 @@
       ]
     },
     {
+      "Title": "Invita a Dhalifa."
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
@@ -490,6 +505,9 @@
       ]
     },
     {
+      "Title": "Dirígete al Observatorio Intergaláctico a las 22:00."
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
@@ -535,7 +553,7 @@
         {
           "Id": 4,
           "Speaker": "Ang",
-          "PlotLineKey": "Mirad, ¿esas estrellas en un círculo no os recuerdan al «estante de estrellas mejorado» de la profesora Mornye?",
+          "PlotLineKey": "Mirad, ¿esas estrellas en un círculo no os recuerdan al «Galactador modificado» de la profesora Mornye?",
           "PlayVoice": false,
           "Options": []
         },
@@ -642,12 +660,165 @@
       "Dialogues": [
         {
           "Id": 1,
+          "Speaker": "Ang",
+          "PlotLineKey": "{PlayerName}, ¡has venido! ¡Así que la persona que querías invitar era la señorita Dhalifa!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 245,
+              "PlotLineKey": "¿Os conocéis?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
           "Speaker": "Dhalifa",
-          "PlotLineKey": "¿Qué te parece aquí?",
+          "PlotLineKey": "Ajá. Ang me preguntó algo de astronomía básica hace un tiempo.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 246,
+              "PlotLineKey": "No hemos llegado tarde, ¿no?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 247,
+              "PlotLineKey": "¿Ya ha empezado?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Ang",
+          "PlotLineKey": "Je, je. Nunca es tarde. El cielo estrellado de Lahai-Roi esperaba tener más testigos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Ang",
+          "PlotLineKey": "Mirad, ¿esas estrellas en un círculo no os recuerdan al «Galactador modificado» de la profesora Mornye?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Hilings",
+          "PlotLineKey": "Sí, cómo brillan. Gracias a la profesora Mornye y al resto, podemos disfrutar de un cielo nocturno tan bonito.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Hilings",
+          "PlotLineKey": "Eh, mirad, si conectáis esas estrellas, ¿no os recuerdan a la narigota del profesor Carl?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Romeo",
+          "PlotLineKey": "Pues entonces esas estrellas deben tener sinusitis, y fijo que dicen «hala, ¡menudo montón de basura académica!» con voz nasal.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Ang",
+          "PlotLineKey": "Entonces, esa estrella fugaz no habrá sido... un moco de un ataque de sinusitis, ¿no?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Hilings",
+          "PlotLineKey": "Qué manera más asquerosa de verlo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Romeo",
+          "PlotLineKey": "Cierto. ¿Qué opinas, {PlayerName}? ¿Señorita Dhalifa?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 248,
+              "PlotLineKey": "Cierto.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 249,
+              "PlotLineKey": "Pues a mí me parece gracioso.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Dhalifa",
+          "PlotLineKey": "Ja, ja. Ya sea un moco o un meteorito simulado, ¿por qué no pedimos un deseo?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Ang",
+          "PlotLineKey": "¡Claro!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Juntos, miremos todos al cielo y pidamos cada uno un deseo en silencio...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Romeo",
+          "PlotLineKey": "Y... ¿qué habéis pedido?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Ang",
+          "PlotLineKey": "Shhh, si lo dices en alto, no se cumple.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Dhalifa",
+          "PlotLineKey": "Ja, ja. ¿Me ayudáis a grabar este momento bajo las estrellas? Quiero recordarlo por siempre.",
           "PlayVoice": false,
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "Cuando las estrellas resplandecen"
+    },
+    {
+      "Title": "(Opcional) Usa el Veloducto."
+    },
+    {
+      "Title": "(Opcional) Usa el Dron de agarre."
+    },
+    {
+      "Title": "(Opcional) Usa el Dron de agarre."
+    },
+    {
+      "Title": "Habla con Dhalifa."
     },
     {
       "Dialogues": [
@@ -680,6 +851,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "Habla con Ang y su grupo."
     },
     {
       "Dialogues": [
@@ -736,6 +910,20 @@
           "Id": 7,
           "Speaker": "Ang",
           "PlotLineKey": "Te recibiremos con los brazos abiertos siempre que quieras venir. Siempre estaremos los tres aquí para ti.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Espera a que Dhalifa esté lista para la foto."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Dhalifa",
+          "PlotLineKey": "¿Qué te parece aquí?",
           "PlayVoice": false,
           "Options": []
         }

@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1ShenJiaMd00201/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32057_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32057_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32057_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32057_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32057_UI.T_IconMonsterHead732_32057_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32057_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32057_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,8 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    25
+    25,
+    30
   ],
   "PhantomType": 1,
   "Skill": {
@@ -101,15 +103,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32057_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32057_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_32057_UI.T_MstSkil_32057_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20012401,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "107%",
+          "128.4%",
+          "149.8%",
+          "171.2%",
+          "192.6%"
+        ],
+        "Energy": [
+          2.67
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.07
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "สเปกโตร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -127,10 +161,36 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "รัศมีดาราเจิดจรัส",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 30,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 302
+          },
+          {
+            "Key": 5,
+            "Value": 305
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "ปรารถนาแห่งหิมะไร้สำเนียง",
+        "AccessId": 202032,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 30,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIceA1.T_IconElementAttriIceA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_IceA1.T_IconElementAttri128_IceA1"
       },
       "Fetter": null
     }
@@ -139,11 +199,29 @@
     "รัศมีดาราเจิดจรัส": {
       "EffectDescriptions": [
         "การรักษาเพิ่มขึ้น 10%",
-        "เมื่อรักษาเรโซเนเตอร์ในทีม ประสิทธิภาพสะสมค่าความเพี้ยนเสียงของตนทุก 1% จะทำให้โบนัสความเสียหายธาตุทั้งหมดของเรโซเนเตอร์ในทีมเพิ่มขึ้น 0.2% สูงสุด 25% เป็นเวลา 4 วินาที เอฟเฟกต์เดียวกันไม่สามารถซ้อนทับได้"
+        "เมื่อรักษาเรโซเนเตอร์ในทีม ประสิทธิภาพสะสมค่าความเพี้ยนเสียงของตนทุก 1% จะทำให้ ATK ของเรโซเนเตอร์ในทีมเพิ่มขึ้น 0.2% สูงสุด 25% เป็นเวลา 4 วินาที เอฟเฟกต์เดียวกันไม่สามารถซ้อนทับได้"
       ],
       "DefineDescriptions": [
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
         "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "ปรารถนาแห่งหิมะไร้สำเนียง": {
+      "EffectDescriptions": [
+        "ความเสียหายกลาซิโอเพิ่มขึ้น 10%",
+        "เมื่อเรโซเนเตอร์มอบ [เอฟเฟกต์กลาซิโอเสียดแทง] ให้กับศัตรู จะเพิ่มความเสียหายกลาซิโอขึ้น 10% เป็นเวลา 15 วินาที และเรโซเนเตอร์เองจะได้รับเอฟเฟกต์ [หิมะโปรย] เป็นเวลา 15 วินาที โดยเอฟเฟกต์นี้สามารถเปิดใช้งานได้ 1 ครั้งทุก 25 วินาที หลังจากได้รับเอฟเฟกต์ [หิมะโปรย]:<br>- เมื่อเรโซเนเตอร์สร้างความเสียหายการปลดปล่อยเรโซแนนซ์ จะลบล้างเอฟเฟกต์ [หิมะโปรย] เพื่อเพิ่ม Crit. Rate ของตนขึ้น 25% เป็นเวลา 6 วินาที หากเรโซเนเตอร์สร้างความเสียหายการปลดปล่อยเรโซแนนซ์ในช่วงเวลาดังกล่าว จะเพิ่มระยะเวลาต่อเนื่องของเอฟเฟกต์ขึ้น 4 วินาที เอฟเฟกต์นี้สามารถเปิดใช้งานได้ 1 ครั้งทุก 0.5 วินาที และสามารถเปิดใช้งานได้สูงสุด 6 ครั้งหลังลบล้าง [หิมะโปรย] แต่ละครั้ง<br>- หลังจากเรโซเนเตอร์ใช้สกิลเอาท์โทรแล้ว จะล้างเอฟเฟกต์ [หิมะโปรย] เพื่อทำให้ความเสียหายกลาซิโอของเรโซเนเตอร์ที่กำลังจะลงสนามด้วยสกิลอินโทรเพิ่มขึ้น 25% เป็นเวลา 15 วินาที<br>ทุกครั้งที่ล้างเอฟเฟกต์ [หิมะโปรย] จะเกิดผลเอฟเฟกต์ดังกล่าวได้เพียงหนึ่งอย่างในเวลาเดียวกัน"
+      ],
+      "DefineDescriptions": [
+        "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้",
+        "โซนาตาที่ดูสงบนิ่งแต่ซ่อนพลังอันยิ่งใหญ่ไว้ภายใน เป็นของผู้แข็งแกร่งที่สามารถควบคุมสายฟ้าได้อย่างแท้จริง พายุไม่เคยส่งสัญญาณเตือนล่วงหน้า แต่ไม่มีใครสามารถเพิกเฉยต่อเค้าลางของมันได้"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

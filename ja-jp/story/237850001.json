@@ -1,0 +1,886 @@
+{
+  "Id": 237850001,
+  "Name": "卒業旅行",
+  "Description": "ルシラー学園長の紹介で、あなたはグレアムという学生と知り合った。ルシラーはあなたに、<ano=光なき平野>ディマー・プレーンズ</ano>へ向かう彼の「卒業旅行」に付き添ってほしいと考えているようだ……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 237850001,
+  "ShowQuestList": [],
+  "QuestDesc": "ルシラー学園長の紹介で、あなたはグレアムという学生と知り合った。ルシラーはあなたに、<ano=光なき平野>ディマー・プレーンズ</ano>へ向かう彼の「卒業旅行」に付き添ってほしいと考えているようだ……",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100040,
+      "PreQuestName": "昨夜を照らす星々"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "グレアムと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "初めまして、{PlayerName}さん。私はグレアム、工学部四年生です。学園一の――いや、最も天才的な発明家とお呼びいただいても構いませんよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ふむ……噂では、エクソストライダーの操縦経験を持つ適格者とか。実際にお会いすると、私たちと特に変わりはありませんね。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 248,
+              "PlotLineKey": "{Male=その発明家とやらの肩書きはまったく聞いたことがないな……;Female=その発明家とやらの肩書きはまったく聞いたことがないけど……}",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 249,
+              "PlotLineKey": "{Male=それで、どんな問題を抱えているのか？;Female=それで、どんな問題を抱えているの？}",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "おそらく、私が一年中実験室に籠りきりで学外活動をほぼしていないからでしょう。在学中に四百件以上の発明特許を出願してきましたから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "卒業が近づいても進路が決まらず、学園と何度も面談を重ねていて……",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ご覧の通り、在学中に四百件以上の発明特許を出願しました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "グレアム",
+          "PlotLineKey": "卒業が近づいても進路が決まらず、学園と何度も面談を重ねていて……",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "グレアム",
+          "PlotLineKey": "まったく、なぜ私をずっと実験室に置いてくれないのでしょうか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "グレアム",
+          "PlotLineKey": "そこでルシラー学園長から「卒業旅行」を勧められました。旅行を完遂すれば、面談はすべて免除されるそうです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "グレアム",
+          "PlotLineKey": "目的地は、ディマー・プレーンズです。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 250,
+              "PlotLineKey": "{Male=危険すぎないか？;Female=危険すぎない？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 251,
+              "PlotLineKey": "{Male=らしい提案だな……;Female=らしい提案ね……}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "グレアム",
+          "PlotLineKey": "学園長からは、信頼できる同行者を連れていくよう言われました。ですが私は実験室に籠りきりで人付き合いがなく、なかなか見つからなくて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "グレアム",
+          "PlotLineKey": "そこで学園長があなたを推薦してくれました。あなたさえいれば万事問題ない、とのことでした。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "グレアム",
+          "PlotLineKey": "安心してください。私は戦闘で役に立つ自信を持っています。以前、あなたがたがディマー・プレーンズで戦った際、研究院でデータ解析の支援をしていましたから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "グレアム",
+          "PlotLineKey": "今回の旅行には、渾身の発明品をすべて持参しました。湾曲電磁銃、水陸両用ローラースケート、擬態音骸ハンドキャノン……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 252,
+              "PlotLineKey": "{Male=どれもなかなか本格的に見えるな。;Female=どれもなかなか本格的に見えるね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 253,
+              "PlotLineKey": "{Male=実用性はあまりなさそうだが。;Female=実用性はあまりなさそうだけど。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ええと、缶切りが缶詰より数百年遅れて発明されたように、真価はすぐに発揮されるとは限りませんから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "グレアム",
+          "PlotLineKey": "それに、この「心景カメラ」もあります。周囲の環境と使用者の心境を感知して、自動で最適な位置へ移動し撮影するんです。凄いでしょう？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "グレアム",
+          "PlotLineKey": "このアルバムもお渡しします。学園長は、私たちがこのアルバムを大切な思い出で満たしてくれることを望んでいます。ページが埋まったら学園長に持っていけば、報酬と交換できるそうです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "グレアム",
+          "PlotLineKey": "経緯は大体そのようなところです。同行していただけるなら、ディマー・プレーンズの入り口で待ち合わせましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "メッセージを読む"
+    },
+    {
+      "Title": "グレアムと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ん？この遺跡の環境、他とは少し違いますね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "……誰かの共鳴エナジーによってヴォイドマターの侵食が防がれたのようですね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "それでも、周囲の汚染の影響は侮れません……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "あなたは当時、ここで……いや、もっと過酷な環境で敵と戦っていたのですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ここのデータは記録しておきます。学園のシミュレーション環境など、ここと比べれば「花畑」同然です……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ディマー・プレーンズへ向かい、グレアムと合流する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ここがディマー・プレーンズか……研究院でドローンの映像を見るのとは、実際に足を踏み入れると全く違いますね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "そして中央にそびえる巨樹、日脈の源木……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "報告書で読みましたが、浮遊森で「帰樹」する太陽の精霊は源木へと合流し、その周波数でストライダーゲートの封印を強化してソラリスへの侵入を防ぐのだとか……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "では、太陽の精霊たちの一生は、すべて他者のためにあるのでしょうか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 131,
+              "PlotLineKey": "それがあの子たちの使命だから。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 132,
+              "PlotLineKey": "それがあの子たちの願いだから。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "……そうなのですね。少し共感し難いですが。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "グレアム",
+          "PlotLineKey": "少なくとも、精霊たちの力のおかげで源木は安定に向かい、環境も以前より悪化してはいませんね……まずはこの光景を記録しておきましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "敵を倒す"
+    },
+    {
+      "Title": "メッセージを読む"
+    },
+    {
+      "Title": "日脈の源木を撮影する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "向こうの微かに光る入口……あれを今回の旅の終点にしましょう。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "では……この方向へ進みましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "このまま進む"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "……残像が現れました！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ちょうどいい。渾身の武器を試す時です。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "なんてこった！まったく効きません……再調整します！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "……あなたがいなければ、本当に危なかった。ありがとう、{PlayerName}さん。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "どこに問題があったのか……武器がまったく役に立たなかったとは……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "実験時の数値は優秀でしたし……残像の特性ともデータベースで検証したのに……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 145,
+              "PlotLineKey": "{Male=理論と実戦は別物だからな。;Female=理論と実戦は別物だからね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 146,
+              "PlotLineKey": "実戦授業をサボりすぎでは？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "実戦で初めて、この構造の不便さに気づきました……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "{PlayerName}さん、慰めなくて結構です。失敗を認めるのは、さほど恥ずかしいことではありませんから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "グレアム",
+          "PlotLineKey": "これからも恐らくご迷惑をおかけしますが……進みましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ヴォイドストーム汚染地と侵食された周辺の建物を撮影する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "向こうに通路がありますね。あそこから上へ向かいましょう……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "このまま進む"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "これらはすべてコレクティブの建造物……？かつて誰かが住んでいた可能性が……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "鳴式は既に封印されている今なら、学園の「周波数レコーダー」でスキャンすると、残された周波数を拾えるかもしれません……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "スキャンで周波数を検知する"
+    },
+    {
+      "Title": "このまま進む"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "「あと一秒でも長く、持ちこたえれば……」",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "「ここを死守しなければ……みんなの未来のために……」",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "「たとえ最後の周波数を使い尽くしてでも……絶対に……」",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "これは彼らの記憶、未完の願いのようです……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "周波数の照合結果：アンドレア、アネリ、ペトリ……ああ、全員聞いたことのある名前です。各学部の天才で、将来を期待されていた……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "グレアム",
+          "PlotLineKey": "卒業後、彼らは音信不通になりました。どこへ行ったのか、誰も知りません。なるほど……でも、なぜ……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 160,
+              "PlotLineKey": "{Male=彼らが行動したのはラハイロイの未来のためだ。;Female=彼らが行動したのはラハイロイの未来のためよ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 161,
+              "PlotLineKey": "この世には、自分のためだけに生きる者ばかりではない。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "グレアム",
+          "PlotLineKey": "……少なくとも、誰かが彼らの献身と経験を記憶に留めるべきです。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "封印の地にある氷の湖と木々を撮影する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "行きましょう……まだこの旅は終わっていません。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "グレアムと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "空中に浮く建物……待ってください、この不穏なエナジーは……ヴォイドマター粒子を利用しているのですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "構造には人工の痕跡が見られますね……そしてこの極端に歪んだ意匠。間違いなく、邪悪な目的で建造されました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "これほどの技術を、こんな歪んだ道に使うとは……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "万が一に備え、記録しておきましょう。戒めとし、学園にも報告します。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "空中に浮く建物を撮影する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "長居は無用です。次の目的地へ向かいましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "グレアムと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "こ、このリフトが人間業だとは？まさに奇観です……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "先ほど聞いた「緋雪」という方が、刀で切り開いた道……彼女が学生たちの言う「巫女様」なのですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "先生からもちょっと噂を聞いていました。先生はチェイスさんと、ある「特殊な刃物」の開発をしていると……まさかこの斬撃も、その特殊な刃物によるものですか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 184,
+              "PlotLineKey": "これは彼女自身の意志であり、同時に皆の願いでもある。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "グレアムに緋雪のことを語った……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "無数の願いを背負い、救済の道を歩む……そんな生き方、ひどく疲れたりしないのですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "これは「皆の願い」であると同時に、彼女「自身の願い」でもあるから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "グレアム",
+          "PlotLineKey": "……そうなのですね。わかりました。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "「明日のリミナリティ」を撮影する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ここの撮影は完了しました。前がこの旅の終点です……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "グレアムと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "この中がストライダーアンカーの所在地ですね……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "以前、私はストライダーアンカーの膨大な報告書に目を通し、単なる精巧な科学技術の産物だと高をくくっていました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "しかし実際に近づくと、ただただその存在感に圧倒されています……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "この存在を目の前にして……自分の小ささと、自分の作品の取るに足らなさを痛感します……私に、何を思い上がる資格があったのでしょうか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "さらに思いついたのは、エクソストライダーの心臓が、ラハイロイによって、ラハイロイのために鼓動していることです……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "グレアム",
+          "PlotLineKey": "もし神が本当に存在するのなら、彼らも人類の願いの実現のために身を捧げるのでしょうか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "グレアム",
+          "PlotLineKey": "……{PlayerName}さん、あなたは何のために戦っているのですか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 229,
+              "PlotLineKey": "自分の理想のために。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 230,
+              "PlotLineKey": "みんなの共通の願いのために。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "もし一言でまとめるなら……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=みんなと一緒にいたいんだ。これからも……過去を乗り越えて、一緒に明日へ。;Female=みんなと一緒にいたい。これからも……過去を乗り越えて、一緒に明日へ。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "グレアム",
+          "PlotLineKey": "本当に……素晴らしい目標ですね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ここが旅の終点です。最後の写真を撮りましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "このまま進む"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "グレアム",
+          "PlotLineKey": "はぁ……はぁ……この場所、どうやって抜けるのですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=すでに誰かが、俺たちのために「道を切り開いて」くれているんだな。;Female=すでに誰かが、私たちのために「道を切り開いて」くれているのね。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ストライダーアンカーを撮影する"
+    },
+    {
+      "Title": "グレアムと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=それで、進路はもう決めたのか？;Female=それで、進路はもう決めたの？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "グレアム",
+          "PlotLineKey": "正直なところ、まだです。学園長にはもうしばらく悩んでもらうかもしれませんね、あはは……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "グレアム",
+          "PlotLineKey": "でも自分の将来に対して、少し方向性が見えてきたなと思います。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "グレアム",
+          "PlotLineKey": "今回は、「他人の願いの実現」のために尽力してみたいのです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "グレアム",
+          "PlotLineKey": "自分の世界に浸って現実から逃げ、他人との繋がりを拒む……そんな発明、世界にとって何の意義があるのでしょう……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "グレアム",
+          "PlotLineKey": "私は自分の人生を、一つのビジョンに捧げたいのです。夢も国境も越え、全人類共通の理想へ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "グレアム",
+          "PlotLineKey": "無数の願いが結実したそれは、多くの者が戦ってました理由……私も、そこに加わりたい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "グレアム",
+          "PlotLineKey": "太陽の精霊たちのように。一生を費やし、「願いが絡み合う根」へ回帰するために……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 204,
+              "PlotLineKey": "{Male=本当に、大きな目標だな。;Female=本当に、大きな目標ね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 205,
+              "PlotLineKey": "{Male=これが学園長が待っていた答えだろう。;Female=これが学園長が待っていた答えでしょう。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "グレアム",
+          "PlotLineKey": "ただ壮大すぎて、まだ具体性に欠けている感じはしますね。やはりこれからも少しずつ進むしかありませんね……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "グレアム",
+          "PlotLineKey": "{PlayerName}さん、一緒に旅してくれてありがとう。写真は、すべて送っておきました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "グレアム",
+          "PlotLineKey": "学園長の言う通り、短い旅行でした。でも私の人生に大きな影響を与えるのでしょう。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "グレアム",
+          "PlotLineKey": "しかし、私にとっても、あなたにとっても、ここは本当の旅の終点ではありません。未来のいつか、また道が交わることを願っています。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "このまま進む"
+    },
+    {
+      "Title": "次のスポットに向かう"
+    }
+  ]
+}

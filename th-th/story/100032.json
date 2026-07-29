@@ -1,52 +1,553 @@
 {
   "Id": 100032,
-  "Name": "QuestHandBook_100032_Name",
-  "Description": "QuestHandBook_100032_Descrtption",
-  "MaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "FemaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "AreaIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.png",
-  "QuestId": "",
+  "Name": "ลางสังหรณ์ที่มิอาจล่วงรู้",
+  "Description": "บทที่ 3 อารัมภบท",
+  "MaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "FemaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "AreaIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.webp",
   "ShowQuestList": [
     915700000
   ],
-  "QuestDesc": "",
-  "Unlock": [],
+  "QuestDesc": "อุโมงค์สู่ลาไฮรอยเปิดแล้ว แสงไฟใต้ดินที่ส่องสว่างภายใต้ทุ่งน้ำแข็ง กำลังรอคอย \"การกลับมา\" ของคุณ",
+  "Unlock": [
+    {
+      "Id": 100033,
+      "Name": "คบเพลิงดาราใต้ทุ่งน้ำแข็ง",
+      "Type": 1
+    }
+  ],
   "Chapters": [
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_26"
+      "Title": "ออกจากเมืองโฮนามิ และรอการตอบกลับจาก Shorekeeper"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_4"
+      "Title": "ไปยังรอยแยกในแบล็กชอร์ และเข้าสู่เมืองโฮนามิ"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_5"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "{PlayerName}... คุณเป็นยังไงบ้าง?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "อุโมงค์มิติไปยังลาไฮรอยกลับสู่สภาพปกติแล้ว พร้อมเมื่อไหร่คุณก็ออกเดินทางได้เลย",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "ถ้าเตรียมพร้อมเสร็จหมดแล้ว ก็ไปเจอฉันได้ที่คาเฟ่นายสถานีนะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "...มาพบฉันได้ตลอดเวลาเลย",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_13"
+      "Title": "ไปยังรอยแยกในแบล็กชอร์ และเข้าสู่เมืองโฮนามิ"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_14"
+      "Title": "คุยกับ Shorekeeper"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_16"
+      "Title": "คุยกับ Shorekeeper"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_6"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "{PlayerName} คุณมาแล้ว",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2415,
+              "PlotLineKey": "ฉันไปลาไฮรอยตอนนี้ได้เลยเหรอ?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "ใช่แล้ว จากความช่วยเหลือของ Namipon แบล็กชอร์ยืนยันตำแหน่งสัมพัทธ์ของ<te href=700030>ลาไฮรอย</te>และเมืองโฮนามิได้สำเร็จ และทำให้อุโมงค์ทางเดียวกลับสู่สภาพปกติ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "...ถ้าคุณอยากออกเดินทางเมื่อไหร่ก็ไปได้เลยนะ",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "...มีอะไรเหรอ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "นี่เหรอ? Chisa สอนฉันชงเครื่องดื่มนี้ ฉันรู้สึกว่ามันอร่อยขึ้นกว่าเดิมเวลาเติมนมกับน้ำตาลเพิ่มเข้าไป...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "ฉันเพิ่งชงมาถ้วยนึงคุณอยากจะ... ลองชิมดูไหม?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2416,
+              "PlotLineKey": "...ได้สิ",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 2417,
+              "PlotLineKey": "ฉันหมายถึง... เธอดูมีเรื่องอะไรในใจ",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "อื้ม... ดี",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(กลิ่นหอมเข้ม... แต่รสชาติไม่เหมือนกาแฟเลย)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "เมื่อกี้เธอกังวลอะไรอยู่รึเปล่า?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "...อื้ม",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "ความถี่ของคุณยังคงผันผวนอยู่ ถึงจะตรวจจับแทบไม่ได้ แต่... ฉันก็ยังกังวลอยู่ดี",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "เรื่องที่คุณจะไปลาไฮรอย... \"<te href=700029>พายุสุญตา</te>\" ครั้งนี้ เกิดขึ้นนานกว่าปกติ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "สภาวะแบบนี้ไม่ปกติ และตอนนี้แบล็กชอร์ก็ไม่สามารถสำรวจสถานการณ์ที่อยู่ลึกเข้าไปในรอยแยกได้",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2418,
+              "PlotLineKey": "เธอคิดว่าเกิดเรื่องอะไรที่นั่นเหรอ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "เมื่อเทียบกับภูมิภาคอื่นบนโซลาริส ลาไฮรอยไม่มีเซนติเนลคอยนำทางอารยธรรม ครั้งหนึ่งมันเคยถูกมองว่าเป็นเพียงดินแดนน้ำแข็งที่ถูกทิ้งร้าง จนกระทั่ง \"<te href=851071>สหพันธ์สเปซเทรค</te>\" ที่เป็นองค์กรวิจัยระดับนานาชาติมาค้นพบ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "แต่เธรโนเดียนเองก็คืบคลานอยู่ในเงามืดเพื่อยึดครองดินแดนน้ำแข็งแห่งนี้ ทำให้เกิดปรากฏการณ์คลื่นกัดกร่อนอย่าง \"พายุสุญตา\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "เมื่อมนุษย์สัมผัสกับพายุสุญตา ก็จะถูกดูดกลืนคลื่นความถี่จนหายไปในที่สุด ฉันสงสัยว่าการที่คลื่นความถี่ของคุณเองลดหายไปอาจเชื่อมโยงกับวัฏจักรพายุที่ผิดปกติครั้งนี้",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "แต่สหพันธ์สเปซเทรคเป็นแนวหน้าของการวิจัยเพื่อสร้างความเสถียรให้กับคลื่นความถี่ เมื่อไปถึงที่นั่น คุณจะต้องเข้ารับการรักษาและตรวจร่างกายอย่างละเอียด",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "งั้นต้นตอของปัญหาและวิธีการแก้ไข... ก็อยู่ที่นั่นสินะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "ใช่แล้ว เส้นทางสู่ลาไฮรอยเปิดแล้ว ถึงเวลาที่คุณต้องกลับไปแล้วล่ะ",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2419,
+              "PlotLineKey": "นี่คือ...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "นี่คือเอกสารเข้าสู่<te href=700031>สถาบันสตาร์ทอร์ช</te> การเข้าสู่ลาไฮรอยจำเป็นต้องผ่านการตรวจสอบอย่างเข้มงวด แบล็กชอร์เลยจัดการให้คุณเข้าไปในฐานะ \"นักเรียน\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "จดหมายตอบรับนี้เป็นของตัวคุณในอดีต ซึ่งยังคงใช้งานได้และมอบสิทธิ์ในการผ่านเข้าไปยังลาไฮรอย กรุณาเก็บไว้ให้ดีด้วย",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2420,
+              "PlotLineKey": "ขอบคุณที่ช่วยเตรียมไว้ให้นะ",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "งั้นธีมในการเดินทางครั้งนี้ก็คือ \"หวนคืนสู่รั้วโรงเรียน\" งั้นสินะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "เมื่อคุณเข้าสู่ลาไฮรอย ฉันจะติดต่อคุณไม่ได้ แต่ฉันจะอยู่ที่นี่เหมือนเดิม รอคุณเอาเรื่องราวใหม่ๆ มาเล่าให้ฉันฟัง",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2421,
+              "PlotLineKey": "ไม่ต้องห่วง ทุกอย่างจะต้องเรียบร้อยดี",
+              "PlayVoice": false,
+              "JumpToId": 24
+            },
+            {
+              "TextId": 2422,
+              "PlotLineKey": "ฉันอาจจะหาทางวาร์ปกลับมาหาเธอก็ได้นะ",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "อื้ม... ดูแลตัวเองด้วยนะ",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "หืม...? ถ้าทำได้ก็ดีสิ",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Chisa",
+          "PlotLineKey": "ขอโทษด้วยนะที่มาช้า...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "...ได้เวลาออกเดินทางแล้ว",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 36,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Shorekeeper อธิบายสถานการณ์เกี่ยวกับลาไฮรอยให้คุณฟัง ที่นั่นไม่มีเซนติเนลที่คอยชี้นำอารยธรรม ความถี่ที่หายไปของคุณอาจจะเกี่ยวข้องกับ \"พายุสุญตา\" ซึ่งเป็นปรากฏการณ์คลื่นกัดกร่อนที่เธรโนเดียนนำมา และ \"สหพันธ์สเปซเทรค\" นับว่าเป็นแนวหน้าของโลกในการวิจัยเกี่ยวกับการรักษาเสถียรภาพความถี่ เมื่อไปที่นั่นอาการของคุณอาจจะได้รับการรักษา สุดท้ายเธอได้มอบ \"จดหมายตอบรับ\" ฉับบหนึ่งแก่คุณ... ครั้งนี้คุณมุ่งหน้าไปยังสถาบันสตาร์ทอร์ชในฐานะนักเรียน",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_9"
+      "Title": "ติดตาม Shorekeeper ไปยังอุโมงค์มิติ"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_27"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Namipon",
+          "PlotLineKey": "โอ้ว... ในที่สุดวันนี้ก็มาถึง",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Namipon",
+          "PlotLineKey": "ปรับเทียบพิกัดทั้งหมดแล้ว ทุกคนถึงที่หมายปลอดภัยแน่นอน!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "อุโมงค์มิติเตรียมพร้อมแล้ว... แต่ความกว้างของอุโมงค์รองรับได้แค่ทีละคน",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Chisa",
+          "PlotLineKey": "งั้น... ให้ฉันไปก่อนก็แล้วกัน",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Namipon, Shorekeeper... ขอบคุณนะ ที่ช่วยดูแลฉันอย่างดี",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Namipon",
+          "PlotLineKey": "โอ๊ย ไม่ต้องจริงจังขนาดนั้นหรอก ไว้วันหยุดก็แวะมาหากันได้นี่นา",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Chisa",
+          "PlotLineKey": "...ก็ได้ สัญญาว่าจะแวะมาบ่อยๆ นะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Chisa",
+          "PlotLineKey": "ถ้าอย่างนั้น... {PlayerName} ไว้เจอกันที่สถาบันนะ",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2462,
+              "PlotLineKey": "แล้วเจอกัน",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "อุโมงค์เสถียรดี เธอจะไปถึงโดยสวัสดิภาพ",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2463,
+              "PlotLineKey": "ฉันพร้อมแล้วเหมือนกัน",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "คุณพร้อมแล้วเหรอ? ถ้างั้น...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "{PlayerName}... เดินทางปลอดภัย",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "อื้ม งั้นฉันไปก่อนนะ",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 15,
+          "Speaker": "Narrator",
+          "PlotLineKey": "อุโมงค์มิติผ่านเข้าไปได้แค่คนเดียว หลังจากที่ Chisa เอ่ยขอบคุณ Namipon และ Shorekeeper แล้วก็เริ่มออกเดินทางก่อน เมื่อคุณเอ่ยลา Shorekeeper ก็มุ่งไปสู่อุโมงค์มิติของลาไฮรอย",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_10"
+      "Title": "เดินทางสู่ลาไฮรอย"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_11"
+      "Title": "หลบหนีจากการไล่ล่าของ Voidworm"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_16"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "???",
+          "PlotLineKey": "ต้องหาพื้นที่เหมาะๆ เพื่อใช้เล่นงานมัน...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "ตรงนั้นใช้ได้ไหม?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "???",
+          "PlotLineKey": "ฮ่า ไม่มีปัญหา! เดี๋ยวจัดการเอง",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "???",
+          "PlotLineKey": "เอาล่ะ จังหวะนี้แหละ!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "???",
+          "PlotLineKey": "ฮ่าๆ จัดการอยู่หมัด!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "อาคารตรงนั้นคือ...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "???",
+          "PlotLineKey": "หืม? อ้อ นั่นคือสถาบันสตาร์ทอร์ช จุดหมายของพวกเราไง อลังการสุดๆ เลยใช่ไหมล่ะ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "...ดูใหญ่กว่าที่ฉันคิดไว้ซะอีก",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lynae",
+          "PlotLineKey": "เมื่อกี้มัวแต่ซิ่งน่ะ ยังไม่ทันได้แนะนำตัวเลย ฉันชื่อ Lynae!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lynae",
+          "PlotLineKey": "ฉันเห็นจดหมายตอบรับของคุณแล้ว... เป็นเด็กใหม่สินะ? ชื่ออะไรล่ะ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2511,
+              "PlotLineKey": "{PlayerName}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lynae",
+          "PlotLineKey": "อ๋อโอเค {PlayerName} ฉันจะได้จำไว้",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Lynae",
+          "PlotLineKey": "ตอนนี้ยังไม่ได้ปลอดภัยขนาดนั้น ไว้เราคุยไประหว่างทางดีกว่า",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 14,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Voidworm ตามมาติดๆ คุณและสาวน้อยผมทองที่บังเอิญพบกันต่างร่วมมือกันอย่างดี พวกคุณใช้หินที่ร่วงตกลงมาโจมตีขวาง Voidworm เอาไว้ แล้วหาจังหวะหนี<br>มอเตอร์ไบค์ขับทะลุถ้ำออกมา เบื้องหน้าคือลาไฮรอยที่กว้างใหญ่ สาวน้อยยิ้มให้คุณแล้วแนะนำตัวเอง เธอชื่อ Lynae คุณเองก็บอกชื่อตัวเองกลับไป จากนั้นพวกคุณก็ออกเดินทางสู่สถาบันสตาร์ทอร์ชต่อไป",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "เดินทางสู่ลาไฮรอย"
     }
   ]
 }

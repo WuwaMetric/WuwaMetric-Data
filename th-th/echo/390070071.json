@@ -2,7 +2,7 @@
   "ItemId": 60000235,
   "MonsterId": 390070071,
   "ParentMonsterId": 0,
-  "MonsterName": "นักล่าแอโร",
+  "MonsterName": "Aero Predator",
   "ElementType": [
     4
   ],
@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1FenglieMd00401/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_231_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_231_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_231_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_231_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_235_UI.T_IconMonsterHead732_235_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_231_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_231_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -57,14 +58,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 390070071,
-    "Name": "นักล่าแอโร",
+    "Name": "Aero Predator",
     "TypeDescrtption": "ทาเซ็ตดิสคอร์ด - สายพันธุ์ผิดปกติ",
-    "Intensity": "ระดับคอมมอน",
+    "Intensity": "ระดับทั่วไป",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [ดาเมจคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจแอโร]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. DMG] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายแอโร]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เรียกนักล่าแอโรมาปาลูกดอก ทำดาเมจแอโร",
+    "Descrtption2": "เรียก Aero Predator เพื่อปาลูกดอก สร้างความเสียหายแอโร",
     "Scale": [
       1,
       1,
@@ -132,15 +133,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_235_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_235_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_235_UI.T_MstSkil_235_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20001601,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "18%",
+          "20.7%",
+          "23.4%",
+          "26.1%",
+          "28.8%"
+        ],
+        "Energy": [
+          0.45
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.18
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp",
   "Element": {
     "Id": 4,
     "Name": "แอโร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -160,8 +193,10 @@
         "FetterGroupName": "อสนีสุญญากาศ",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -201,8 +236,10 @@
         "FetterGroupName": "วาโยคำรามหุบผา",
         "AccessId": 202012,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 4,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWind.T_IconElementAttriWind",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Wind.T_IconElementAttri128_Wind"
       },
       "Fetter": {
         "Id": 4,
@@ -231,6 +268,10 @@
       "DefineDescriptions": [
         "โซนาตาจากยุคสมัยที่เลือนหายไป เป็นของราชันที่ยังไม่ทันได้สวมมงกุฎ เสียงบางเสียงดูราวกับถูกลืมเลือนไปแล้ว แต่หากต้องการปลุกให้ตื่นอีกครั้ง บางทีก็เพียงแค่ท่วงทำนองที่คุ้นเคย",
         "โซนาตาที่ป่าเถื่อนและดุดัน เป็นของชีวิตที่คงอยู่และสืบต่อไม่รู้จบ ผู้ที่หลงคิดว่าตนสูงส่งมักไร้ความอดทนต่อเสียงจากผืนป่า จนกว่าจะรู้ตัวว่าเสียงนั้นอยู่ใกล้เพียงปลายหู"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "วาโยคำรามหุบผา": {
@@ -240,7 +281,11 @@
       ],
       "DefineDescriptions": [
         "โซนาตาแห่งความโศกเศร้า เป็นของผู้โดดเดี่ยวที่สูญเสียคู่ครอง เมื่อเสียงเรียกหามิได้รับการตอบสนอง ปีกที่เคยโบยบินบนท้องฟ้าก็ร่วงหล่นสู่พื้นดิน",
-        "โซนาตาที่เลือนลางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์"
+        "โซนาตาที่เลือนรางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

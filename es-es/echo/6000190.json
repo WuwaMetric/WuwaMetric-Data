@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1LuXinJiHaiMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34022_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34022_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_34022_UI.T_IconMonsterHead732_34022_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34022_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34022_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -51,7 +52,8 @@
   "Destructible": true,
   "RedDotDisableRule": 0,
   "FetterGroup": [
-    25
+    25,
+    28
   ],
   "PhantomType": 1,
   "Skill": {
@@ -67,8 +69,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 20,
-    "DescriptionEx": "Transfórmate en Reactor Husk, salta al aire y desata un corte pesado que inflige 351.00% daño de Fusión a los enemigos.<br><br>La Resonadora que tenga este Eco equipado en su ranura principal gana 10.00% Regen. de energía.<br><br>TD: 20s.",
-    "SimplyDescription": "Se transforma en Coraza del Reactor e inflige Daño Fusión al enemigo. Cuando está equipado en la primera ranura, la Regen. de energía del portador aumenta.",
+    "DescriptionEx": "Transfórmate en Coraza del Reactor para saltar al aire y desata un corte pesado que inflige un 351.00% de Daño Fusión a los enemigos.<br>Cuando está equipado en la primera ranura, la Regen. de energía del portador aumenta un 10.00%.<br>REU: 20 s",
+    "SimplyDescription": "Se transforma en Coraza del Reactor para infligir Daño Fusión.\nCuando está equipado en la primera ranura, la Regen. de energía del portador aumenta.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -118,15 +120,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34022_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34022_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34022_UI.T_MstSkil_34022_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28003401,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "195%",
+          "234%",
+          "273%",
+          "312%",
+          "351%"
+        ],
+        "Energy": [
+          4.87
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.95
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -144,10 +178,36 @@
         ],
         "FetterType": 0,
         "FetterGroupName": "Halo de luz estelar",
-        "AccessId": 202029,
+        "AccessId": 202028,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 25,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureWeakness.T_IconElementAttriCureWeakness",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_CureWeakness.T_IconElementAttri128_CureWeakness"
+      },
+      "Fetter": null
+    },
+    {
+      "Group": {
+        "Id": 28,
+        "FetterMap": [
+          {
+            "Key": 2,
+            "Value": 282
+          },
+          {
+            "Key": 5,
+            "Value": 285
+          }
+        ],
+        "FetterType": 0,
+        "FetterGroupName": "Espuma cromática",
+        "AccessId": 202030,
+        "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 28,
+        "FetterElementColor": "FFFFFF00",
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA2.T_IconElementAttriFireA2",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA2.T_IconElementAttri128_FireA2"
       },
       "Fetter": null
     }
@@ -155,12 +215,30 @@
   "FetterDetails": {
     "Halo de luz estelar": {
       "EffectDescriptions": [
-        "Bonif. de curación + 10%.",
-        "Al curar a una Resonadora en el equipo, cada 1% de Tasa de Acumulación de Disonancia Tácita otorga un aumento de 0.2% ATK a todas las Resonadoras del equipo durante 4s, hasta 25%. Los efectos del mismo nombre no se pueden acumular."
+        "Bonif. de curación +10%",
+        "Al restaurar PS a los personajes del equipo, cada 1% de Eficiencia de Desentono del portador aumenta el ATQ de los personajes del equipo en un 0.2% durante 4 s, hasta un máximo del 25%. Los efectos del mismo nombre no se acumulan."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
+      ]
+    },
+    "Espuma cromática": {
+      "EffectDescriptions": [
+        "Daño Fusión +10%",
+        "Al aplicar Estallido de fusión a los enemigos, el portador obtiene los siguientes efectos:<br>· Su Daño Fusión aumenta un 10% durante 15 s.<br>· Al lanzar la Habilidad Outro, el Daño Fusión del personaje entrante aumenta un 25% durante 15 s."
+      ],
+      "DefineDescriptions": [
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
+        "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

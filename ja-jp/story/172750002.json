@@ -1,0 +1,598 @@
+{
+  "Id": 172750002,
+  "Name": "耳元はようやく静かに",
+  "Description": "機沈みの淵は本来、残像を収容するための牢獄だ。しかし、その深部から人の声が聞こえてきた……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 172750002,
+  "ShowQuestList": [],
+  "QuestDesc": "機沈みの淵は本来、残像を収容するための牢獄だ。しかし、その深部から人の声が聞こえてきた……",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 172750003,
+      "PreQuestName": "Quest_172750003_QuestName_172_2"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "「助け声」が聞こえた場所を調べる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "？？？",
+          "PlotLineKey": "だ、誰か……助けてくれ……！うぅ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "アブ",
+          "PlotLineKey": "{PlayerName}、あっちから助けを呼ぶ声がするぞ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=こんなところに人が……？迷い込んだのかもしれないな。様子を見に行こう。;Female=こんなところに人が……？迷い込んだのかもしれない。見に行こう。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "「助け声」が聞こえた場所を調べる"
+    },
+    {
+      "Title": "追放者の言う「兄貴」を探す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "来るな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "追放者の次兄",
+          "PlotLineKey": "兄貴、あんた……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "追放者の若者",
+          "PlotLineKey": "一緒に出るんじゃなかったのかよ、兄貴……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "追放者の次兄",
+          "PlotLineKey": "頼む、兄貴を説得してくれ！ ここに残るなんて言い出したんだ……こんな場所にいられるかよ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 54,
+              "PlotLineKey": "{Male=何があった？;Female=何があったの？}",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 55,
+              "PlotLineKey": "{Male=みんな、あんたを心配してる。;Female=みんな、あなたを心配してるよ。}",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "俺はもう外へは出られない。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "分かってる……でも、もう外へは出られないんだ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "俺はかつて残星組織のアーティファイサーだった。奴らから離れれば本来の自分に戻れると思っていた……だが、この身体はすでに残星組織によってこんな姿に作り変えられていたんだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "身体の中で響く狂った声が、ずっと俺を苦しめている。もう長くはもたない……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "あんたが{PlayerName}だな。残星組織にいた頃から、その名は何度も耳にしていた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "来い、俺と決闘しろ。いや……俺と決闘してくれ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "追放者の次兄＆追放者の若者",
+          "PlotLineKey": "兄貴っ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "……もう覚悟は決まってる。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "囚われた人物と会話"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "ひ、人だ……！助けてくれ！ここ、残像だらけなんだ……怖くてたまらねぇ、助けてくれ……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=残像を閉じ込めている重要施設だ。なんでこんなところにいるんだ？;Female=残像を閉じ込めている重要施設なの。どうしてここにいるの？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "来たくて来たわけじゃねぇよ！俺たち、残星組織の連中から逃げようとしてただけなんだ……そしたら、まさかこんなところに……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "頼む、ここから出してくれ……！兄貴たちを探しに行かなきゃならないんだ、あの人たちに何かあったら……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "アブ",
+          "PlotLineKey": "どうする？あそこ、仕掛けがあるみたいだけど……助け出すか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=少し怪しいな。だが、ここは危険すぎる。このまま一人で放っておくのもまずい。;Female=少し怪しい。でも、ここは危険すぎる。このまま一人にしておくわけにもいかない。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "そ、そうそう！安心してくれよ、ちょっと顔が怖ぇだけなんだって……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=（まずは解放する方法を探そう。）;Female=（まずは助け出す方法を探そう。）}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "追放者の若者を救出する"
+    },
+    {
+      "Title": "怒った追放者と戦う"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "怒った追放者",
+          "PlotLineKey": "誰だ！？来るな！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=落ち着け。;Female=落ち着いて。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=落ち着いたか？;Female=落ち着いた？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "落ち着いた追放者の次兄",
+          "PlotLineKey": "はぁ……はぁ……悪かった。さっきは頭に血が上ってて、ちゃんと周りが見えてなかった……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 41,
+              "PlotLineKey": "{Male=どうしてここにいる？;Female=どうしてここにいるの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "落ち着いた追放者の次兄",
+          "PlotLineKey": "兄貴を追って来たんだよ。なのに兄貴、俺の顔を見るなり逃げちまってさ……結局追いつけないまま、この玄方界に閉じ込められたんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=どうやら、あんたも迷い込んだみたいだな。;Female=どうやら、あなたも迷い込んだみたいね。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "落ち着いた追放者の次兄",
+          "PlotLineKey": "俺もって……他にもいるのか？ まさか弟に会ったのか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=もうあんたたちを探しに動いてるはずだ。;Female=もうあなたたちを探しに行ってると思う。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "落ち着いた追放者の次兄",
+          "PlotLineKey": "あいつが無事なら、それでいい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "落ち着いた追放者の次兄",
+          "PlotLineKey": "……笑える話だよな。前はあいつらと一緒にいるの、正直うるせぇって思ってた。弟はもっといい暮らしがしたいって騒ぐし、兄貴は兄貴で妙なことばっか言ってて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "落ち着いた追放者の次兄",
+          "PlotLineKey": "今は、あいつらと一緒にここを出られれば、それでいい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "落ち着いた追放者の次兄",
+          "PlotLineKey": "助かった。俺もあいつらを探しに行く。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "残星組織のアーティファイサーを戦う"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "追放者の次兄＆追放者の若者",
+          "PlotLineKey": "兄貴……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "ああ……まだいたのか……すまなかったな。お前たちを連れてくるべきじゃなかった……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "{PlayerName}、こいつらをここから逃がしてやってくれないか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=分かった。;Female=うん、分かった。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "お前たち、もう行け。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "追放者の次兄",
+          "PlotLineKey": "何言ってんだよ、兄貴も一緒に帰るんだろ……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "追放者の若者",
+          "PlotLineKey": "そうだよ、兄貴……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "もういいんだ……最後に、お前たちが無事でいてくれれば、それでいい……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "耳元の声も……ようやく静かになった……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（……）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（……今はそっとしておこう。）",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "1番演者",
+          "PlotLineKey": "……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "2番演者",
+          "PlotLineKey": "兄貴……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "ここに迷い込んだ時点で、もう自分が長くないことは分かっていた……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "残像を倒せば倒すほど、俺自身もあれに近づいていく……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "残星組織の兄貴",
+          "PlotLineKey": "あいつらだけは傷つけたくない……俺の弟たちなんだ……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "追放者の言う「兄貴」を探す"
+    },
+    {
+      "Title": "追放者の言う「兄貴」を探す"
+    },
+    {
+      "Title": "追放者の言う「兄貴」を探す"
+    },
+    {
+      "Title": "他の追放者を探す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "怒った追放者の次兄",
+          "PlotLineKey": "クソ、クソっ……！どうやっても出られねぇ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "怒った追放者の次兄",
+          "PlotLineKey": "この仕掛け……いったい何なんだ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "囚われた追放者を救出する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=これでいい。;Female=これで大丈夫。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "ありがとう、ほんと助かった……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=さて、事情を聞かせてくれ。なんでこんな場所にいた？残星組織の件も含めてな。;Female=じゃあ事情を聞かせて。なんでこんな場所にいたの？残星組織のことも含めて。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "お、俺もよく分かってねぇんだよ。ただ兄貴についてきただけで……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "そうだ、兄貴はすげぇんだ。力も強いし、何やらせても頼りになる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "俺と次兄を残像から助けてくれたのも兄貴なんだ。それから俺たち、兄貴についてくって決めた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "昔は残星組織にいたから関わんなって兄貴は言ってた。でもさ、俺たちにとっちゃ兄貴は兄貴なんだよ。だからずっとついてった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "そのあと、兄貴を元の組織に連れ戻そうって連中が来てさ。追い回されてるうちにここへ入り込んじまって、はぐれたんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "ほんっと最悪だったんだぞここ！残像ばっかで死ぬかと思ったし……なのにあんた、散歩みたいに歩いてるしさ……いったい何者なんだよ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=俺は残星組織を追ってる。;Female=私は残星組織を追っているの。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "残星組織を追ってる……すげぇ……待てよ、兄貴がそんな奴の話してたような……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "怯えた追放者の若者",
+          "PlotLineKey": "あ、あんたがあの{PlayerName}か！？ヤバいヤバいヤバいって！じゃあな！……いや、もう二度と会わねぇ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "怯えた追放者は煙幕玉を投げると、そのまま一目散に逃げ去っていった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "アブ",
+          "PlotLineKey": "あれ？なんで急に逃げちゃうんだ？まだ話の途中だったのに。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=また会うかもしれないな。「次兄」と「兄貴」の話もしていた。少し周りを探してみよう。;Female=また会うかもしれないね。「次兄」と「兄貴」の話もしてたし、少し周りを探してみよう。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,17 +1,17 @@
 {
   "Id": 340000260,
-  "Name": "Stay tuned",
+  "Name": "名もない探索者",
   "RarityId": 3,
   "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34026_UI.png",
-  "BigIcon": "0",
+  "BigIcon": "/Game/Aki/UI/UIResources/Common/Image/ImgBoss/T_Boss_34260_1.T_Boss_34260_1",
   "Tachine": "/Game/Aki/UI/UIResources/UiSingleTower/Image/T_UiSingleTowerMonster1_UI.T_UiSingleTowerMonster1_UI",
   "ElementIdArray": [
     4
   ],
   "MonsterEntityID": "branch3.1_670_Monster_Branch3.1_003",
   "MonsterPose": "0",
-  "UndiscoveredDes": "Stay tuned",
-  "DiscoveredDes": "Stay tuned",
+  "UndiscoveredDes": "凍てつく大地の底に封印された旧日の残骸にして、己を閉ざす囚人。",
+  "DiscoveredDes": "この敵は<span style=\"color:#c7ffed\";>気動ダメージ</span>の<span style=\"color:#ffd12f;\" class=\"font-bold\">耐性が高い</span>。<br>名もない探索者にスタック可能な【密集協和・インターフェア】効果の上限数が2増加。<br>名もない探索者は、【密集協和・オフセット】状態時に協和破壊されると、追加で【密集協和・インターフェア】を1スタック付与される。<br>【密集協和・インターフェア】1スタックにつき、名もない探索者が受ける最終ダメージが4％アップ。<br>宇宙ステーションは流星のごとく墜落し、その時代が抱いた夢とともに、大地の奥深くへと葬られた。<br>探索者もまた、その夢を胸に抱いた者の一人であり、かつては天外へと歩みを進め、星海を渡り歩いた。<br>しかし今やヴォイドマターに侵され、闇に身を潜めている。<br>最後の力と理性が失われるその瞬間まで、彼は震える手で機体の扉を固く閉ざし、永遠の静寂に身を委ねた。",
   "PerchId": [
     13
   ],
@@ -920,14 +920,19 @@
     }
   },
   "Rarity": "怒涛級",
+  "Element": {
+    "Id": 4,
+    "Name": "気動",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+  },
   "Detection": {
     "Id": 340000260,
-    "BlueprintType": "branch3.1_670_Monster_Branch3.1_003",
-    "MarkId": 380102,
+    "BlueprintType": "branch3.1_670_Monster_Branch3.1_004",
+    "MarkId": 5042,
     "Name": "MonsterInfo_340000260_Name",
     "ShowReward": 7130,
     "BlueprintTypeList": [
-      "branch3.1_670_Monster_Branch3.1_003"
+      "branch3.1_670_Monster_Branch3.1_004"
     ],
     "EntityConfigId": 0,
     "DangerType": 2,
@@ -954,6 +959,20 @@
       "WorldLevelBonusId": 201001
     },
     "MonsterPropExtraRateId": 0,
-    "MonsterPropGrowthId": 3001
+    "MonsterPropGrowthId": 3001,
+    "FightMusics": {
+      "Type": "SwitchByTag",
+      "Element": [
+        {
+          "FightMusic": "boss_spaceman_p1",
+          "ActivateTag": "怪物.c230fb21.a64d95de"
+        },
+        {
+          "FightMusic": "boss_spaceman_p2",
+          "ActivateTag": "怪物.c230fb21.c123e67f"
+        }
+      ]
+    },
+    "FightMusicBanRadioMusic": true
   }
 }

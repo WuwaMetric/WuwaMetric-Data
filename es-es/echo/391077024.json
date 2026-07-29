@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1GuangtankeMd00501/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Apariencia Fantasma",
   "AttributesDescription": "Desbloquea la Apariencia Fantasma del Eco correspondiente.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_1007_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_1002_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_1002_UI_png.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_1007_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_1007_UI.T_IconMonsterHead732_1007_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_1002_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_1002_UI_png.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -85,7 +86,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "Se transforma en Guardián Rocafirme y entra en un estado de desvío. Cuando te ataquen, inflige Daño Espectro igual al 8.29% de los PS máx. del personaje y realiza un ataque de seguimiento que inflige Daño Espectro igual al 8.29% de los PS máx. del personaje.<br>Usa de nuevo la Habilidad de Eco para salir de la transformación.<br>Si el ataque recibido es un ataque de <color=Highlight>Habilidad especial</color>, interrumpe la <color=Highlight>Habilidad especial</color> del enemigo, gana un Escudo igual al 30% de los PS máx. y realiza un ataque de seguimiento en dos etapas, cada uno infligiendo Daño Espectro igual al 5.52% de los PS máx. del personaje. Estos ataques de seguimiento lanzan simultáneamente tres ondas rompedoras de tierra, cada una infligiendo Daño Espectro igual al 4.59% de los PS máx. del personaje.<br>REU: 15 s",
+    "DescriptionEx": "Transfórmate en Guardián Rocafirme y entra en un estado de desvío. Cuando te ataquen, inflige Daño Espectro igual al 8.29% de los PS máx. del personaje y realiza un ataque de seguimiento que inflige Daño Espectro igual al 8.29% de los PS máx. del personaje.<br>Usa de nuevo la Habilidad de Eco para salir de la transformación.<br>Si el ataque recibido es un ataque de <color=Highlight>Habilidad especial</color>, interrumpe la <color=Highlight>Habilidad especial</color> del enemigo, gana un Escudo igual al 30% de los PS máx. y realiza un ataque de seguimiento en dos etapas, cada uno infligiendo Daño Espectro igual al 5.52% de los PS máx. del personaje. Estos ataques de seguimiento lanzan simultáneamente tres ondas rompedoras de tierra, cada una infligiendo Daño Espectro igual al 4.59% de los PS máx. del personaje.<br>REU: 15 s",
     "SimplyDescription": "Se transforma en Guardián Rocafirme para entrar en una postura de desvío. Contraataque cuando le golpeen con una <color=Highlight>Habilidad especial</color> para interrumpir las <color=Highlight>Habilidades especiales</color> enemigas y causar Daño Espectro basado en los PS máx..",
     "IfCounterSkill": true,
     "CurLevelDescriptionEx": [
@@ -137,15 +138,137 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_245_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_245_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_245_UI.T_MstSkil_245_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20102201,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "PS",
+        "RateLv": [
+          "3.45%",
+          "3.97%",
+          "4.49%",
+          "5.01%",
+          "5.52%"
+        ],
+        "Energy": [
+          1.06
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.3533
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20102202,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "PS",
+        "RateLv": [
+          "2.87%",
+          "3.31%",
+          "3.74%",
+          "4.17%",
+          "4.6%"
+        ],
+        "Energy": [
+          0.88
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.424
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 20102211,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "PS",
+        "RateLv": [
+          "5.18%",
+          "5.96%",
+          "6.73%",
+          "7.51%",
+          "8.29%"
+        ],
+        "Energy": [
+          1.59
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.636
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 4,
+        "Id": 20102207,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "PS",
+        "RateLv": [
+          "5.18%",
+          "5.96%",
+          "6.73%",
+          "7.51%",
+          "8.29%"
+        ],
+        "Energy": [
+          1.59
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.636
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -165,8 +288,10 @@
         "FetterGroupName": "Rejuvenecedor brillante",
         "AccessId": 202015,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 7,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCure.T_IconElementAttriCure",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cure.T_IconElementAttri128_Cure"
       },
       "Fetter": {
         "Id": 7,
@@ -206,8 +331,10 @@
         "FetterGroupName": "Luz celestial",
         "AccessId": 202014,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 5,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Light.T_IconElementAttri128_Light"
       },
       "Fetter": {
         "Id": 5,
@@ -240,6 +367,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Luz celestial": {
@@ -250,6 +381,10 @@
       "DefineDescriptions": [
         "Una Sonata con una melodía simple y armónica. Para Errante que está de vuelta en el viaje, es lo más apropiado para ajustar el ritmo de la batalla.",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

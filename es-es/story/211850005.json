@@ -1,0 +1,103 @@
+{
+  "Id": 211850005,
+  "Name": "Sol y árbol",
+  "Description": "A medida que avanza la Iniciativa Lumen, los árboles ancestrales contaminados han vuelto a la normalidad, y los Solistirpes parecen interesados en ellos...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850005,
+  "ShowQuestList": [],
+  "QuestDesc": "A medida que avanza la Iniciativa Lumen, los árboles ancestrales contaminados han vuelto a la normalidad, y los Solistirpes parecen interesados en ellos...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 184850008,
+        "ChildQuestId": 2
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Habla con los estudiantes."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Actor N.º 1",
+          "PlotLineKey": "Nunca había visto nada igual...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Nunca había visto nada igual...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 8,
+              "PlotLineKey": "¿Has encontrado algo?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Con los avances de la Iniciativa Lumen, los árboles ancestrales contaminados están empezando a recuperarse. Además, a los Solistirpes les encantan.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Nunca los había visto tan interesados en las plantas, con la excepción de los Solisárboles del Bosque Bjartr... ¡Esto es digno de ser documentado!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Si encuentras algún Solistirpe cerca de un árbol ancestral contaminado, ¿podrías echarle unas fotos y enviármelas?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 9,
+              "PlotLineKey": "Ya verás qué fotones te envío.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 10,
+              "PlotLineKey": "¿Cuánto vas a pagarme?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Si me traes suficientes fotos, te pagaré por ellas.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Nabby",
+          "PlotLineKey": "Muchas gracias. Si contara con suficiente material fotográfico, mi investigación del ecosistema avanzaría mucho.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

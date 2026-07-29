@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1ShihuaxiMd00101/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_291_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_291_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_291_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_291_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_295_UI.T_IconMonsterHead732_295_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_291_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_291_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -57,14 +58,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 390077028,
-    "Name": "กิ้งก่าพ่นไฟ",
+    "Name": "Viridblaze Saurian",
     "TypeDescrtption": "สัตว์กลายพันธุ์",
     "Intensity": "ระดับอีลีท",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [ดาเมจคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจฟิวชัน]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. DMG] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายฟิวชัน]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เรียกกิ้งก่าศิลาโตเต็มวัยมาพ่นลมหายใจ แต่ละครั้งจะทำดาเมจฟิวชันใส่ศัตรู",
+    "Descrtption2": "เรียกกิ้งก่าศิลาโตเต็มวัยมาพ่นลมหายใจ แต่ละครั้งจะสร้างความเสียหายฟิวชันใส่ศัตรู",
     "Scale": [
       0.800000011920929,
       0.800000011920929,
@@ -132,15 +133,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_295_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_295_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_295_UI.T_MstSkil_295_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20003001,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "10.7%",
+          "12.3%",
+          "13.91%",
+          "15.51%",
+          "17.12%"
+        ],
+        "Energy": [
+          0.26
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.107
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.webp",
   "Element": {
     "Id": 2,
     "Name": "ฟิวชัน",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -160,8 +193,10 @@
         "FetterGroupName": "เมฆต้องแสงจันทร์",
         "AccessId": 202017,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 8,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCloud.T_IconElementAttriCloud",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Cloud.T_IconElementAttri128_Cloud"
       },
       "Fetter": {
         "Id": 8,
@@ -176,7 +211,7 @@
         "EffectDescriptionParam": [
           "30%"
         ],
-        "EffectDefineDescription": "โซนาตาที่เลือนลางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์",
+        "EffectDefineDescription": "โซนาตาที่เลือนรางและจับต้องไม่ได้ เป็นของผู้หลงทางท่ามกลางหมอกเยือกแข็ง ภาพลวงตานั้นเย็นยะเยือกกว่าความจริงหลายเท่า การเอื้อมมือแตะเพียงเบาๆ อาจหมายถึงการจมอยู่ในฝันนิรันดร์",
         "Priority": 8
       }
     },
@@ -197,8 +232,10 @@
         "FetterGroupName": "รอยแยกหลอมเหลว",
         "AccessId": 202016,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 2,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Fire.T_IconElementAttri128_Fire"
       },
       "Fetter": {
         "Id": 2,
@@ -228,6 +265,10 @@
       "DefineDescriptions": [
         "???",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "รอยแยกหลอมเหลว": {
@@ -238,6 +279,10 @@
       "DefineDescriptions": [
         "โซนาตาที่สงบใจและมั่นคง เป็นของผู้มีเมตตาที่ยึดมั่นในตนเองและหลักแห่งความถูกต้อง ระฆังและฆ้องมิใช่เพียงเครื่องดนตรี แต่ยังเป็นสัญลักษณ์แห่งพิธีและระเบียบ ผู้ที่ปฏิบัติตามมารยาทและกฎแห่งธรรม ย่อมหลีกพ้นจากภัยพิบัติทั้งปวง",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

@@ -1,42 +1,187 @@
 {
   "Id": 197750002,
-  "Name": "Quest_197750002_QuestName_197_1",
-  "Description": "Quest_197750002_QuestDesc_197_1",
+  "Name": "Vollgas! Tempo & Blitz!",
+  "Description": "Aufgrund der Verwendung zu vieler Studentendaten beim Training des Systems ist die Entwicklung des Expeditionsmotorrads ins Stocken geraten. Kinova vom Biomatikclub wendet sich an dich und bittet um deine Unterstützung.",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 197750002,
   "ShowQuestList": [],
-  "QuestDesc": "Quest_197750002_QuestDesc_197_1",
+  "QuestDesc": "Aufgrund der Verwendung zu vieler Studentendaten beim Training des Systems ist die Entwicklung des Expeditionsmotorrads ins Stocken geraten. Kinova vom Biomatikclub wendet sich an dich und bittet um deine Unterstützung.",
   "Conditions": [],
   "Chapters": [
+    {
+      "Title": "Begib dich zu den angegebenen Koordinaten."
+    },
+    {
+      "Title": "Sprich mit Kinova"
+    },
     {
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "???",
-          "PlotLineKey": "Event_BCJSYJQ_1_1",
+          "Speaker": "Kinova",
+          "PlotLineKey": "Oh, hey, {PlayerName}! Echt total cool, {Male=den Leerenwurmreiter;Female=die Leerenwurmreiterin} endlich persönlich kennenzulernen. Ich bin Kinova, das Mitglied des Biomatikclubs, das dich kontaktiert hat!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "???",
-          "PlotLineKey": "Event_BCJSYJQ_1_2",
+          "Speaker": "Kinova",
+          "PlotLineKey": "Und das hier ist der Trainingssimulator, an dem wir gearbeitet haben: das Heuristische Expeditions-Roboter-Motorrad – Eingebettete Sentienz, Modell II. Es läuft mit ziemlich fortschrittlicher KI und VR.",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "???",
-          "PlotLineKey": "Event_BCJSYJQ_1_3",
+          "Speaker": "Kinova",
+          "PlotLineKey": "Die meisten von uns nennen es einfach H.E.R.M.E.S. Du weißt schon, das Akronym.",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "???",
-          "PlotLineKey": "Event_BCJSYJQ_1_4",
+          "Speaker": "Kinova",
+          "PlotLineKey": "Aber ehrlich gesagt … trotz all der Arbeit, die wir hineingesteckt haben, ist es extrem wählerisch geworden, was seine Fahrer angeht. In letzter Zeit kann es kein regulärer Fahrer mehr starten. Ich glaube, wir haben es mit zu vielen Studentendaten trainiert …",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 25,
+              "PlotLineKey": "Und warum ich?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 26,
+              "PlotLineKey": "Ich bin doch auch nur {Male=ein regulärer Student;Female=eine reguläre Studentin}.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Na komm schon, jeder hat doch gehört, was du und Lynae geschafft habt! Wenn selbst {Male=der legendäre Leerenwurmreiter;Female=die legendäre Leerenwurmreiterin} nicht mit diesem Ding klarkommt, dann niemand.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Nur nicht so bescheiden. Jeder hat doch gehört, was du und Lynae geschafft habt! Wenn selbst {Male=der legendäre Leerenwurmreiter;Female=die legendäre Leerenwurmreiterin} nicht mit diesem Ding klarkommt, dann niemand.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Wir sind nur noch einen Schritt davon entfernt, unseren Test abzuschließen. Kannst du uns bitte, bitte helfen?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 27,
+              "PlotLineKey": "Was genau soll ich tun?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 28,
+              "PlotLineKey": "Könntest du mir bitte zuerst die Regeln erklären?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Es ist ganz leicht. Du fährst einfach mit unserem Simulator Rennen. Ich habe ihn entwickelt, um Fahrer für reale Rennstreckenbedingungen zu trainieren, aber in einer absolut sicheren Umgebung.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Für H.E.R.M.E.S. ist das Rennen mit einem Fahrer Teil seines Kerncodes. Es hat nur auf den besten Partner gewartet!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Und auf der Strecke könntest du auf seltsame Interferenzen stoßen. Das sind nur Überreste von Trainingsdaten, die sich in der Simulation manifestieren.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Aber keine Sorge, H.E.R.M.E.S. passt die Fähigkeiten an jeden Fahrer individuell an. Du kannst deine ganz eigenen Angriffskombinationen auf sie loslassen!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 29,
+              "PlotLineKey": "Es gibt also noch andere Fahrer?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Ja! Beim Stresstest – bevor H.E.R.M.E.S. so wählerisch wurde – habe ich einige Spitzenfahrer aus der Akademie eingeladen. Ein paar davon kennst du vielleicht sogar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Je besser du fährst, desto mehr erwärmt sich H.E.R.M.E.S. für dich. Dadurch werden die Fähigkeitsdaten anderer Fahrer freigeschaltet, sodass du ganz neue Stile ausprobieren kannst.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Und lass dich von seiner Einstellung nicht abschrecken. H.E.R.M.E.S. verfügt über alle Funktionen, die du brauchst. Schließlich ist es eine gemeinsame Entwicklung der Gesellschaft für Alternative Therapie der Psychologischen Schwelle und uns. Das wird also garantiert ein schönes Rennerlebnis!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Ich habe alle Lahai-Roi-Geländedaten geladen, die ich finden konnte, sodass die Strecken unglaublich realistisch sind.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Und das Beste daran? Da es sich nur um einen Simulator handelt, bekommst du niemals einen Strafzettel von Herrn S.I.G.M.A.!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 30,
+              "PlotLineKey": "Klingt spaßig.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 31,
+              "PlotLineKey": "Dann probiere ich es mal.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Super! Unser Club ist dir zu tiefstem Dank verpflichtet! Dann steig jetzt auf H.E.R.M.E.S. und mach dich auf deine einzigartige Reise!",
           "PlayVoice": false,
           "Options": []
         }
@@ -46,168 +191,61 @@
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_1",
+          "Speaker": "???",
+          "PlotLineKey": "Hallo, {PlayerName}! Willst du den Nervenkitzel des Fahrens in völliger Sicherheit erleben? Dann probier doch mal unseren Motorradsimulator aus!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_2",
+          "Speaker": "???",
+          "PlotLineKey": "Es handelt sich um ein KI-gestütztes Trainingssystem, das wir, der Biomatikclub, gemeinsam mit der Gesellschaft für Alternative Therapie der Psychologischen Schwelle entwickelt haben. Derzeit suchen wir Testfahrer!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_3",
+          "Speaker": "???",
+          "PlotLineKey": "Um ehrlich zu sein, hat der Simulator ein gewisses Temperament. Er ist sehr wählerisch, was seine Fahrer angeht. Genau deshalb wäre {Male=ein erfahrener Fahrer;Female=eine erfahrene Fahrerin} wie du perfekt!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_4",
+          "Speaker": "???",
+          "PlotLineKey": "Ich habe dir die Koordinaten geschickt. Diese neue Version ist noch unter Verschluss, es erwartet dich also ein ganz besonderes Erlebnis!",
           "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 25,
-              "PlotLineKey": "Event_BCJSYJQ_3_5",
-              "PlayVoice": false,
-              "JumpToId": 5
-            },
-            {
-              "TextId": 26,
-              "PlotLineKey": "Event_BCJSYJQ_3_6",
-              "PlayVoice": false,
-              "JumpToId": 6
-            }
-          ]
-        },
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
         {
-          "Id": 5,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_7",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 6,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_8",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 7,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_9",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 27,
-              "PlotLineKey": "Event_BCJSYJQ_3_10",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 28,
-              "PlotLineKey": "Event_BCJSYJQ_3_11",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 8,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_12",
+          "Id": 1,
+          "Speaker": "???",
+          "PlotLineKey": "Hallo, {PlayerName}! Willst du den Nervenkitzel des Fahrens in völliger Sicherheit erleben? Dann probier doch mal unseren Motorradsimulator aus!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 9,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_13",
+          "Id": 2,
+          "Speaker": "???",
+          "PlotLineKey": "Es handelt sich um ein KI-gestütztes Trainingssystem, das wir, der Biomatikclub, gemeinsam mit der Gesellschaft für Alternative Therapie der Psychologischen Schwelle entwickelt haben. Derzeit suchen wir Testfahrer!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 10,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_14",
+          "Id": 3,
+          "Speaker": "???",
+          "PlotLineKey": "Um ehrlich zu sein, hat der Simulator ein gewisses Temperament. Er ist sehr wählerisch, was seine Fahrer angeht. Genau deshalb wäre {Male=ein erfahrener Fahrer;Female=eine erfahrene Fahrerin} wie du perfekt!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 11,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_15",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 29,
-              "PlotLineKey": "Event_BCJSYJQ_3_16",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 12,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_17",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 13,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_18",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 14,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_19",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 15,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_20",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 16,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_21",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 30,
-              "PlotLineKey": "Event_BCJSYJQ_3_22",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 31,
-              "PlotLineKey": "Event_BCJSYJQ_3_23",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 17,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_24",
+          "Id": 4,
+          "Speaker": "???",
+          "PlotLineKey": "Ich habe dir die Koordinaten geschickt. Diese neue Version ist noch unter Verschluss, es erwartet dich also ein ganz besonderes Erlebnis!",
           "PlayVoice": false,
           "Options": []
         }

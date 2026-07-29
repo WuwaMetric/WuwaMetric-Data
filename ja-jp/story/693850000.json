@@ -1,0 +1,495 @@
+{
+  "Id": 693850000,
+  "Name": "忘れられないあの瞳",
+  "Description": "物資を整理していた研究員は何やら困っているようだ。彼を手伝おう。",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 693850000,
+  "ShowQuestList": [],
+  "QuestDesc": "物資を整理していた研究員は何やら困っているようだ。彼を手伝おう。",
+  "Conditions": [],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ミザール",
+          "PlotLineKey": "こんにちは。君は物資の整理を手伝いに来たボランティアかな？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 18,
+              "PlotLineKey": "{Male=ああ。;Female=ええ。}",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 19,
+              "PlotLineKey": "{Male=ただ通りかかっただけだ。;Female=ただ通りかかっただけ。}",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "ミザール",
+          "PlotLineKey": "ここまでの道は歩きにくかっただろう。遠いところをお疲れ様。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 3,
+          "Speaker": "ミザール",
+          "PlotLineKey": "そうか。今、時間はあるかな？",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "ミザール",
+          "PlotLineKey": "僕はヴォイドマター学部の講師、ミザール。友人であるアルコルの遺品探しを、手伝ってくれる人を探しているんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "ミザール",
+          "PlotLineKey": "生前、彼女とは共同でプロジェクトを進めていてね。今になって当時の資料が必要になったんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "ミザール",
+          "PlotLineKey": "だが、アルコルのパソコンはパスワードでロックされていて開けられない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "ミザール",
+          "PlotLineKey": "パスワードのヒントは「私の秘密」……だが、僕にはまったく見当がつかない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "ミザール",
+          "PlotLineKey": "だから、彼女の遺品の中に手がかりがないか探したいんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "ミザール",
+          "PlotLineKey": "ただ、ここはガラクタの山だ。一人ではいつまでかかるかわからない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "ミザール",
+          "PlotLineKey": "ここでずっと待っていたが、通りかかったのは君だけだった……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "ミザール",
+          "PlotLineKey": "手伝ってくれないだろうか？もちろん報酬は払う。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 20,
+              "PlotLineKey": "わかった。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 21,
+              "PlotLineKey": "{Male=わるいが、用事があるから。;Female=わるいけど、用事があるから。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "ミザール",
+          "PlotLineKey": "ありがとう。君の名前は？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 22,
+              "PlotLineKey": "{PlayerName}{Male=だ。;Female=よ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "ミザール",
+          "PlotLineKey": "{PlayerName}か。覚えたよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "ミザール",
+          "PlotLineKey": "ここはもうあらかた探し終えた。だが、ヴォイドストームに巻き込まれた物資はまだ別の場所にもあるはずだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "ミザール",
+          "PlotLineKey": "そっちを探してみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "物資の置き場所へ向かう"
+    },
+    {
+      "Title": "ミザールに挨拶する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ミザール",
+          "PlotLineKey": "来てくれてありがとう。ここには、ヴォイドストームに巻き込まれた学園の物資が山積みになっている。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "ミザール",
+          "PlotLineKey": "アルコルはロイ一族の学生でね。自分の持ち物にはこうして印を残していたんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "ミザールは手首の印を見せた。その印はすでに少しぼやけている。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ミザール",
+          "PlotLineKey": "探してみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "最後の遺品を調べる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ミザール",
+          "PlotLineKey": "これは僕たちが遊んでいたアーケードだ。懐かしいな……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "ミザール",
+          "PlotLineKey": "以前、プロジェクトのために野外キャンプに泊まり込んでいた時期があってね。これが唯一の娯楽だったんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "ミザール",
+          "PlotLineKey": "彼女はゲームがとても上手くて、いつも新記録を出していた。スコアを追い越そうとしたが、一度も勝てなかったよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ミザール",
+          "PlotLineKey": "絶対に越えてみせると誓う僕に、彼女はこう言った。ゲームをクリアした先にサプライズを用意してある、と。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "ミザール",
+          "PlotLineKey": "「もし私を倒したら、私の秘密を教えてあげる」",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "ミザール",
+          "PlotLineKey": "まさか、答えはここにあるのか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "ミザール",
+          "PlotLineKey": "{PlayerName}、君はゲームは得意かな？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 54,
+              "PlotLineKey": "{Male=得意だ。プロ並みにな。;Female=得意よ。プロ並みにね。}",
+              "PlayVoice": false,
+              "JumpToId": 8
+            },
+            {
+              "TextId": 55,
+              "PlotLineKey": "とりあえずやってみよう。",
+              "PlayVoice": false,
+              "JumpToId": 9
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "ミザール",
+          "PlotLineKey": "頼んだよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "ミザール",
+          "PlotLineKey": "一緒に試してみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "アーケードで遊ぶ"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "筐体にポップアップが表示された。アルコルからのメッセージだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "ついに私の記録を越えたのね？気づいていないかもしれないけど、このゲームには実はチートコードがあるの。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "でも、きっとあなたは、まったく気づいていないでしょうね。私が今まで会った中で、一番お堅い人だから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "【HIP65378】、これは元々私の秘密だったけど、今日からは私たち二人の秘密ね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "私がこのメッセージを残してから、どれくらい経ったのかな？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "あなたは故郷に帰れた？私たちは一緒に、本物の星を見られたのかな？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "ミザール",
+          "PlotLineKey": "……ありがとう、{PlayerName}。これは、古い星図に記録されている星のコードだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "ミザール",
+          "PlotLineKey": "パスワードはきっとこれだろう。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "ミザールはコードを入力した。しかし、画面にはエラーが表示された。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "ミザール",
+          "PlotLineKey": "これじゃないのか？おかしいな……まあいい。僕はもともと、彼女の心が読めない人間だったから……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 77,
+              "PlotLineKey": "もしかして、別の「秘密」のことでは？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "ミザール",
+          "PlotLineKey": "彼女に他の秘密なんてあっただろうか？うーむ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 78,
+              "PlotLineKey": "二人だけが知っている約束……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 83,
+              "PlotLineKey": "{Male=それも一種の秘密じゃないか？;Female=それも一種の秘密じゃない？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "ミザール",
+          "PlotLineKey": "……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "ミザールがある日付を入力すると、パソコンのロックが解除された。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "画面には美しい星空が広がって、そこには名前の変更されていない新規ファイルがいくつも並んでいる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "ミザールはそれらには目もくれず、マウスを握りしめている。カーソルは画面の隅にある一枚の画像の上で止まっていた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "サムネイルのツーショット写真。その下には、珍しくファイル名が付けられていた――「本物の星」。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 80,
+              "PlotLineKey": "これは？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "ミザール",
+          "PlotLineKey": "彼女と一緒に撮った写真だ。プロジェクトを立ち上げた日のもので……おそらく、二人で撮ったのはこれだけだ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 81,
+              "PlotLineKey": "二人は、もしかして……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "ミザール",
+          "PlotLineKey": "……今さらどうでもいいことさ。僕はもう、彼女の微笑みすら思い出せなくなっている。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "ミザール",
+          "PlotLineKey": "とにかく、ありがとう。この資料は持ち帰るよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "ミザールはパソコンを片付けた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "ふと、彼の左手薬指にはめられた、星のような小さな指輪が視界に入った。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ミザール",
+          "PlotLineKey": "運が悪かっただけだろう。もう一度試してみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "スキャンでアルコルの遺品を探す"
+    },
+    {
+      "Title": "アルコルの遺品を調べる"
+    },
+    {
+      "Title": "アルコルの遺品を調べる"
+    }
+  ]
+}

@@ -1,52 +1,553 @@
 {
   "Id": 100032,
-  "Name": "Stay tuned",
-  "Description": "Stay tuned",
-  "MaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "FemaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "AreaIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.png",
-  "QuestId": "",
+  "Name": "When the Unknown Thrums",
+  "Description": "Chapter III Prologue",
+  "MaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "FemaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "AreaIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.webp",
   "ShowQuestList": [
     915700000
   ],
-  "QuestDesc": "",
-  "Unlock": [],
+  "QuestDesc": "The gateway to Lahai-Roi is now open! What burns beneath the frostlands is waiting for your return!",
+  "Unlock": [
+    {
+      "Id": 100033,
+      "Name": "What Burns Beneath Frostlands",
+      "Type": 1
+    }
+  ],
   "Chapters": [
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_26"
+      "Title": "Leave Honami City and wait for the Shorekeeper's reply"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_4"
+      "Title": "Head to the rift in the Black Shores and enter Honami City"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_5"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "{PlayerName}, how are you feeling?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "The spatial tunnel to Lahai-Roi has stabilized. You may depart whenever you're ready.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Meet me at the Shashou Cafe once you've made all necessary preparations.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "I will be here, waiting.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_13"
+      "Title": "Head to the rift in the Black Shores and enter Honami City"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_14"
+      "Title": "Talk to Shorekeeper"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_16"
+      "Title": "Talk to Shorekeeper"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_6"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "{PlayerName}, you have come.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2415,
+              "PlotLineKey": "I can go to Lahai-Roi now?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Yes. Thanks to Namipon's efforts, the Black Shores has confirmed <te href=700030>Lahai-Roi's</te> relative coordinates to Honami City and stabilized a one-way tunnel.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "You may set out whenever you wish.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "What is it?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "This? Chisa taught me how to make this beverage. I find it tastes better with more milk and sugar...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "I just made a cup. Would you... like to try it?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2416,
+              "PlotLineKey": "...Why not?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 2417,
+              "PlotLineKey": "I meant that you look troubled.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Hm, very well.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(The aroma is rich, but it doesn't taste like coffee at all.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Were you worried about something just now?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Yes.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Your frequency still fluctuates. It's barely detectable, but... enough to concern me.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "About Lahai-Roi, the current <te href=700029>Void Storm</te> is lasting longer than usual.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "This is an uncommon state, and for now, the Black Shores can glean little else from what lies beyond the rift.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2418,
+              "PlotLineKey": "Do you think something's happened there?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Unlike other regions on Solaris, Lahai-Roi has no Sentinel to guide its civilization. Once considered naught but a forsaken frostland, it remained hidden until the <te href=851071>Spacetrek Collective</te>, an international research organization, discovered it.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Yet the Threnodian has always lurked in the shadows of this frostland, causing <te href=850080>Waveworn Phenomena</te> such as the Void Storm.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Exposure to a Void Storm drains human frequencies until they vanish. I suspect that your own frequency loss is linked to this abnormal Storm cycle.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "The Spacetrek Collective is at the forefront of frequency-stabilization research. Once there, you will undergo a full examination and receive treatment.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "So the source of the problem and its solution can only be found there.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Yes. The way to Lahai-Roi is open. It's time for you to return.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2419,
+              "PlotLineKey": "This is...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "The paperwork for entry into <te href=700031>Startorch Academy</te>. Access to Lahai-Roi requires strict clearance, so the Black Shores arranged for you to enter as a \"student.\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "This acceptance letter belonged to your past self. It's still valid and will grant you access. Please keep it safe.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2420,
+              "PlotLineKey": "Thank you for preparing all this.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "So this trip's theme is \"Back to School,\" huh?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Once you enter Lahai-Roi, I won't be able to contact you, but I will be here as always, awaiting your return with new stories to share.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2421,
+              "PlotLineKey": "Don't worry. Everything will go fine.",
+              "PlayVoice": false,
+              "JumpToId": 24
+            },
+            {
+              "TextId": 2422,
+              "PlotLineKey": "Maybe I'll find a way to teleport back to you.",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Yes... Take care of yourself.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "Hmm...? If only that were true.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Chisa",
+          "PlotLineKey": "My apologies. I'm late.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "It's time to set out.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 36,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Shorekeeper briefs you on Lahai-Roi. It's a region without a Sentinel to guide its civilization, and your frequency loss may be tied to a Threnodian-induced Waveworn Phenomenon known as the Void Storm. She explains that the Spacetrek Collective leads the world in frequency-stabilization research, and you might find a solution to your problem there. Before you depart, she hands you an acceptance letter. This time around, you'll be entering Startorch Academy as a student.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_9"
+      "Title": "Follow Shorekeeper to the spatial tunnel"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_27"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Oh my, oh my, the day's finally here.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Namipon",
+          "PlotLineKey": "The coordinates have all been calibrated. A smooth landing, guaranteed!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "The tunnel is stable, but only wide enough for one person at a time.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Chisa",
+          "PlotLineKey": "I see. Then please let me go first.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Namipon, Shorekeeper... thank you. For looking after me during this time.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Oh, don't get all serious! You can visit during your holidays.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Chisa",
+          "PlotLineKey": "...Alright. I promise I'll visit often.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Well then, {PlayerName}, I'll see you at the Academy.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2462,
+              "PlotLineKey": "See you there.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "The tunnel is stable. She'll arrive safely.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2463,
+              "PlotLineKey": "I'm ready too.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "You are fully prepared. I see.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Shorekeeper",
+          "PlotLineKey": "{PlayerName}, safe journey.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Alright. Time to go.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 15,
+          "Speaker": "Narrator",
+          "PlotLineKey": "The spatial tunnel to Lahai-Roi allows only one person to pass through at a time. After thanking Namipon and Shorekeeper, Chisa goes first. You bid Shorekeeper farewell and leave under her watchful gaze.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_10"
+      "Title": "Next Stop: Lahai-Roi"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_11"
+      "Title": "Shake off the pursuing Voidworm"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_16"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "???",
+          "PlotLineKey": "Need a place to use the terrain against it.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "What about over there?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "???",
+          "PlotLineKey": "Hah, easy! Leave it to me.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "???",
+          "PlotLineKey": "Perfect! Let's go!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "???",
+          "PlotLineKey": "Phew... Safe and sound!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Is that building over there...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "???",
+          "PlotLineKey": "Hm? Oh, that's Startorch Academy, where we're heading. Pretty amazing, huh?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "It's... far beyond what I had imagined.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Didn't get to introduce myself. I'm Lynae, by the way.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lynae",
+          "PlotLineKey": "I saw your acceptance letter, so... freshman? What's your name?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2511,
+              "PlotLineKey": "{PlayerName}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Oh okay, {PlayerName}... I got it.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Lynae",
+          "PlotLineKey": "It's not totally safe yet. Let's keep moving while we talk.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 14,
+          "Speaker": "Narrator",
+          "PlotLineKey": "As a Voidworm chases you relentlessly, a blonde girl appears. Working together, you bring down falling rocks to slow the creature and make your escape.<br>Your motorbike bursts out of the cave into the vast, open view of Lahai-Roi. The girl introduces herself as Lynae, and together, you continue toward Startorch Academy.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Next Stop: Lahai-Roi"
     }
   ]
 }

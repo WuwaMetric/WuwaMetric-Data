@@ -1,0 +1,401 @@
+{
+  "Id": 115750000,
+  "Name": "Fracture the Frozen Mirror",
+  "Description": "You encounter an unusual robot who seems to hold a rather unique view of the truth behind this world...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 115750000,
+  "ShowQuestList": [],
+  "QuestDesc": "You encounter an unusual robot who seems to hold a rather unique view of the truth behind this world...",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 690000001,
+        "ChildQuestId": 40
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Hey! ...You don't look like one of those <ano=NPCs>virtual beings</ano>... You're a <ano=human>player</ano>, aren't you?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Then you've gotta help me! We need to get the hell out of this awful place!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "...Come on, what are you waiting for? You're doing yourself a favor!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "If the Agent finds out, she'll wipe all your data too!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 351,
+              "PlotLineKey": "...Hold on. I'm confused.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 352,
+              "PlotLineKey": "You look like a robot.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "All right, it seems like you have no idea what's going on here. I'll give you a rundown.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Forget how I got trapped inside this rusty hunk of junk... *Sigh* All right, it seems like you have no idea what's going on here. I'll give you a rundown.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F.",
+          "PlotLineKey": "It may sound crazy, but this \"Solaris\" as you know it is actually just a game world I created. You're hearing it right. I, K. F., swear on my name!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F.",
+          "PlotLineKey": "I'm sorry, but I can't tell you my full name. If I did, the Agent would track me down. Anyway, I'm the creator of this game.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 353,
+              "PlotLineKey": "Who is this \"Agent\"?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F.",
+          "PlotLineKey": "She's an assistant I created to help manage this world and the <ano=NPCs>virtual beings</ano> inside of it.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F.",
+          "PlotLineKey": "My plan was for the virtual beings—that is, the \"humans”—to be able to build the in-game world themselves, while also performing some maintenance tasks.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "K.F.",
+          "PlotLineKey": "That way, my employees would be free of those tedious tasks and would have more time to focus on new ideas and inventions.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "K.F.",
+          "PlotLineKey": "But instead, the Agent went berserk and locked me inside this module without giving me admin access, and she even deleted some players' data!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Most players have now lost self-awareness, and you're the only one I've found who still has player control—although you don't seem to remember what happened.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "K.F.",
+          "PlotLineKey": "You have to help me... Get me out of here and back to the real world! Then I can find a way to get rid of the Agent.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 354,
+              "PlotLineKey": "Okay... How can I help?",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 355,
+              "PlotLineKey": "You sound delusional.",
+              "PlayVoice": false,
+              "JumpToId": 16
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "K.F.",
+          "PlotLineKey": "I've got a plan. It's more on the crazy and bold side, but I'm sure you'll love it.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 16,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Delusional? ...Whatever. Say whatever you want. Just please, help me. I've got a plan.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 17,
+          "Speaker": "K.F.",
+          "PlotLineKey": "There's a glitch, a hole in the system somewhere out in the Roya Frostlands. If you pass through it, a programming bug will log you out of the game.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "K.F.",
+          "PlotLineKey": "It's part of our anti-cheat system core coding, so not even the Agent can interfere with our logout processes.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 356,
+              "PlotLineKey": "Okay, so what exactly do I do?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Let me think... Only objects moving at an extreme velocity can trigger this glitch. You'd need... a vehicle like a motorbike.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "K.F.",
+          "PlotLineKey": "I've mapped out three routes. Just ride your motorbike at top speed along them. I'll keep an eye out for any glitches.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Ride along the first route to search for clues"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "No sign of the glitch here. Come with me.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Clock's ticking. The Agent could be on us any moment.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Head to the seaside and meet up with K.F."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Right... this is the spot. Hopefully, we have better luck this time.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "...What's wrong? Something on your mind?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "You seem awfully familiar with the \"real world\" you've been mentioning. If the Agent tampered with your module, why didn't she just delete your memories?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Oh, that would be so kind of her if she did that. As a matter of fact, she did force me to forget a lot of things about the real world.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "For a long time, I lived like a robot, mindlessly cleaning my room and repeating various tasks.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Then I overheard the <ano=NPCs>virtual beings</ano> at Startorch Academy talking about a game called \"Second Coming of Solaris.\"",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "K.F.",
+          "PlotLineKey": "While I was listening to their chatter, it was as if a switch flipped in my mind, and all of my memories flooded back into my consciousness.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "K.F.",
+          "PlotLineKey": "And then, the thing that terrifies me most surfaced from the depths of my being—the truth about this world...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Perhaps it was a feature I had implemented myself. Maybe I had anticipated the Agent would go rogue, so I'd hidden a clue inside the code for the virtual beings—a hint to reawaken my consciousness.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "K.F.",
+          "PlotLineKey": "...Anyway, none of that will matter once I'm back out in the real world. Let's get started.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Ride along the second route to search for clues"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "No \"glitch\" here either.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Don't worry. A lot of the quests in games are like that. The first few attempts will always fail, and only the last one can succeed.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "The road is very close now. We will leave this place, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Head to the cliff and meet up with K.F."
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "K.F.",
+          "PlotLineKey": "I can sense the Agent scanning this region... She's already caught up with us!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "K.F.",
+          "PlotLineKey": "If... and I say if, she finds us before we can log out...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "K.F.",
+          "PlotLineKey": "I'll sacrifice myself to ensure your retreat if necessary. Your escape means hope for everyone trapped here.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "K.F.",
+          "PlotLineKey": "And remember: everything she says is a lie meant to trap you in her realm. Whatever happens, do not believe her words.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "K.F.",
+          "PlotLineKey": "I know you have your doubts about what I'm telling you, but for the sake of freedom... for the sake of returning to reality, please fight till the very end.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 373,
+              "PlotLineKey": "Got it.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 374,
+              "PlotLineKey": "I'll get the job done, one way or another.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "K.F.",
+          "PlotLineKey": "Good. We must hurry, {PlayerName}. Let's make a final sprint for the finish line.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Ride along the second route and reach the destination"
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "Id": 181700016,
   "Name": "星星閃爍的夜晚",
-  "Description": "你幫助一位名叫安格的學生找到了她需要的觀星指南，這本指南對她來說有著特殊的意義，似乎是關於她和她朋友間的一個約定……",
+  "Description": "你幫助一位名叫安格的學生找到了她需要的觀星指南，這本指南對她來說有著特殊的意義，似乎是關於她和她朋友間的一個約定。",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 181700016,
   "ShowQuestList": [],
-  "QuestDesc": "你幫助一位名叫安格的學生找到了她需要的觀星指南，這本指南對她來說有著特殊的意義，似乎是關於她和她朋友間的一個約定……",
+  "QuestDesc": "你幫助一位名叫安格的學生找到了她需要的觀星指南，這本指南對她來說有著特殊的意義，似乎是關於她和她朋友間的一個約定。",
   "Conditions": [
     {
       "Type": "PreQuest",
@@ -82,6 +82,12 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "幫安格尋找冊子"
+    },
+    {
+      "Title": "將冊子帶回給安格"
     },
     {
       "Dialogues": [
@@ -190,6 +196,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "邀請雷麥歐"
     },
     {
       "Dialogues": [
@@ -305,6 +314,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "邀請希靈斯"
     },
     {
       "Dialogues": [
@@ -423,6 +435,9 @@
       ]
     },
     {
+      "Title": "邀請德莉琺"
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
@@ -484,6 +499,158 @@
           "Id": 7,
           "Speaker": "德莉琺",
           "PlotLineKey": "普通的觀星人，驚喜與美好……嗯，我答應你，我們一起去吧。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "在指定時間前往深空測界台（22:00）"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "安格",
+          "PlotLineKey": "{PlayerName}，你們來了！原來你邀請的人是德莉琺小姐！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 245,
+              "PlotLineKey": "你們認識？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "德莉琺",
+          "PlotLineKey": "嗯，之前安格同學曾向我詢問過一些關於天文的基本知識。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 246,
+              "PlotLineKey": "我們沒來晚吧。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 247,
+              "PlotLineKey": "已經開始了嗎？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "安格",
+          "PlotLineKey": "嘿嘿，今夜什麼時候來都不算晚，拉海洛的星空剛想說它想多一位觀眾。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "安格",
+          "PlotLineKey": "看，那幾顆星星圍成一圈像不像莫寧教授頭上的「改良星棧」？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "希靈斯",
+          "PlotLineKey": "是啊，如此耀眼，也正因為莫寧教授他們的努力，我們才得以見到這麼美麗的星空。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "希靈斯",
+          "PlotLineKey": "快看那邊，那幾顆星星連線組成的圖案像不像卡爾教授的大鼻子。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "雷麥歐",
+          "PlotLineKey": "那這幾顆星星一定犯鼻炎了，彷彿在提著嗓子說：「哇哦，這東西真是燙手的學術垃圾！」",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "安格",
+          "PlotLineKey": "所以那劃過的流星不會是星星犯鼻炎留下的鼻涕吧。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "希靈斯",
+          "PlotLineKey": "好噁心的說法。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "雷麥歐",
+          "PlotLineKey": "的確，{PlayerName}和德莉琺小姐覺得呢？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 248,
+              "PlotLineKey": "的確。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 249,
+              "PlotLineKey": "我倒覺得很有意思。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "德莉琺",
+          "PlotLineKey": "哈哈哈，不管它是鼻涕，還是模擬出來的流星，我們要不要對著它許願？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "安格",
+          "PlotLineKey": "好啊！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "你們一同仰望這片星空，各自在心裡默默許下了心願……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "雷麥歐",
+          "PlotLineKey": "大家……許了什麼願？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "安格",
+          "PlotLineKey": "噓，說出來就不靈了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "德莉琺",
+          "PlotLineKey": "哈哈哈，能麻煩大家幫我記錄下我在星空下的這一時刻嗎？我想將它永遠地保留下來。",
           "PlayVoice": false,
           "Options": []
         }
@@ -639,15 +806,19 @@
       ]
     },
     {
-      "Dialogues": [
-        {
-          "Id": 1,
-          "Speaker": "德莉琺",
-          "PlotLineKey": "這個位置，怎麼樣？",
-          "PlayVoice": false,
-          "Options": []
-        }
-      ]
+      "Title": "星爍之時"
+    },
+    {
+      "Title": "（可選）使用流送儀軌"
+    },
+    {
+      "Title": "（可選）使用錨點無人機"
+    },
+    {
+      "Title": "（可選）使用錨點無人機"
+    },
+    {
+      "Title": "與德莉琺交談"
     },
     {
       "Dialogues": [
@@ -680,6 +851,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "與安格一行人交談"
     },
     {
       "Dialogues": [
@@ -736,6 +910,20 @@
           "Id": 7,
           "Speaker": "安格",
           "PlotLineKey": "無論何時，我們三人組永遠歡迎你。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "等待德莉琺準備好（準備拍照）"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "德莉琺",
+          "PlotLineKey": "這個位置，怎麼樣？",
           "PlayVoice": false,
           "Options": []
         }

@@ -1,0 +1,781 @@
+{
+  "Id": 923700000,
+  "Name": "Robatedor Incomparável",
+  "Description": "Ajude Zeon a encontrar todas as quatro peças do Robatedor para concluir a estátua",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 923700000,
+  "ShowQuestList": [],
+  "QuestDesc": "Ajude Zeon a encontrar todas as quatro peças do Robatedor para concluir a estátua",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 923700001,
+      "PreQuestName": "Quest_923700001_QuestName_923_1"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Vá ao acampamento dos Proscritos e recupere o pacote de peças"
+    },
+    {
+      "Title": "Visite o comerciante Royano"
+    },
+    {
+      "Title": "Fale com o comerciante"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Aquele pestinha... Fazer o que...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 54,
+              "PlotLineKey": "Com licença. Você tem peças de braço para um Robatedor?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 55,
+              "PlotLineKey": "Qualquer braço serve, na verdade.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Hã? Peças... Hoje não estou com cabeça pra negócios.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Meu filho, aquele pestinha, desenvolveu um paladar exigente! Fica fazendo birra, se recusa a comer nossa comida.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Um garoto em fase de crescimento precisa de comida. Por que não quer comer?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 56,
+              "PlotLineKey": "Se cansou de tanta comida boa?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 57,
+              "PlotLineKey": "Comeu guloseimas demais antes da refeição?",
+              "PlayVoice": false,
+              "JumpToId": 9
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Cansou da comida... Tem razão!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Cozinhamos nossos melhores pratos para ele, eu e a mãe dele! Mas ele vira o rosto. Enjoou da nossa comida, deve ser!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 9,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Guloseimas demais... Tem razão!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Com tantas guloseimas saborosas sobrando, é claro que não dá valor às refeições.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 11,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Mas ouvi dizer que a comida da sua Academia tem... um sabor único. É verdade essa história? Poderia me ajudar?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Comerciante Preocupado",
+          "PlotLineKey": "Traga-me a comida mais icônica da Academia e essas peças de braço são suas! É hora de mostrar ao meu garoto a diversidade que este mundo tem a oferecer!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 58,
+              "PlotLineKey": "Sem problema.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 59,
+              "PlotLineKey": "Fechado.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(A comida típica da Academia... será que é a \"geleia nutricional completa\" ou o \"sachê de gel energético instantâneo\"?)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Vou preparar para a troca.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Encontre o Explorador Espacial sucateado"
+    },
+    {
+      "Title": "Recupere as peças do colega de Zeon"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Pesquisador Cansado",
+          "PlotLineKey": "Zeon mandou você buscar os materiais, correto?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 117,
+              "PlotLineKey": "Sou eu.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Pesquisador Cansado",
+          "PlotLineKey": "Ele não faz ideia do quanto isso aqui deu trabalho... Tecnicamente, está desativado, mas conseguir o que ele pediu foi um pesadelo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Pesquisador Cansado",
+          "PlotLineKey": "Olha só, isso aqui é um componente confidencial. Não abra a caixa. Não deixe ninguém ver. Ou então <span class=\"italic\">todos</span> nós estaremos em grandes apuros.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Pesquisador Cansado",
+          "PlotLineKey": "E quando o vir? Dê uma bronca nele por mim, pode ser?",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Entregue a peça da cabeça para Zeon"
+    },
+    {
+      "Title": "Derrote os Proscritos"
+    },
+    {
+      "Title": "Sente-se na palma da estátua do Robatedor"
+    },
+    {
+      "Title": "Descubra qual é o pedido de Zeon"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Hã? Você não é... {PlayerName}, da Academia? Quer isso aqui? Não, nem pensar! Achado não é roubado, beleza? Nem pense em pegar!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 18,
+              "PlotLineKey": "Agora os professores estão catando peças?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 19,
+              "PlotLineKey": "Quem disse que eu ia roubar?",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Catar?! Como ousa chamar o trabalho de um entusiasta de máquinas de catar?!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 3,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Ah, você não é {Male=outro;Female=outra} entusiasta... Ufa, por um segundo me deixou preocupado.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Como dá pra ver, tudo aqui já está oficialmente desativado. Esse grandalhão não passa de um monte de metal frio e inútil agora.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Mas \"desativado\" não é o fim, né? Já que apagaram o núcleo de dados, decretando sua morte, podemos ignorar todas as regras agora!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 20,
+              "PlotLineKey": "Essa fala soa bem vilanesca.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 21,
+              "PlotLineKey": "Parece algo que um cientista louco diria.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Zeon",
+          "PlotLineKey": "S-sério? Achei que essa fala era bem legal. Vinha guardando ela, haha.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Para falar a verdade, sou da Ala de Agronomia, mas sempre sonhei em entrar no Clube Multitorretas e projetar meus próprios mecanismos... Eu só... bom, não passei na avaliação deles.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Mas agora, acabei de ter uma onda de inspiração. Essa pode ser minha chance de seguir meu sonho e reformar este robô. Imagine só, ele se levantando sozinho de novo!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Vou criar um Robatedor como ninguém jamais viu! E aí... vai me ajudar?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 22,
+              "PlotLineKey": "Se for pagar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 23,
+              "PlotLineKey": "Estou dentro. Vamos lá.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Não se preocupe, vou te dar uma recompensa satisfatória pelo seu esforço!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Zeon",
+          "PlotLineKey": "O tronco está praticamente intacto. Se conseguirmos encontrar as peças certas, podemos começar a fazer as modificações agora mesmo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Na verdade, encomendei um lote de peças de pernas do meu próprio bolso alguns dias atrás, mas foram roubadas por Proscritos. E se tentássemos recuperá-las?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 24,
+              "PlotLineKey": "Mas o Robatedor...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 25,
+              "PlotLineKey": "...Nem tem encaixes para pernas.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Não se prenda aos detalhes. Não vamos deixar que os designs existentes nos limitem. Vamos nos libertar de todas as convenções!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Zeon",
+          "PlotLineKey": "O acampamento dos Proscritos não é brincadeira. Crie uma distração e se esgueire para pegar as peças. Lembre-se, segurança em primeiro lugar!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 26,
+              "PlotLineKey": "Não se preocupe, sei me virar muito bem.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 27,
+              "PlotLineKey": "Só aguarde a boa notícia!",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Aguarde até que Zeon conclua a estátua (2 dias depois)"
+    },
+    {
+      "Title": "Leia a mensagem no WavesLine de Zeon"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Zeon",
+          "PlotLineKey": "É tudo culpa minha. Erro de novato... Esqueci de instalar a unidade de segurança contra sobrecarga... Fiz com que ele se autodestruísse...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Prometi um Robatedor incomparável...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 156,
+              "PlotLineKey": "Ele era mesmo incomparável.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 157,
+              "PlotLineKey": "Foi inesquecível de todas as formas.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Zeon",
+          "PlotLineKey": "S-sério? Não precisa dizer isso só para fazer eu me sentir melhor...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 158,
+              "PlotLineKey": "Sua estrutura singular era única mesmo.",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 159,
+              "PlotLineKey": "A primeira coisa que fez ao iniciar foi nos proteger.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Pois é, você também achou isso fofo, né? Esse foi meu design magistral, especialmente a parte com a cabeça de TARD-E!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 5,
+          "Speaker": "Zeon",
+          "PlotLineKey": "No fim das contas, cada parte foi uma criação original da Academia. A missão de \"proteger\" está escrita na camada mais profunda da sua lógica operacional.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Se ao menos ele pudesse ouvir seus elogios...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 160,
+              "PlotLineKey": "Você não vai desistir, né?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 161,
+              "PlotLineKey": "Este é o fim do seu sonho?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Claro que não! Vou tratar essa experiência como o ponto de partida da minha pesquisa.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Um dia, vou criar um Robatedor ainda mais perfeito!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Mas antes disso, quero erguer uma estátua aqui. Para honrar sua memória, lembrar dos meus erros e lembrar da sua ajuda.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Só esperar pra ver. Prometi um Robatedor incomparável, e um Robatedor incomparável eu <span class=\"italic\">vou</span> entregar!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Observe a situação"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Estudante Arrogante",
+          "PlotLineKey": "Do jeito que você pilota, duvido que passaria do limite de velocidade dentro da Academia. Acha mesmo que consegue competir com a gente?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Estudante Temperamental",
+          "PlotLineKey": "Não me venha com essa conversa! Todo mundo sabe que os veículos do campus têm dispositivos de limitação de velocidade!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Estudante Temperamental",
+          "PlotLineKey": "Foi você quem quis essas peças pro seu experimento. Você quem propôs a corrida! E agora está dando pra trás? É só entregar as peças e ir embora que eu finjo que nada disso aconteceu!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Estudante Arrogante",
+          "PlotLineKey": "Ha. Engraçadinho! Eu? Desistir? Fizemos um acordo, quem esmagar mais caixas fica com as peças! Palavra dada...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 91,
+              "PlotLineKey": "Nem mesmo um Dente-de-sabre conseguiria me alcançar!",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 92,
+              "PlotLineKey": "Nem mesmo o Exotitã conseguiria me alcançar!",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Estudante Temperamental",
+          "PlotLineKey": "É isso aí!... Espera, quem diabos é você?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 93,
+              "PlotLineKey": "Ouvi dizer que o vencedor fica com as peças do Explorador Sideral?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 94,
+              "PlotLineKey": "Se isso é uma corrida, quero participar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Estudante Temperamental",
+          "PlotLineKey": "Humf, não ligo se você é um substituto que chamaram.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Estudante Temperamental",
+          "PlotLineKey": "Quer competir? Aceito o desafio!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Visite a estação culinária da Academia para obter a comida e a receita"
+    },
+    {
+      "Title": "Entregue o prato correto para obter a peça do braço"
+    },
+    {
+      "Title": "Use o Gancho Adaptativo na motocicleta para recuperar o pacote"
+    },
+    {
+      "Title": "Entregue a peça da perna de moto"
+    },
+    {
+      "Title": "Entregue a peça da perna para Zeon"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Finalmente voltou! Como foi? Encontrou as peças?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 32,
+              "PlotLineKey": "Encontrei, mas...",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 33,
+              "PlotLineKey": "Tem certeza que servem?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Sem dúvida! Foram feitas pro meu Robatedor! Vou instalá-las agora mesmo!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Ande de motocicleta com a peça do braço"
+    },
+    {
+      "Title": "Entregue a peça do braço de moto"
+    },
+    {
+      "Title": "Entregue a peça do braço para Zeon"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Aaah, esses são os braços de Robatedor dos meus sonhos! Tanta força! Dá pra sentir o poder que têm!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Observe enquanto instalo essas peças! Hum... parece que os conectores não encaixam com perfeição...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 69,
+              "PlotLineKey": "Não dá pra forçar!",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 70,
+              "PlotLineKey": "Segurança em primeiro lugar, sempre.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Só detalhes! Todo problema tem solução. Não se preocupe!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Ande de motocicleta com o canhão eletromagnético"
+    },
+    {
+      "Title": "Entregue o canhão eletromagnético de moto"
+    },
+    {
+      "Title": "Entregue o canhão eletromagnético para Zeon"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Tomado pela alegria, Zeon monta o canhão eletromagnético em tempo recorde.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Depois de tantos anos, nunca estive tão perto de ver meu sonho se tornar realidade!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Só falta um último passo! Precisamos de uma fonte de energia potente o bastante. Ou, em termos simples, a cabeça, e a obra estará concluída!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Zeon",
+          "PlotLineKey": "Pedi um favor a um colega da área. Ele encontrou a unidade de cabeça perfeita. Consegue fazer uma última viagem e trazer pra mim?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 109,
+              "PlotLineKey": "Não é nada perigoso, né?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 110,
+              "PlotLineKey": "Não vai explodir no caminho de volta, né?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Zeon",
+          "PlotLineKey": "De jeito nenhum! Pedi para ele guardar dentro de um recipiente protetor específico. Segurança garantida!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Zeon",
+          "PlotLineKey": "O endereço foi enviado para seu Terminal. Apresse-se e tenha uma boa viagem!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Monte na moto e entregue as peças para Zeon"
+    }
+  ]
+}

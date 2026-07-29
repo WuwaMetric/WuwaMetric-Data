@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1JingNiaoMd00401/CommonAnim/Stand2_yingzi.Stand2_yingzi",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32046_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32046_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32046_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32046_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32046_UI.T_IconMonsterHead732_32046_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32046_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32046_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -65,7 +66,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 15,
-    "DescriptionEx": "Se transforma en Garza Plumacian y carga contra los enemigos, infligiendo un 236.80% de Daño Aero; Esta Habilidad de Eco interrumpe las <color=Highlight>Habilidades Especiales</color> del enemigo al infligir daño.<br>REU: 15 s",
+    "DescriptionEx": "Transfórmate en Garza Plumacian y carga contra los enemigos, infligiendo un 236.80% de Daño Aero; Esta Habilidad de Eco interrumpe las <color=Highlight>Habilidades Especiales</color> del enemigo al infligir daño.<br>REU: 15 s",
     "SimplyDescription": "Transformarse en Garza Plumacian para embestir a los enemigos, infligiendo Daño Aero e interrumpiendo la <color=Highlight>Habilidad Especial</color> del enemigo.",
     "IfCounterSkill": true,
     "CurLevelDescriptionEx": [
@@ -106,15 +107,47 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B1_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B1_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_B1_UI.T_MstSkil_Z_B1_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20001801,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "148%",
+          "170.2%",
+          "192.4%",
+          "214.6%",
+          "236.8%"
+        ],
+        "Energy": [
+          3.7
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.48
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -130,8 +163,10 @@
         "FetterGroupName": "Ley de la armonía",
         "AccessId": 202025,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 21,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport.T_IconElementAttriSupport"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport.T_IconElementAttriSupport",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support.T_IconElementAttri128_Support"
       },
       "Fetter": null
     }
@@ -139,10 +174,13 @@
   "FetterDetails": {
     "Ley de la armonía": {
       "EffectDescriptions": [
-        "Al lanzar la Habilidad de Eco, su Bonif. de daño de ataque cargado aumenta un 30% durante 4 s. La Bonif. de daño de Habilidad de Eco de los personajes del equipo aumenta un 4% durante 30 s, acumulándose hasta 4 veces. Los Ecos con el mismo nombre solo pueden activar este efecto una vez, y su registro de activación se borra junto con el efecto. Al alcanzar 4 acumulaciones, volver a lanzar la Habilidad de Eco reinicia la duración."
+        "Al lanzar la Habilidad de Eco, su Bonif. de daño de Ataque cargado aumenta un 30% durante 4 s. La Bonif. de daño de Habilidad de Eco de los personajes del equipo aumenta un 4% durante 30 s, acumulándose hasta 4 veces. Los Ecos con el mismo nombre solo pueden activar este efecto una vez, y su registro de activación se borra junto con el efecto. Al alcanzar 4 acumulaciones, volver a lanzar la Habilidad de Eco reinicia la duración."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        3
       ]
     }
   }

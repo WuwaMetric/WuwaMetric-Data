@@ -1,13 +1,13 @@
 {
   "Id": 923700000,
   "Name": "제일 대단한 메카스카우트",
-  "Description": "제온을 도와 메카스카우트 조립에 필요한 부품 4개를 수집하세요",
+  "Description": "제온을 도와 메카스카우트 조립에 필요한 부품 4개를 수집하자",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 923700000,
   "ShowQuestList": [],
-  "QuestDesc": "제온을 도와 메카스카우트 조립에 필요한 부품 4개를 수집하세요",
+  "QuestDesc": "제온을 도와 메카스카우트 조립에 필요한 부품 4개를 수집하자",
   "Conditions": [
     {
       "Type": "PreQuest",
@@ -16,6 +16,9 @@
     }
   ],
   "Chapters": [
+    {
+      "Title": "유랑민 캠프로 이동하여 부품 상자 되찾기"
+    },
     {
       "Dialogues": [
         {
@@ -33,6 +36,201 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "로야인 상인 찾기"
+    },
+    {
+      "Title": "폐기된 스페이스트렉 탐색기 찾기"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "그가 표시한 위치를 보면, 바로 이 근처일 텐데...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "제온을 도와 부품 가져오기"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "피곤한 연구원",
+          "PlotLineKey": "제온 대신 부품을 받으러 온 사람은 너지?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 117,
+              "PlotLineKey": "네, 맞아요",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "피곤한 연구원",
+          "PlotLineKey": "저 녀석 때문에 진짜 골치 아프게 하네... 폐기된 부품이라지만, 이거 찾느라 꽤 고생했어",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "피곤한 연구원",
+          "PlotLineKey": "잘 기억해. 이건 극비야. 돌아가는 길에 절대 열지 말고, 아무한테도 보이지 마. 안 그러면 큰일 나",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "피곤한 연구원",
+          "PlotLineKey": "저 녀석 만나면 꼭 내 불만도 좀 전해줘!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "제온",
+          "PlotLineKey": "성공했어... 우리가 정말 성공했어!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "제온",
+          "PlotLineKey": "{PlayerName}, 봐봐, 진짜 움직여, 일어섰어!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "제온",
+          "PlotLineKey": "다 네 덕분이야. 이렇게 움직이는 메카스카우트를 조립한 건 처음이야! 우리가 성공했어!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 140,
+              "PlotLineKey": "처음이었군요...",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 141,
+              "PlotLineKey": "이 정도까지 만들어내다니, 정말 대단하네요",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "???",
+          "PlotLineKey": "너희가 부품을 모은 이유가 뭔지 궁금했는데, 결국 다 이 고철 덩어리에 박아 넣은 거였네",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "유랑민 두목",
+          "PlotLineKey": "이 부품들 중엔, 우리 캠프에서 훔쳐 간 것도 있잖아...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "유랑민 두목",
+          "PlotLineKey": "네가 다 고쳐놨으니 우리도 편해졌네—— 통째로 팔아서 꽤 돈을 벌 수 있겠어!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "제온",
+          "PlotLineKey": "안 돼! 누구도 내 메카를 건드리지 마! 얘는 아직 어린애라고!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "메카스카우트(?)",
+          "PlotLineKey": "적대적 의도... 감지됨, 방위 프로토콜... 가동",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "유랑민 두목",
+          "PlotLineKey": "잠깐! 이게 왜 공격을 해? 이거 실패작 아니었어?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "메카스카우트(?)",
+          "PlotLineKey": "경고... 즉시 철수. 카운트다운... 5... 4...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "메카스카우트(?)",
+          "PlotLineKey": "... 1, 공격 개시",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "유랑민 두목",
+          "PlotLineKey": "어째서 5에서 바로 1로 넘어가냐고?! 규칙도 없냐, 이 녀석——",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "제온",
+          "PlotLineKey": "자, 자폭했다니...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "유랑민 두목",
+          "PlotLineKey": "에참, 이 고철 덩어리 때문에 괜히 놀랐잖아!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "유랑민 두목",
+          "PlotLineKey": "그래, 이 고철 덩어리가 완전히 망가졌어! 이젠 누가 너희를 지켜주겠어——",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "제가 있잖아요. 왜, 잊었어요?",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "상인과 대화하기"
     },
     {
       "Dialogues": [
@@ -165,7 +363,7 @@
         {
           "Id": 13,
           "Speaker": "{PlayerName}",
-          "PlotLineKey": "(아카데미 대표적인 음식... 「영양 만점 키득키득 젤리」? 아니면 「급속 에너지 보충 젤」일까?)",
+          "PlotLineKey": "(아카데미 대표적인 음식... 「영양 만점 키득키득 젤리」? 아니면 「신속 각성 에너지 겔」일까?)",
           "PlayVoice": false,
           "Options": []
         },
@@ -179,187 +377,16 @@
       ]
     },
     {
-      "Dialogues": [
-        {
-          "Id": 1,
-          "Speaker": "{PlayerName}",
-          "PlotLineKey": "그가 표시한 위치를 보면, 바로 이 근처일 텐데...",
-          "PlayVoice": false,
-          "Options": []
-        }
-      ]
+      "Title": "유랑민 격파하기"
     },
     {
-      "Dialogues": [
-        {
-          "Id": 1,
-          "Speaker": "피곤한 연구원",
-          "PlotLineKey": "제온 대신 부품을 받으러 온 사람은 너지?",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 117,
-              "PlotLineKey": "네, 맞아요",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 2,
-          "Speaker": "피곤한 연구원",
-          "PlotLineKey": "저 녀석 때문에 진짜 골치 아프게 하네... 폐기된 부품이라지만, 이거 찾느라 꽤 고생했어",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 3,
-          "Speaker": "피곤한 연구원",
-          "PlotLineKey": "잘 기억해. 이건 극비야. 돌아가는 길에 절대 열지 말고, 아무한테도 보이지 마. 안 그러면 큰일 나",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 4,
-          "Speaker": "피곤한 연구원",
-          "PlotLineKey": "저 녀석 만나면 꼭 내 불만도 좀 전해줘!",
-          "PlayVoice": false,
-          "Options": []
-        }
-      ]
+      "Title": "메카스카우트 동상의 손바닥에 앉기"
     },
     {
-      "Dialogues": [
-        {
-          "Id": 1,
-          "Speaker": "제온",
-          "PlotLineKey": "성공했어... 우리가 정말 성공했어!",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 2,
-          "Speaker": "제온",
-          "PlotLineKey": "{PlayerName}, 봐봐, 진짜 움직여, 일어섰어!",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 3,
-          "Speaker": "제온",
-          "PlotLineKey": "다 네 덕분이야. 이렇게 움직이는 메카스카우트를 조립한 건 처음이야! 우리가 성공했어!",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 140,
-              "PlotLineKey": "처음이었군요...",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 141,
-              "PlotLineKey": "이 정도까지 만들어내다니, 정말 대단하네요",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 4,
-          "Speaker": "???",
-          "PlotLineKey": "너희가 부품을 모은 이유가 뭔지 궁금했는데, 결국 다 이 고철 덩어리에 박아 넣은 거였네",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 5,
-          "Speaker": "유랑민 두목",
-          "PlotLineKey": "이 부품들 중엔, 우리 캠프에서 훔쳐 간 것도 있잖아...",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 6,
-          "Speaker": "유랑민 두목",
-          "PlotLineKey": "네가 다 고쳐놨으니 우리도 편해졌네——통째로 팔아서 꽤 돈을 벌 수 있겠어!",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 7,
-          "Speaker": "제온",
-          "PlotLineKey": "안 돼! 누구도 내 메카를 건드리지 마! 얘는 아직 어린애라고!",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 8,
-          "Speaker": "메카스카우트(?)",
-          "PlotLineKey": "적대적 의도... 감지됨, 방위 프로토콜... 가동",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 9,
-          "Speaker": "유랑민 두목",
-          "PlotLineKey": "잠깐! 이게 왜 공격을 해? 이거 실패작 아니었어?",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 10,
-          "Speaker": "메카스카우트(?)",
-          "PlotLineKey": "경고... 즉시 철수. 카운트다운... 5... 4...",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 11,
-          "Speaker": "메카스카우트(?)",
-          "PlotLineKey": "...1, 공격 개시",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 12,
-          "Speaker": "유랑민 두목",
-          "PlotLineKey": "어째서 5에서 바로 1로 넘어가냐고?! 규칙도 없냐, 이 녀석——",
-          "PlayVoice": false,
-          "Options": []
-        }
-      ]
+      "Title": "제온에게 머리 부품 넘겨주기"
     },
     {
-      "Dialogues": [
-        {
-          "Id": 1,
-          "Speaker": "제온",
-          "PlotLineKey": "자, 자폭했다니...",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 2,
-          "Speaker": "유랑민 두목",
-          "PlotLineKey": "에참, 이 고철 덩어리 때문에 괜히 놀랐잖아!",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 3,
-          "Speaker": "유랑민 두목",
-          "PlotLineKey": "그래, 이 고철 덩어리가 완전히 망가졌어! 이젠 누가 너희를 지켜주겠어——",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 4,
-          "Speaker": "{PlayerName}",
-          "PlotLineKey": "제가 있잖아요. 왜, 잊었어요?",
-          "PlayVoice": false,
-          "Options": []
-        }
-      ]
+      "Title": "제온의 의뢰 알아보기"
     },
     {
       "Dialogues": [
@@ -450,7 +477,7 @@
         {
           "Id": 9,
           "Speaker": "제온",
-          "PlotLineKey": "난 지금까지 아무도 본 적 없는, 멋진 메카스카우트를 만들어낼 거야——나 좀 도와주겠어?",
+          "PlotLineKey": "난 지금까지 아무도 본 적 없는, 멋진 메카스카우트를 만들어낼 거야—— 나 좀 도와주겠어?",
           "PlayVoice": false,
           "Options": [
             {
@@ -546,6 +573,212 @@
       ]
     },
     {
+      "Title": "동상이 완성될 때까지 기다리기 (2일 후)"
+    },
+    {
+      "Title": "제온의 메시지 확인하기"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "제온",
+          "PlotLineKey": "다 내 잘못이야, 기본적인 과부하 방지 모듈도 깜빡하고 못 달아서... 메카스카우트가 자폭하게 만들다니...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "제온",
+          "PlotLineKey": "너에게 제일 대단한 메카스카우트를 보여주겠다고 약속했었는데...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 156,
+              "PlotLineKey": "확실히 멋진 메카스카우트였어요",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 157,
+              "PlotLineKey": "모든 면에서 잊을 수 없는 존재였죠",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "제온",
+          "PlotLineKey": "진, 진짜? 사실 그렇게까지 위로해 주지 않아도 돼...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 158,
+              "PlotLineKey": "그 독특한 외형은, 정말 인상 깊었어요",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 159,
+              "PlotLineKey": "깨어나서 가장 먼저 한 일이 우리를 보호한 거였잖아요",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "제온",
+          "PlotLineKey": "그렇지? 너도 얘가 귀엽다고 생각했지? 그건 내가 정말 정성을 들인 설계야, 특히 TARD-E 부분은 완전 내 자랑이야!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 5,
+          "Speaker": "제온",
+          "PlotLineKey": "결국 모든 부품이 아카데미의 기계 창조물에서 나온 거잖아. 「보호」라는 사명은 항상 그의 기본 실행 논리에 새겨져 있었지...",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "제온",
+          "PlotLineKey": "얘는 네 칭찬을 들을 수 있다면 얼마나 좋을까...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 160,
+              "PlotLineKey": "포기하려는 거 아니죠?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 161,
+              "PlotLineKey": "꿈을 여기서 끝낼 생각이에요?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "제온",
+          "PlotLineKey": "... 당연히 아니지! 이번 일을 연구의 출발점으로 삼을 거야",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "제온",
+          "PlotLineKey": "언젠가 이보다 더 완벽한 메카스카우트를 만들어낼 거야!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "제온",
+          "PlotLineKey": "하지만 그전에, 여기 동상 하나 세워서 얘를 기리고, 내 실수와 네 도움을 잊지 않으려 해",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "제온",
+          "PlotLineKey": "지켜봐. 내가 네게 제일 대단한 메카스카우트를 보여주겠다고 약속했잖아—— 이번엔 꼭 지킬게!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "현장 상황 관찰하기"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "오만한 학생",
+          "PlotLineKey": "너희 기술로는 아카데미에서 속도도 못 낼걸, 정말 우리랑 겨뤄볼 생각이야?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "성급한 학생",
+          "PlotLineKey": "날 자극하지 마! 아카데미에선 오토바이 속도 제한이 있다는 거 다 알잖아!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "성급한 학생",
+          "PlotLineKey": "네가 부품이 급하게 필요하다며 시합으로 결판내자고 했잖아, 이제 와서 후회한다고? 부품 내려놓고 꺼져, 아무 일도 없었던 걸로 할 테니까!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "오만한 학생",
+          "PlotLineKey": "하, 웃기네! 내가 후회한다고? 좋아, 약속대로! 상자를 더 많이 부수는 사람이 부품의 주인이야!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 91,
+              "PlotLineKey": "세이버캣을 타고도 못 따라잡겠네요!",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 92,
+              "PlotLineKey": "엑소스트라이더를 타고도 못 따라잡겠네요!",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "성급한 학생",
+          "PlotLineKey": "맞는 말이야!... 잠깐, 너 누구야?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 93,
+              "PlotLineKey": "이기면 스페이스트렉 탐색기 부품을 준다고요?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 94,
+              "PlotLineKey": "저도 시합에 참가할게요",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "성급한 학생",
+          "PlotLineKey": "흥, 네가 녀석이 부른 구원자든 뭐든 난 상관없어...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "성급한 학생",
+          "PlotLineKey": "그래, 지금 바로 시작하자!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "해당 요리를 제출하고 팔 부품 획득하기"
+    },
+    {
       "Dialogues": [
         {
           "Id": 2,
@@ -569,6 +802,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "식료품 및 에너지 공급 머신으로 이동하여 음식 및 해당 레시피 획득하기"
     },
     {
       "Dialogues": [
@@ -628,6 +864,9 @@
           ]
         }
       ]
+    },
+    {
+      "Title": "제온에게 다리 부품 넘겨주기"
     },
     {
       "Dialogues": [
@@ -720,6 +959,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "제온에게 팔 부품 넘겨주기"
     },
     {
       "Dialogues": [
@@ -847,6 +1089,9 @@
       ]
     },
     {
+      "Title": "제온에게 전자기포 부품 넘겨주기"
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
@@ -865,7 +1110,7 @@
         {
           "Id": 3,
           "Speaker": "제온",
-          "PlotLineKey": "이제 마지막 단계만 남았어——충분히 강력한 동력원, 즉 머리 부품가 있으면 바로 움직일 수 있어!",
+          "PlotLineKey": "이제 마지막 단계만 남았어—— 충분히 강력한 동력원, 즉 머리 부품가 있으면 바로 움직일 수 있어!",
           "PlayVoice": false,
           "Options": []
         },
@@ -904,6 +1149,27 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "바이크를 이용하여 팔 부품 가져다주기"
+    },
+    {
+      "Title": "바이크를 타고 팔 부품 싣기"
+    },
+    {
+      "Title": "바이크를 이용하여 전자기포 부품 가져다주기"
+    },
+    {
+      "Title": "바이크를 타고 전자기포 부품 싣기"
+    },
+    {
+      "Title": "바이크를 타고 만능 앵커를 사용하여 상자 되찾기"
+    },
+    {
+      "Title": "바이크를 이용하여 다리 부품 가져다주기"
+    },
+    {
+      "Title": "바이크를 타고 제온한테 운반 부품 제출하기"
     }
   ]
 }

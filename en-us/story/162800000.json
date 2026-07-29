@@ -1,0 +1,770 @@
+{
+  "Id": 162800000,
+  "Name": "Where to Watch the Fireworks Show?",
+  "Description": "In the Academy, you come across a student who seems to be having trouble with a TARD-E Unit…",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 162800000,
+  "ShowQuestList": [],
+  "QuestDesc": "In the Academy, you come across a student who seems to be having trouble with a TARD-E Unit…",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 915000001,
+        "ChildQuestId": 324
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Serious TARD-E Unit",
+          "PlotLineKey": "Alert! Alert! Multiple records pertaining to unauthorized requisition of laboratory equipment detected. Per Academy regulations, I hereby place you under arrest!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "B-But this is for the project! How could you call it stealing when it's for the sake of research!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Serious TARD-E Unit",
+          "PlotLineKey": "I have conducted a search of all registered projects. No relevant content was found.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "T-That's because we haven't gotten around to registering it yet. This project was started at the very last minute...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Serious TARD-E Unit",
+          "PlotLineKey": "In addition, I have found multiple records of laboratory fires, explosions, and various safety violations associated with you. To preserve the systemic integrity of Academy research and preemptively mitigate catastrophic hazards, a \"One-Day Inquiry\" will be executed in strict accordance with Academy regulations...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Frantz",
+          "PlotLineKey": "A One-Day Inquiry?! Wait, wait, wait. Anything but that! I have something extremely important coming up tomorrow...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Serious TARD-E Unit",
+          "PlotLineKey": "Unless you are able to find a relevant person who can testify for you...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Yes, yes! Right here! {Male=He;Female=She} can testify that everything I said is true!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 20,
+              "PlotLineKey": "Huh? How am I involved?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 21,
+              "PlotLineKey": "Oh no, the fire's on me now.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Serious TARD-E Unit",
+          "PlotLineKey": "Ah, it's {PlayerName}. Hello. May I ask whether you wish to testify that everything Frantz said is true? Was the requisition of laboratory equipment entirely for the use of a research project?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Beside you, Frantz turns those sad eyes on you, practically beaming desperate telegrams for help your way...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Yet you have no idea what's going on. The pitiless TARD-E Unit leaves you no room to \"talk\" privately...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "How should you choose? All you can rely on now is your instinct and conscience…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 23,
+              "PlotLineKey": "(Help hide the truth.)",
+              "PlayVoice": false,
+              "JumpToId": 13
+            },
+            {
+              "TextId": 24,
+              "PlotLineKey": "(Expose him without mercy.)",
+              "PlayVoice": false,
+              "JumpToId": 15
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "Serious TARD-E Unit",
+          "PlotLineKey": "Understood. Frantz, please return the equipment to the designated location promptly once the project has ended.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Roger that!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Serious TARD-E Unit",
+          "PlotLineKey": "Understood. Frantz, please report to the Office of Academic Affairs within 24 hours to accept your inquiry. Otherwise, I will be forced to take necessary measures!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Frantz",
+          "PlotLineKey": "O-Okay...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Talk to Frantz and find out what happened"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Thank you! Thank you so much, {PlayerName}!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 39,
+              "PlotLineKey": "Tell me what this is all about.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Here's the thing... My mentor, Edgar, will be retiring from the Academy tomorrow.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "He's the most renowned professor in the field of Crystallized Energy Core Synthesis, and here I am, his least talented pupil, who's a little... \"distracted,\" if I might add.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "While everyone else was researching how to increase capacity in energy storage, I was obsessed with studying the detonation of Crystallized Energy Cores.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Frantz",
+          "PlotLineKey": "And, well, I've caused my fair share of trouble over these years at the Academy. Lab fires, small explosions... those have been my daily, and Professor Edgar was always the one who had to clean up my messes...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Frantz",
+          "PlotLineKey": "I've always wanted to repay my mentor's teachings. After thinking it over, I decided... to throw a grand fireworks show as a farewell gift for Professor Edgar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Frantz",
+          "PlotLineKey": "But it was a last-minute idea, and I was short on time. I couldn't wait for Academy approval, and I definitely didn't want the professor to find out. So... I had to \"borrow\" some materials from the lab...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 40,
+              "PlotLineKey": "You meant well, but it's still a violation of the rules.",
+              "PlayVoice": false,
+              "JumpToId": 8
+            },
+            {
+              "TextId": 41,
+              "PlotLineKey": "Do you even have a fireworks permit?",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professor Edgar always taught me to be an honest scholar... So, when this is over, I'll report myself to the Academy and take whatever punishment they give me!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Frantz",
+          "PlotLineKey": "That said, given my research field, I do have a special permit for fireworks displays! Strictly limited to the Tactical Proving Grounds, of course.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Given my research field, I do have a special permit for fireworks displays! Strictly limited to the Tactical Proving Grounds, of course.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professor Edgar always taught me to be an honest scholar... So, when this is over, I'll report myself to the Academy and take whatever punishment they give me!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Frantz",
+          "PlotLineKey": "{PlayerName}, if you're free tomorrow, would you come to the Proving Grounds for Professor Edgar's farewell ceremony?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Frantz",
+          "PlotLineKey": "He loves a big crowd. The more people, the happier he'd be! Plus, I'd really like you to see this fireworks display. Consider it a small token of my gratitude.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Don't worry, I've tested them multiple times. They're 100% safe, guaranteed!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Talk to Frantz and find out what happened"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Sigh... I guess I have no choice but to accept the inquiry... I won't make it to the farewell ceremony now...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "I'm sorry, {PlayerName}. Asking you to testify for me when you don't even know the full story is indeed too much...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 58,
+              "PlotLineKey": "Tell me what this is all about.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Here's the thing... My mentor, Edgar, will be retiring from the Academy tomorrow.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "He's the most renowned professor in the field of Crystallized Energy Core Synthesis, and here I am, his least talented pupil, who's a little... \"distracted,\" if I might add.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Frantz",
+          "PlotLineKey": "While everyone else was researching how to increase capacity in energy storage, I was obsessed with studying the detonation of Crystallized Energy Cores.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Frantz",
+          "PlotLineKey": "And, well, I've caused my fair share of trouble over these years at the Academy. Lab fires, small explosions... those have been my daily, and Professor Edgar was always the one who had to clean up my messes...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Frantz",
+          "PlotLineKey": "I've always wanted to repay my mentor's teachings. After thinking it over, I decided... to throw a grand fireworks show as a farewell gift for Professor Edgar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Frantz",
+          "PlotLineKey": "But it was a last-minute idea, and I was short on time. I couldn't wait for Academy approval, and I definitely didn't want the professor to find out. So... I had to \"borrow\" some materials from the lab...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 59,
+              "PlotLineKey": "You meant well, but it's still a violation of the rules.",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 60,
+              "PlotLineKey": "Do you even have a fireworks permit?",
+              "PlayVoice": false,
+              "JumpToId": 11
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professor Edgar always taught me to be an honest scholar... So, when this is over, I'll report myself to the Academy and take whatever punishment they give me!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Frantz",
+          "PlotLineKey": "That said, given my research field, I do have a special permit for fireworks displays! Strictly limited to the Tactical Proving Grounds, of course.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 11,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Given my research field, I do have a special permit for fireworks displays! Strictly limited to the Tactical Proving Grounds, of course.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professor Edgar always taught me to be an honest scholar... So, when this is over, I'll report myself to the Academy and take whatever punishment they give me!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Could you attend the farewell ceremony tomorrow at the Proving Grounds in my place? Please help me bring the fireworks there. At the very least... I want the professor to have this gift.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Don't worry, I've tested them multiple times. They're 100% safe, guaranteed!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Also... please don't tell Professor Edgar what happened to me. I really don't want to embarrass him again...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Wait... I might be asking too much from you again! Sorry! Forget what I just said! Just do whatever you deem right!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Head to the Tactical Proving Grounds the next evening (18:00)"
+    },
+    {
+      "Title": "Head to the Tactical Proving Grounds and talk to Professor Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "When I'm no longer around, there won't be anyone left to put out your lab fires, Frantz. Do be extra careful with your experiments from now on.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "And don't forget to submit your thesis on time. A TARD-E even came looking for me about it last time...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Hehe... I'll be extra careful with that... Thank you so much for everything you've done for me all these years, Professor Edgar!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Frantz",
+          "PlotLineKey": "And professor... I have a gift for you...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Take a photo of Frantz and Professor Edgar"
+    },
+    {
+      "Title": "Head to the Tactical Proving Grounds the next evening (18:00)"
+    },
+    {
+      "Title": "Head to the Tactical Proving Grounds and talk to Professor Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "You must be... {PlayerName}? What an honor. Your reputation at the Academy precedes you!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "Are you here to discuss Crystallized Energy Cores? How unfortunate timing. Today is my last day here at the Academy.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "I'll be heading back to the New Federation. If you ever need anything, here's my contact information. You can always reach me through WavesLine...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "I'm here on behalf of Frantz. Due to some unexpected circumstances, he won't be attending your farewell ceremony...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 140,
+              "PlotLineKey": "(A white lie.)",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 141,
+              "PlotLineKey": "(Tell the truth.)",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "So, his research caught the eye of the Institute, and he's now tucked away on some top-secret project? I always knew the child's talent would be recognized eventually...",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "I see... So he chose to be honest about it. I'm proud of him for that. Given his good intentions, the Academy won't be too hard on him.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 137,
+              "PlotLineKey": "He asked me to offer you a gift.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Talk to Frantz and Professor Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professor Edgar... Sob...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "There, there, this is not a goodbye goodbye. No need for all the tears...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professor... I promise I'll achieve something great. I'll make sure your teachings weren't for nothing!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "No need for that. Just do me one favor. If you ever find yourself in a lab fire again, don't mention my name.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Hahaha... Okay, Professor Edgar! I promise I won't!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Talk to Professor Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "When you see Frantz next time, do tell him: do come visit me at my home when he has the time, and...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "He has always been my most proud student.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Talk to Frantz and Professor Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "So you added malleable substance powder to the Crystallized Energy Cores to alter their detonation pattern... thereby controlling the explosion's size and magnitude. Only you could come up with such a bizarre idea.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Well, you know me. Of all your students, I've got the weirdest research, the slowest progress, the latest thesis submissions, and a permanent record of lab incidents...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Frantz",
+          "PlotLineKey": "I've always thought I must be your worst student. But I still wanted to show my gratitude. In my own way...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "Mastering the detonation of a Crystallized Energy Core is a groundbreaking and highly complex feat. Naturally, it places extraordinary demands on a researcher.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "The path you've chosen is steeper than most. There were times when I worried you might lose heart... but now, seeing this...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "I realize my concerns were misplaced. Let this fireworks display stand as your final thesis submission.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "Do come visit me at my home when you have the time. And one more thing. I want you to always remember—",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "You have always been my proudest student.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Professor Edgar... Sob...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "There, there. Let's take a photo together... Would you be so kind, {PlayerName}?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 95,
+              "PlotLineKey": "Leave it to me!",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 96,
+              "PlotLineKey": "Frantz, say \"cheese!\"",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Thank you so much, {PlayerName}!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Frantz",
+          "PlotLineKey": "Sob... Cheese—!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Talk to Professor Edgar"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "So he added malleable substance powder to the Crystallized Energy Cores to alter their detonation pattern... thereby controlling the explosion's size and magnitude. Only he could come up with such a bizarre idea.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "Mastering the detonation of a Crystallized Energy Core is a groundbreaking yet highly complex feat. Naturally, it places extraordinary demands on a researcher.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "The path he has chosen is steeper than most. There were times when I worried you might lose heart... but now, seeing this...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "I realize my concerns were misplaced. Let this fireworks display stand as his final thesis submission.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "When you see him next time, do tell him: do come visit me at my home when he has the time, and...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Professor Edgar",
+          "PlotLineKey": "He has always been my most proud student.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

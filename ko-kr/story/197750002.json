@@ -1,42 +1,187 @@
 {
   "Id": 197750002,
-  "Name": "Quest_197750002_QuestName_197_1",
-  "Description": "Quest_197750002_QuestDesc_197_1",
+  "Name": "돌진! 분노의 질주!",
+  "Description": "학생 데이터를 지나치게 많이 사용해 시스템을 학습시킨 탓에,\n훈련용 탐사 바이크 개발이 중단된 상태다. 생물학 연구 동아리의 키노바가 당신의 도움을 요청하러 왔다",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 197750002,
   "ShowQuestList": [],
-  "QuestDesc": "Quest_197750002_QuestDesc_197_1",
+  "QuestDesc": "학생 데이터를 지나치게 많이 사용해 시스템을 학습시킨 탓에,\n훈련용 탐사 바이크 개발이 중단된 상태다. 생물학 연구 동아리의 키노바가 당신의 도움을 요청하러 왔다",
   "Conditions": [],
   "Chapters": [
+    {
+      "Title": "통신에서 언급된 좌표로 이동하기"
+    },
+    {
+      "Title": "키노바와 대화하기"
+    },
     {
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "???(통신 중)",
-          "PlotLineKey": "Event_BCJSYJQ_1_1",
+          "Speaker": "키노바",
+          "PlotLineKey": "안녕하세요! 보이드웜 기사 {PlayerName}! 전에 연락드렸던 생물학 연구 동아리 회원 키노바라고 해요!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "???(통신 중)",
-          "PlotLineKey": "Event_BCJSYJQ_1_2",
+          "Speaker": "키노바",
+          "PlotLineKey": "옆에 있는 이 바이크가 바로 저희가 개발한 휴리스틱 익사이팅 로봇 모토바이크(Heuristic Exciting Robot Motorbike) - 임베디드 시스템(Embedded System) 2형이에요. AI와 가상현실 기술이 탑재된 훈련용 탐사 바이크죠",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "???(통신 중)",
-          "PlotLineKey": "Event_BCJSYJQ_1_3",
+          "Speaker": "키노바",
+          "PlotLineKey": "평소에 약칭으로 「헤르메스」라고 부르는데, 기종명의 첫 글자를 따서, H.E.R.M.E.S.로 이어붙인 거죠",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "???(통신 중)",
-          "PlotLineKey": "Event_BCJSYJQ_1_4",
+          "Speaker": "키노바",
+          "PlotLineKey": "제 입으로 말하기 좀 부끄럽지만... 이 바이크는 저희 동아리에서 심혈을 기울여 만든 걸작이에요. 하지만 훈련 과정에서 학생 데이터를 너무 많이 썼는지, 지금은 오히려 타는 사람을 가리고, 보통 라이더는 아예 거부하더라고요",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 25,
+              "PlotLineKey": "왜 저를 찾으신 거죠?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 26,
+              "PlotLineKey": "전 그냥 평범한 학생일 뿐이에요",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "키노바",
+          "PlotLineKey": "당신과 린네의 활약은 아카데미에서 모르는 사람이 없을 거예요! 그 유명한 보이드웜 기사도 안된다면, 그 누구도 H.E.R.M.E.S.를 다룰 수 없어요!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "키노바",
+          "PlotLineKey": "너무 겸손하시네요. 당신과 린네의 활약은 아카데미에서 모르는 사람이 없을 거예요! 그 유명한 보이드웜 기사도 안된다면, 그 누구도 H.E.R.M.E.S.를 다룰 수 없어요!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "키노바",
+          "PlotLineKey": "테스트는 이제 마지막 단계만 남았어요. 참여해 보시겠어요?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 27,
+              "PlotLineKey": "구체적으로 어떻게 해야 하나요?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 28,
+              "PlotLineKey": "일단 규칙을 알려주세요",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "키노바",
+          "PlotLineKey": "아주 간단해요, 시뮬레이션 드라이브 시스템을 통해 경기를 완주하면 돼요. 온갖 상황에 대처할 수 있도록, 안전한 환경에서 라이더들을 훈련시키려고 만든 것이니까요",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "키노바",
+          "PlotLineKey": "라이더와 함께 트랙을 질주하는 게 H.E.R.M.E.S.의 본능적인 갈망이에요. 그는 여태껏 최강의 파트너를 기다려 왔죠!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "키노바",
+          "PlotLineKey": "경기 중에 장애물이 나타날 수도 있어요. 그건 훈련 과정에서 생성된 중복 데이터들이 구현된 거예요",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "키노바",
+          "PlotLineKey": "하지만 걱정할 필요 없어요. H.E.R.M.E.S.가 다양한 공격 모듈을 더한 맞춤형 스킬을 라이더에게 제공할 테니, 장애물은 날려버리면 돼요!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 29,
+              "PlotLineKey": "다른 라이더도 있어요?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "키노바",
+          "PlotLineKey": "네! 스트레스 테스트에 다른 라이더들이 참여했죠—— 그때만 해도 H.E.R.M.E.S.가 지금처럼 이상하진 않았거든요. 아카데미에서 유명한 라이더들을 몇 명 초대했는데, 그중에는 당신도 아는 사람이 있을 거예요",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "키노바",
+          "PlotLineKey": "완주율이 높을수록 H.E.R.M.E.S.의 호감도가 올라가고, 다른 라이더들의 스킬 데이터를 해제할 수 있어요. 그럼 또 다른 새로운 경험을 해볼 수 있어요",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "키노바",
+          "PlotLineKey": "걱정 마세요. 라이더를 좀 가린다는 점만 빼면 H.E.R.M.E.S.의 기능은 끝내주니까요. 저희 두 동아리가 공동으로 준비한 만큼, 퀄리티는 장담할게요!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "키노바",
+          "PlotLineKey": "제가 구할 수 있는 모든 라하이 로이의 지형 데이터를 담아 생동감 넘치는 홀로그램 트랙을 생성했어요",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "키노바",
+          "PlotLineKey": "그리고 100% 시뮬레이션 드라이브로 진행되기 때문에, 속도를 높여도 S.I.G.M.A. 님에게 과속 과태료 고지서가 날아올 일은 절대 없으니까 걱정 마세요!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 30,
+              "PlotLineKey": "꽤 재밌을 것 같아요",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 31,
+              "PlotLineKey": "테스트에 참여할게요",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "키노바",
+          "PlotLineKey": "잘 됐네요! 생물학 연구 동아리 모두를 대신해서 감사드려요! 그럼 H.E.R.M.E.S.를 타고 특별한 여정을 시작하세요!",
           "PlayVoice": false,
           "Options": []
         }
@@ -46,168 +191,61 @@
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_1",
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "{PlayerName}, 안녕하세요! 마음껏 질주할 수 있으면서, 안전성도 보장되는 시뮬레이션 바이크를 한번 즐겨시겠어요?",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_2",
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "저희 생물학 연구 동아리와 심리적 한계 확장 치료 동아리가 합작해서, AI 훈련 바이크를 새로 개발했거든요, 지금 테스트 참여자를 모집하고 있어요!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_3",
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "하지만 이 바이크는 좀 제멋대로고, 타는 사람을 가려서, {PlayerName}같은 운전 고수가 참여해 주시면 좋을 것 같아요!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_4",
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "이미 좌표를 보냈어요. 아직 공개되지 않은 최신형 바이크니 아주 특별한 경험이 될 거예요!",
           "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 25,
-              "PlotLineKey": "Event_BCJSYJQ_3_5",
-              "PlayVoice": false,
-              "JumpToId": 5
-            },
-            {
-              "TextId": 26,
-              "PlotLineKey": "Event_BCJSYJQ_3_6",
-              "PlayVoice": false,
-              "JumpToId": 6
-            }
-          ]
-        },
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
         {
-          "Id": 5,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_7",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 6,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_8",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 7,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_9",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 27,
-              "PlotLineKey": "Event_BCJSYJQ_3_10",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 28,
-              "PlotLineKey": "Event_BCJSYJQ_3_11",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 8,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_12",
+          "Id": 1,
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "{PlayerName}, 안녕하세요! 마음껏 질주할 수 있으면서, 안전성도 보장되는 시뮬레이션 바이크를 한번 즐겨시겠어요?",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 9,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_13",
+          "Id": 2,
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "저희 생물학 연구 동아리와 심리적 한계 확장 치료 동아리가 합작해서, AI 훈련 바이크를 새로 개발했거든요, 지금 테스트 참여자를 모집하고 있어요!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 10,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_14",
+          "Id": 3,
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "하지만 이 바이크는 좀 제멋대로고, 타는 사람을 가려서, {PlayerName}같은 운전 고수가 참여해 주시면 좋을 것 같아요!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 11,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_15",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 29,
-              "PlotLineKey": "Event_BCJSYJQ_3_16",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 12,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_17",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 13,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_18",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 14,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_19",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 15,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_20",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 16,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_21",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 30,
-              "PlotLineKey": "Event_BCJSYJQ_3_22",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 31,
-              "PlotLineKey": "Event_BCJSYJQ_3_23",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 17,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_24",
+          "Id": 4,
+          "Speaker": "???(통신 중)",
+          "PlotLineKey": "이미 좌표를 보냈어요. 아직 공개되지 않은 최신형 바이크니 아주 특별한 경험이 될 거예요!",
           "PlayVoice": false,
           "Options": []
         }

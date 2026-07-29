@@ -1,0 +1,539 @@
+{
+  "Id": 165850000,
+  "Name": "Sussurros das Ondas",
+  "Description": "Eri, membro autoproclamado da Associação dos Pioneiros, vem ao café e pede sua ajuda para recuperar as memórias espalhadas no Brilho Iridescente…",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165850000,
+  "ShowQuestList": [],
+  "QuestDesc": "Eri, membro autoproclamado da Associação dos Pioneiros, vem ao café e pede sua ajuda para recuperar as memórias espalhadas no Brilho Iridescente…",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100031,
+      "PreQuestName": "Estrelas que Dançam no Olhar"
+    },
+    {
+      "Type": "PreQuest",
+      "PreQuest": 11900018,
+      "PreQuestName": "Escama do Passado"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Fale com Namipon"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Bem-vind{Male=o;Female=a} de volta, Passageir{Male=o;Female=a}! Na hora certa! Alguém veio aqui procurando por você. Disse que é algo importante.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 14,
+              "PlotLineKey": "Um cliente na cafeteria?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 15,
+              "PlotLineKey": "Alguém que conhecemos?",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Sim! Que ocasião feliz!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 3,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Não, um rosto novo! Ah, isso pede uma celebração!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Graças a você e Chisa quebrarem o ciclo da Honami, o Café Shashou finalmente tem um novo visitante. Quem sabe, este café pode voltar a vibrar com vida.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 16,
+              "PlotLineKey": "Sobre aquela cliente...",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 17,
+              "PlotLineKey": "Você sabe mais alguma coisa?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Ela disse que é da Associação dos Pioneiros. Parecia... preocupada com uma \"avaliação de membros\".",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Conversamos. Ela perguntou sobre lugares bonitos para fotos. Sugeri a fonte.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Namipon",
+          "PlotLineKey": "As cerejeiras lá estão em plena floração. Elas ganharam a votação para... \"Lugar Mais Bonito da Travessia de Honami\"!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 18,
+              "PlotLineKey": "Associação dos Pioneiros...",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 19,
+              "PlotLineKey": "Associação...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Uhum. Sempre que isso aparecia, as coisas ficavam meio pesadas...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Muito complicado. Não é para uma capivara como eu. É melhor você perguntar para ela mesmo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Namipon",
+          "PlotLineKey": "O café precisa de mim, então deixo isso com você, Passageir{Male=o;Female=a}.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Certo. Vamos para a fonte então.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Ator Nº 1",
+          "PlotLineKey": "Associação... Avaliação... Hmm, mais palavras sofisticadas...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Ator Nº 1",
+          "PlotLineKey": "Parece que ela não é do tipo que fica parada relaxando...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Encontre Eri"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Eri",
+          "PlotLineKey": "Oi, sou a Eri da Associação dos Pioneiros. Finalmente nos encontramos!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Uma Deixada para Trás, mas não parece ser daqui. De onde ela veio?)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(...Estranho. Melhor descobrir as intenções dela primeiro.)",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 43,
+              "PlotLineKey": "Eu sou {PlayerName}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 44,
+              "PlotLineKey": "Namipon disse que você estava me procurando?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Eri",
+          "PlotLineKey": "Ah, sim! A \"Lenda Sombria da Justiça\"! Por favor, tenho um pedido para você!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 45,
+              "PlotLineKey": "...\"Lenda Sombria da Justiça\"?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 46,
+              "PlotLineKey": "Está falando de mim?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Eri",
+          "PlotLineKey": "Claro! Reconheci você na hora.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Eri",
+          "PlotLineKey": "Você é o parceiro da \"Mulher Misteriosa da Tesoura\". O herói de cabelos pretos, a mais nova lenda urbana de Honami!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Eri",
+          "PlotLineKey": "Não é só porque você é forte o suficiente para lutar contra as DTs. É o motivo pelo qual você faz isso. As pessoas conseguem ver que você está realmente tentando proteger esta cidade.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 47,
+              "PlotLineKey": "Heh, \"Mulher Misteriosa da Tesoura\"...",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 48,
+              "PlotLineKey": "Outro apelido bizarro.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Eri",
+          "PlotLineKey": "Qual é, lendas precisam de títulos legais. Faz parte do charme!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Eri",
+          "PlotLineKey": "Enfim, o verdadeiro motivo de eu ter procurado você é porque preciso da sua ajuda com um projeto. Quero fotografar a Cidade de Honami.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Eri",
+          "PlotLineKey": "Isso não é só por diversão. É para a minha avaliação de membro. Eu me chamo de membro da Associação dos Pioneiros, mas tecnicamente ainda estou aguardando a revisão de membro.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 49,
+              "PlotLineKey": "Revisão de membro?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 50,
+              "PlotLineKey": "Agora a coisa ficou séria.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Eri",
+          "PlotLineKey": "Eu sou fã da revista Geografia Wutherium desde criança. Entrar na Associação dos Pioneiros como editor? Esse é o sonho.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Eri",
+          "PlotLineKey": "Mas o Conselho Editorial tem um processo de avaliação maluco. Você precisa apresentar um projeto que esteja alinhado com a missão da Associação, fazer uma sessão de fotos, conseguir aprovação e publicar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Eri",
+          "PlotLineKey": "Finalmente escolhi meu tema, mas agora as ruas estão bloqueadas, DTs estão aparecendo por toda parte, e meu Terminal resolveu dar pau!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Eri",
+          "PlotLineKey": "Estava sem opções até começar a ouvir falar dos seus feitos heroicos... Por favor, você tem que me ajudar! Esta é minha única chance!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 51,
+              "PlotLineKey": "Tudo bem. Vou te ajudar.",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 52,
+              "PlotLineKey": "E a recompensa por tudo isso?",
+              "PlayVoice": false,
+              "JumpToId": 16
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Eri",
+          "PlotLineKey": "Obrigado, Lenda Sombria da Justiça! Não se preocupe, não vou deixar você trabalhar de graça!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 16,
+          "Speaker": "Eri",
+          "PlotLineKey": "Ah, não se preocupe. Não vou deixar um herói lendário trabalhar de graça!",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 17,
+          "Speaker": "Eri",
+          "PlotLineKey": "Então vamos começar. Por favor, tire uma foto desta fonte em seu melhor ângulo.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Eri",
+          "PlotLineKey": "Este lugar... costumava ser tão cheio de vida. Você podia ver pessoas cansadas parando por aqui, ouvindo o som da água e desfrutando de um momento de tranquilidade.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Eri",
+          "PlotLineKey": "Assim como o Café Shashou, esta fonte se tornou um marco na Travessia de Honami. É uma memória... a sensação de estar perfeitamente satisfeito.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 2,
+          "Speaker": "Ator Nº 1",
+          "PlotLineKey": "Ei, aqui!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Tire uma foto da fonte do gazebo na Travessia de Honami"
+    },
+    {
+      "Title": "Fale com Eri"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Eri",
+          "PlotLineKey": "A iluminação, o enquadramento, o timing... perfeitos. Simplesmente perfeitos!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Eri",
+          "PlotLineKey": "Pedir sua ajuda não poderia ter sido mais acertado. Obrigado! E claro, tenho que agradecer ao Namipon por nos apresentar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Eri",
+          "PlotLineKey": "O mascote da Honami sempre traz sorte. Onde quer que o Namipon vá, coisas boas o seguem.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Eri",
+          "PlotLineKey": "Então, é natural que nossa próxima parada tenha muito mais Namipons!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 413,
+              "PlotLineKey": "Certo. Vamos lá.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 414,
+              "PlotLineKey": "Talvez mais tarde.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 4,
+          "Speaker": "Eri",
+          "PlotLineKey": "Então, é natural que nossa próxima parada tenha muito mais Namipons!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 425,
+              "PlotLineKey": "Certo. Vamos lá.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 426,
+              "PlotLineKey": "Talvez mais tarde.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Olá novamente, Passageir{Male=o;Female=a}! Hm? Onde está {Male=o;Female=a} outr{Male=o;Female=a} Passageir{Male=o;Female=a}?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 279,
+              "PlotLineKey": "Ela realizou seu desejo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 280,
+              "PlotLineKey": "E partiu.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Entendo, entendo. Que pena. Eu até tinha preparado uma sobremesa para ela. Mais para mim, suponho eu.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Esta é a recompensa que ela prometeu. Ela deixou-a comigo para você.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Sabe, quando ela chegou aqui pela primeira vez, ela fez cara de alegre. Mas eu podia sentir o peso que ela carregava.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Na pequena aventura de vocês, ela ficou mais feliz?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 281,
+              "PlotLineKey": "...Sim.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 282,
+              "PlotLineKey": "Ela ficou feliz.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Namipon",
+          "PlotLineKey": "Maravilhoso! Afinal, garantir que o pessoal de Honami esteja feliz é uma das minhas obrigações, sabia!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Vá ao ponto fotográfico com Eri"
+    },
+    {
+      "Title": "Vá ao ponto fotográfico com Eri"
+    }
+  ]
+}

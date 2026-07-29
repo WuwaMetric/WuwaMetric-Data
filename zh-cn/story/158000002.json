@@ -1,0 +1,391 @@
+{
+  "Id": 158000002,
+  "Name": "如果你追到……",
+  "Description": "可能含有线索的地点出现了！为了找到失踪的机械，琳奈发出指引信息，邀请你去实验楼汇合。种种不同寻常的痕迹，无疑都是“非日常”的象征。是危险，还是虚惊一场？<br>与琳奈一同推理事件的真相吧。",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 158000002,
+  "ShowQuestList": [],
+  "QuestDesc": "事情好像不太妙，我们得快点了。",
+  "Conditions": [],
+  "Chapters": [
+    {
+      "Title": "与琳奈对话"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "琳奈",
+          "PlotLineKey": "根据记录，信号是在这附近断掉的。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "琳奈",
+          "PlotLineKey": "我们先在这附近找找看吧。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "跟随琳奈调查"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "这个是……轮胎的痕迹？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "琳奈",
+          "PlotLineKey": "轮胎抓力很大，唔，是HWT系列的配件啊……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "琳奈",
+          "PlotLineKey": "这种带特殊履带的结构一般都是用在特殊设备上的，比如搭载重型武器的防御机械……或者磁暴区救援相关的……",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 1218,
+              "PlotLineKey": "重型武器……",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 1219,
+              "PlotLineKey": "磁暴区救援？",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "琳奈",
+          "PlotLineKey": "那位同学给我们的资料里可一个字都没提啊……",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 5,
+          "Speaker": "琳奈",
+          "PlotLineKey": "嗯，并不像资料里提到的那样是调查磁暴区的机械，对吧？",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1220,
+              "PlotLineKey": "看来他在隐瞒些什么……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "琳奈",
+          "PlotLineKey": "嗯……我也这样想。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "琳奈",
+          "PlotLineKey": "预科班的工程学作业不会涉及到冰原探索和重武器相关的内容，所以基本上接触不到这种配件才对。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 1221,
+              "PlotLineKey": "但琳奈好像很清楚的样子哦？",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "琳奈",
+          "PlotLineKey": "咳咳咳……是时候找找别的线索了……！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "琳奈",
+          "PlotLineKey": "……好吧，改造载具的时候稍——微尝试了一下而已……不过，还没开出几米远就被S.I.G.M.A.先生抓包了。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "继续跟随琳奈调查"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "在墙上撞出了这么深的痕迹……",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "继续跟随琳奈调查"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "这是……机械的零件碎片？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "琳奈",
+          "PlotLineKey": "……看上去是因为高速碰撞受到了损伤，等等，这些有点像浮游炮的一部分……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "琳奈",
+          "PlotLineKey": "果然，搭载了武器，但这么容易就被剥落……强度堪忧诶……大概是他自己东拼西凑的零件吧。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "琳奈",
+          "PlotLineKey": "唔……这样看来，事情的经过大概是这位同学瞒着老师对巡行机械做了改造……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "……然后造成了意料之外的失控事故。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "琳奈",
+          "PlotLineKey": "这种事情，一旦被学校发现，肯定是要背处分的，搞不好还会被退学呢。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "琳奈",
+          "PlotLineKey": "如果想做这方面的研究，升上工学部之后肯定会有机会，他完全没必要这么着急……",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 675,
+              "PlotLineKey": "难道是想对学院不利？",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 676,
+              "PlotLineKey": "急于求成，想证明自己吗？",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "琳奈",
+          "PlotLineKey": "我一开始也这样怀疑过，但我看了他的研究记录，里面有很多非常有想法的优化，都是很好的设计思路，只是缺少一些经验去实现……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "琳奈",
+          "PlotLineKey": "如果是出于某种危险的想法，他大可不必做这些才对……",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 7,
+          "Speaker": "琳奈",
+          "PlotLineKey": "嗯……他似乎很想提前加入安瑟姆教授的研究小组，一直在向教授争取，但都被驳回了。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "琳奈",
+          "PlotLineKey": "可证明自己的方式，是靠在巡行机械上加装武器吗……？总觉得不太对。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 9,
+          "Speaker": "琳奈",
+          "PlotLineKey": "不管怎么说，他隐瞒了一部分事实的真相，不过……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "琳奈",
+          "PlotLineKey": "他在提到那张照片时的样子，让我感受到了一种……不一样的执念。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 677,
+              "PlotLineKey": "你觉得他有难言之隐？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "琳奈",
+          "PlotLineKey": "……嗯。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "琳奈",
+          "PlotLineKey": "呃，我会不会是想多了？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 678,
+              "PlotLineKey": "优柔寡断可不像你的风格。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 679,
+              "PlotLineKey": "在这方面，你更有经验不是吗？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "琳奈",
+          "PlotLineKey": "啊哈哈……我现在只是个享受青春的普通学生而已嘛。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "琳奈",
+          "PlotLineKey": "看到他刚才慌张的样子，我就会想起以前的自己……为了留下，用一个谎言掩盖另一个谎言，这种感觉并不好受。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "琳奈",
+          "PlotLineKey": "就当是我在自作多情吧——我想知道他在隐瞒些什么，想给他一个能够面对自己的契机。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "琳奈",
+          "PlotLineKey": "你愿意再陪陪我吗？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 680,
+              "PlotLineKey": "当然，说好了和你一起。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 681,
+              "PlotLineKey": "我也很好奇原因。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 682,
+              "PlotLineKey": "就当是阻止潜在危机了。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "琳奈",
+          "PlotLineKey": "谢谢你！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "琳奈",
+          "PlotLineKey": "那——再一次，合作愉快！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "琳奈",
+          "PlotLineKey": "事不宜迟，得快点定位到那个机械的踪迹才行……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "琳奈",
+          "PlotLineKey": "我去联系前辈们调取学院的监控，看现在的情况，它应该并不在会场内。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "琳奈",
+          "PlotLineKey": "……唔，有了！你休息一会儿！先等我消息！",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "查看琳奈的飞讯"
+    }
+  ]
+}

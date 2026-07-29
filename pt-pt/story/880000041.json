@@ -1,0 +1,301 @@
+{
+  "Id": 880000041,
+  "Name": "Vá Pescar",
+  "Description": "Hora da pescaria!",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 880000041,
+  "ShowQuestList": [],
+  "QuestDesc": "Hora da pescaria!",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100018,
+      "PreQuestName": "O Velho e a Baleia"
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Marco",
+          "PlotLineKey": "Ei, {PlayerName}! Venha aqui conhecer o Julien. Ele é um gato que simplesmente não resiste à vida do porto.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Marco",
+          "PlotLineKey": "Toda vez que dou um peixe para ele e tento conversar sobre suas grandes aspirações felinas, ele mia de volta para mim.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Julien",
+          "PlotLineKey": "Miau!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 54,
+              "PlotLineKey": "Quais são as aspirações felinas dele?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 55,
+              "PlotLineKey": "Por que exatamente ele está miando?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Marco",
+          "PlotLineKey": "Ele jura alcançar a grandeza felina máxima — capturar todas as criaturas! Não é mesmo, Julien?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Julien",
+          "PlotLineKey": "Miau... Miau!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 56,
+              "PlotLineKey": "Parece que ele concorda.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 57,
+              "PlotLineKey": "Parece que ele está discordando de você.",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Marco",
+          "PlotLineKey": "Sem dúvida! Se ele cumprir seu destino, terá todos os peixes que conseguir comer!",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Marco",
+          "PlotLineKey": "Impossível... Não tenho dúvidas de que ele pretende cumprir seu destino. Vai ter todos os peixes que conseguir comer!",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "",
+          "PlotLineKey": "Ao ouvir a palavra \"peixe\", Julien começa a miar de empolgação. Suas verdadeiras aspirações felinas ficam repentinamente claras.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 58,
+              "PlotLineKey": "Ele só mia para você esperando por peixe.",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 59,
+              "PlotLineKey": "Ele só fica rondando o porto procurando por peixe.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 60,
+              "PlotLineKey": "Ele deseja o domínio total sobre todos os peixe.",
+              "PlayVoice": false,
+              "JumpToId": 11
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Marco",
+          "PlotLineKey": "Que absurdo! Eu achei que ele tinha visto algo em mim...",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Marco",
+          "PlotLineKey": "Como pode ser?! Estamos falando dos sonhos do gato aqui. Não pode ser só sobre peixe!",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 11,
+          "Speaker": "Marco",
+          "PlotLineKey": "Há verdade nisso. Os peixes são a joia da coroa na vida de um gato!",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Marco",
+          "PlotLineKey": "Ah, Julien, me diz que não é verdade! É mesmo só por causa do peixe?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Julien",
+          "PlotLineKey": "Miau, miau!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 61,
+              "PlotLineKey": "Vai lá. Dá um peixe pra ele e vê o que acontece.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Marco",
+          "PlotLineKey": "Boa ideia... Mas eu não consegui pescar nem um hoje!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 62,
+              "PlotLineKey": "Eu tenho alguns peixes comigo.",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 63,
+              "PlotLineKey": "Eu também não tenho nenhum comigo.",
+              "PlayVoice": false,
+              "JumpToId": 16
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Marco",
+          "PlotLineKey": "Ah, sério? Você se importaria de me dar — Ah não, de dar um peixe pro Julien?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 16,
+          "Speaker": "Marco",
+          "PlotLineKey": "Eu entendo... Bem, se você encontrar algum peixe, poderia compartilhar alguns com o Julien?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 17
+        },
+        {
+          "Id": 17,
+          "Speaker": "Marco",
+          "PlotLineKey": "O Julien vai pagar por isso! Bem, eu é que vou pagar, mas você entende...",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Marco",
+          "PlotLineKey": "E então? Conseguiu pescar algum peixe?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 72,
+              "PlotLineKey": "Aqui está.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Marco",
+          "PlotLineKey": "Ah, obrigada, vou tentar agora mesmo! Ah, Julien. Venha aqui, Julien. Venha pegar seu peixinho.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Julien",
+          "PlotLineKey": "Miau!!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Julien pega alegremente o peixe e o devora em segundos, deixando apenas os ossos. Ele então se esfrega em sua mão para demonstrar gratidão.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Marco",
+          "PlotLineKey": "Nossa, você viu como ele estava mastigando aquilo?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 73,
+              "PlotLineKey": "Não dá pra recusar um lanchinho.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 74,
+              "PlotLineKey": "É a joia da coroa deles, afinal.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Marco",
+          "PlotLineKey": "Sim, sim! Muito obrigado. Você me ajudou a perceber a verdadeira aspiração felina do Julien!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Marco",
+          "PlotLineKey": "Aqui está. Você mereceu!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Julien",
+          "PlotLineKey": "Miau, miau!",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Entregue o peixe para Marco"
+    },
+    {
+      "Title": "Converse com Planck, depois vá pescar e complete o pedido dele"
+    }
+  ]
+}

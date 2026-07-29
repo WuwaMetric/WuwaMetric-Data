@@ -1,42 +1,187 @@
 {
   "Id": 197750002,
   "Name": "¡A todo gas! ¡Tiros y furia!",
-  "Description": "Quest_197750002_QuestDesc_197_1",
+  "Description": "Debido al uso excesivo de datos de estudiantes para entrenar el sistema, el desarrollo del simulador de la moto de expedición se ha estancado. Kinova, miembro del Club Biomático, ha acudido a ti en busca de ayuda.",
   "MaleTexture": "",
   "FemaleTexture": "",
   "AreaIcon": "",
   "QuestId": 197750002,
   "ShowQuestList": [],
-  "QuestDesc": "Quest_197750002_QuestDesc_197_1",
+  "QuestDesc": "Debido al uso excesivo de datos de estudiantes para entrenar el sistema, el desarrollo del simulador de la moto de expedición se ha estancado. Kinova, miembro del Club Biomático, ha acudido a ti en busca de ayuda.",
   "Conditions": [],
   "Chapters": [
+    {
+      "Title": "Dirígete a las coordenadas designadas."
+    },
+    {
+      "Title": "Habla con Kinova."
+    },
     {
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "¿?",
-          "PlotLineKey": "Event_BCJSYJQ_1_1",
+          "Speaker": "Kinova",
+          "PlotLineKey": "¡Oh, hola {PlayerName}! Qué guay conocer por fin {Male=al;Female=a la} Jinete de la Sierpe en persona. ¡Soy Kinova, la miembro del Club Biomático que te llamó!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "¿?",
-          "PlotLineKey": "Event_BCJSYJQ_1_2",
+          "Speaker": "Kinova",
+          "PlotLineKey": "Y este es el simulador de entrenamiento en el que hemos estado trabajando: Heurística Experimental Robótica en Moto de Expedición Simulada, modelo II. Funciona con IA avanzada y realidad virtual.",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "¿?",
-          "PlotLineKey": "Event_BCJSYJQ_1_3",
+          "Speaker": "Kinova",
+          "PlotLineKey": "La mayoría de nosotros simplemente lo llamamos HERMES. Ya sabes, el acrónimo.",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "¿?",
-          "PlotLineKey": "Event_BCJSYJQ_1_4",
+          "Speaker": "Kinova",
+          "PlotLineKey": "Sinceramente, a pesar de todo el trabajo invertido, se ha vuelto muy exigente sobre quién puede montarlo. Últimamente, ningún piloto normal puede arrancarlo. Creo que lo hemos entrenado con demasiados datos de estudiantes...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 25,
+              "PlotLineKey": "¿Por qué yo?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 26,
+              "PlotLineKey": "Pero si solo soy {Male=un alumno;Female=una alumna} más.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Kinova",
+          "PlotLineKey": "¡Venga, pero si todo el mundo sabe lo que Lynae y tú conseguisteis! Si {Male=el legendario;Female=la legendaria} Jinete de la Sierpe no puede con esto, entonces nadie puede.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Solo estás siendo {Male=modesto;Female=modesta}. ¡Todo el mundo sabe lo que Lynae y tú conseguisteis! Si {Male=el legendario;Female=la legendaria} Jinete de la Sierpe no puede con esto, entonces nadie puede.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Estamos a un paso de terminar nuestra prueba. ¿Podrías echarnos una mano, por favorcito?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 27,
+              "PlotLineKey": "¿Qué debo hacer exactamente?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 28,
+              "PlotLineKey": "¿Podrías explicarme las reglas antes?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Es fácil. Solo debes competir con el simulador. Lo desarrollamos para entrenar pilotos en situaciones de pista real, pero en un entorno completamente seguro.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Para HERMES, competir con un piloto es parte de su filosofía. ¡Está esperando al mejor compañero!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Quizás te encuentres con alguna interferencia extraña en pista, pero son solo datos de entrenamiento residuales tomando forma en la simulación.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Pero no tienes de qué preocuparte. HERMES se adapta a las habilidades de cada piloto. ¡Puedes soltar tus propios combos de ataque únicos contra ellos!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 29,
+              "PlotLineKey": "¿Entonces hay otros pilotos?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "Kinova",
+          "PlotLineKey": "¡Sí! Durante la prueba de estrés, antes de que HERMES se volviera tan quisquilloso, invité a algunos de los mejores pilotos de la Academia. Igual conoces a alguno.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Cuanto mejor compitas, mejor se sincronizará HERMES contigo. Eso desbloqueará los datos de otros pilotos y podrás probar estilos totalmente nuevos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Y no dejes que su actitud te asuste. HERMES tiene todas las funciones que necesitas. Es el esfuerzo conjunto entre la Sociedad de Terapia Alternativa del Umbral Psicológico y nosotros, después de todo. ¡Tendrás una experiencia de carrera de primera, garantizado!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Kinova",
+          "PlotLineKey": "Cargué todos los datos de terreno de Lahai-Roi que pude encontrar, así que las pistas son sumamente realistas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Kinova",
+          "PlotLineKey": "¿Y lo mejor de todo? ¡Como solo es un simulador, SIGMA no te multará por exceso de velocidad!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 30,
+              "PlotLineKey": "Suena divertido.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 31,
+              "PlotLineKey": "Lo probaré, entonces.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "Kinova",
+          "PlotLineKey": "¡Excelente! ¡Nuestro club te lo agradece de veras! ¡Súbete a HERMES y disfruta de tu viaje exclusivo!",
           "PlayVoice": false,
           "Options": []
         }
@@ -46,168 +191,61 @@
       "Dialogues": [
         {
           "Id": 1,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_1",
+          "Speaker": "¿?",
+          "PlotLineKey": "¡Hola, {PlayerName}! ¿Quieres sentir la emoción de la velocidad con el 100% de la seguridad? ¡Pues prueba nuestro simulador de motos!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 2,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_2",
+          "Speaker": "¿?",
+          "PlotLineKey": "Es un sistema de entrenamiento con IA que nosotros, el Club Biomático, desarrollamos junto a la Sociedad de Terapia Alternativa del Umbral Psicológico. ¡Y en estos momentos estamos buscando pilotos de prueba!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 3,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_3",
+          "Speaker": "¿?",
+          "PlotLineKey": "La verdad es que el simulador tiene un pelín de carácter. Es bastante exigente con sus pilotos. ¡Precisamente por eso {Male=un;Female=una} piloto hábil como tú sería ideal!",
           "PlayVoice": false,
           "Options": []
         },
         {
           "Id": 4,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_4",
+          "Speaker": "¿?",
+          "PlotLineKey": "Te he enviado las coordenadas. Esta es una versión nueva aún secreta, ¡así que te espera una experiencia completamente única!",
           "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 25,
-              "PlotLineKey": "Event_BCJSYJQ_3_5",
-              "PlayVoice": false,
-              "JumpToId": 5
-            },
-            {
-              "TextId": 26,
-              "PlotLineKey": "Event_BCJSYJQ_3_6",
-              "PlayVoice": false,
-              "JumpToId": 6
-            }
-          ]
-        },
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
         {
-          "Id": 5,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_7",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 6,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_8",
-          "PlayVoice": false,
-          "Options": [],
-          "JumpToId": 7
-        },
-        {
-          "Id": 7,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_9",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 27,
-              "PlotLineKey": "Event_BCJSYJQ_3_10",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 28,
-              "PlotLineKey": "Event_BCJSYJQ_3_11",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 8,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_12",
+          "Id": 1,
+          "Speaker": "¿?",
+          "PlotLineKey": "¡Hola, {PlayerName}! ¿Quieres sentir la emoción de la velocidad con el 100% de la seguridad? ¡Pues prueba nuestro simulador de motos!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 9,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_13",
+          "Id": 2,
+          "Speaker": "¿?",
+          "PlotLineKey": "Es un sistema de entrenamiento con IA que nosotros, el Club Biomático, desarrollamos junto a la Sociedad de Terapia Alternativa del Umbral Psicológico. ¡Y en estos momentos estamos buscando pilotos de prueba!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 10,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_14",
+          "Id": 3,
+          "Speaker": "¿?",
+          "PlotLineKey": "La verdad es que el simulador tiene un pelín de carácter. Es bastante exigente con sus pilotos. ¡Precisamente por eso {Male=un;Female=una} piloto hábil como tú sería ideal!",
           "PlayVoice": false,
           "Options": []
         },
         {
-          "Id": 11,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_15",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 29,
-              "PlotLineKey": "Event_BCJSYJQ_3_16",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 12,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_17",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 13,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_18",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 14,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_19",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 15,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_20",
-          "PlayVoice": false,
-          "Options": []
-        },
-        {
-          "Id": 16,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_21",
-          "PlayVoice": false,
-          "Options": [
-            {
-              "TextId": 30,
-              "PlotLineKey": "Event_BCJSYJQ_3_22",
-              "PlayVoice": false,
-              "JumpToId": null
-            },
-            {
-              "TextId": 31,
-              "PlotLineKey": "Event_BCJSYJQ_3_23",
-              "PlayVoice": false,
-              "JumpToId": null
-            }
-          ]
-        },
-        {
-          "Id": 17,
-          "Speaker": "Stay tuned",
-          "PlotLineKey": "Event_BCJSYJQ_3_24",
+          "Id": 4,
+          "Speaker": "¿?",
+          "PlotLineKey": "Te he enviado las coordenadas. Esta es una versión nueva aún secreta, ¡así que te espera una experiencia completamente única!",
           "PlayVoice": false,
           "Options": []
         }

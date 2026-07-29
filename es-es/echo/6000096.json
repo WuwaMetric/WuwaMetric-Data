@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Elite/ME1QunJingMd00501/CommonAnim/Stand2.Stand2",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32031_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32031_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32031_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32031_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_32031_UI.T_IconMonsterHead732_32031_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_32031_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_32031_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -82,7 +83,7 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 20,
-    "DescriptionEx": "Se transforma en Brazal Escarpado para atacar a los enemigos, infligiendo un 313.20% de Daño Espectro. Mantén presionada la habilidad de Eco para mantener la forma de Eco y embestir a los enemigos, infligiendo un 469.80% de Daño Espectro.<br>REU: 20 s.",
+    "DescriptionEx": "Transfórmate en Brazal Escarpado para atacar a los enemigos, infligiendo un 313.20% de Daño Espectro. Mantén presionada la habilidad de Eco para mantener la forma de Eco y embestir a los enemigos, infligiendo un 469.80% de Daño Espectro.<br>REU: 20 s.",
     "SimplyDescription": "Se transforma en Brazal Escarpado para atacar a los enemigos, infligiendo Daño Espectro. Mantén presionada la habilidad de Eco para embestir a los enemigos, infligiendo Daño Espectro.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
@@ -123,15 +124,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_31031_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_31031_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_31031_UI.T_Mstskil_31031_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20008001,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "174%",
+          "208.8%",
+          "243.6%",
+          "278.4%",
+          "313.2%"
+        ],
+        "Energy": [
+          4.35
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.74
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20008002,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "261%",
+          "313.2%",
+          "365.4%",
+          "417.6%",
+          "469.8%"
+        ],
+        "Energy": [
+          6.52
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.61
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "Espectro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -151,8 +214,10 @@
         "FetterGroupName": "Brillo perpetuo",
         "AccessId": 202018,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 11,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightError.T_IconElementAttriLightError"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLightError.T_IconElementAttriLightError",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_LightError.T_IconElementAttri128_LightError"
       },
       "Fetter": {
         "Id": 11,
@@ -192,8 +257,10 @@
         "FetterGroupName": "Ráfagas de viento",
         "AccessId": 202021,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 16,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindError.T_IconElementAttriWindError"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriWindError.T_IconElementAttriWindError",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_WindError.T_IconElementAttri128_WindError"
       },
       "Fetter": {
         "Id": 16,
@@ -226,8 +293,10 @@
         "FetterGroupName": "Ley de la armonía",
         "AccessId": 202025,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 21,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport.T_IconElementAttriSupport"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriSupport.T_IconElementAttriSupport",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Support.T_IconElementAttri128_Support"
       },
       "Fetter": null
     }
@@ -236,11 +305,15 @@
     "Brillo perpetuo": {
       "EffectDescriptions": [
         "Daño Espectro +10%",
-        "Infligir a los enemigos con Espectro estridente aumenta la Prob. CRIT un 20% durante 15 s. Atacar a los enemigos con 10 de Espectro estridente otorga un 15% de Bonif. de Daño Espectro durante 15 s."
+        "Aplicar Espectro estridente a los enemigos aumenta la Prob. CRIT un 20% durante 15 s. Atacar a los enemigos con 10 de Espectro estridente otorga un 15% de Bonif. de Daño Espectro durante 15 s."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Ráfagas de viento": {
@@ -251,14 +324,21 @@
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "Ley de la armonía": {
       "EffectDescriptions": [
-        "Al lanzar la Habilidad de Eco, su Bonif. de daño de ataque cargado aumenta un 30% durante 4 s. La Bonif. de daño de Habilidad de Eco de los personajes del equipo aumenta un 4% durante 30 s, acumulándose hasta 4 veces. Los Ecos con el mismo nombre solo pueden activar este efecto una vez, y su registro de activación se borra junto con el efecto. Al alcanzar 4 acumulaciones, volver a lanzar la Habilidad de Eco reinicia la duración."
+        "Al lanzar la Habilidad de Eco, su Bonif. de daño de Ataque cargado aumenta un 30% durante 4 s. La Bonif. de daño de Habilidad de Eco de los personajes del equipo aumenta un 4% durante 30 s, acumulándose hasta 4 veces. Los Ecos con el mismo nombre solo pueden activar este efecto una vez, y su registro de activación se borra junto con el efecto. Al alcanzar 4 acumulaciones, volver a lanzar la Habilidad de Eco reinicia la duración."
       ],
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio."
+      ],
+      "EffectKeys": [
+        3
       ]
     }
   }

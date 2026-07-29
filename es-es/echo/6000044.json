@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1HuiYingMd00101/CommonAnim/Stand2_1.Stand2_1",
   "TypeDescription": "Eco",
   "AttributesDescription": "Después de equipar, puedes obtener atributos, habilidades activas, y bonificaciones de efectos específicos.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_994_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_994_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_994_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_994_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_994_UI.T_IconMonsterHead732_994_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_994_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_994_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -93,8 +94,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 20,
-    "DescriptionEx": "Se transforma en Engendro de Lampilumen. Realizar hasta 3 ataques consecutivos.<br>Soltar un choque congelante realizando golpes consecutivos hacia adelante, con los dos primeros golpes infligiendo un 200.16% y 200.16% de Daño Gelio respectivamente, y el golpe final infligiendo un 266.88% de Daño Gelio. Los enemigos serán congelados al ser golpeados.<br>Cada choque aumenta el Daño Gelio del personaje actual en un 4.00% y el Daño de la Habilidad de resonancia infligido en un 4.00% durante 15 s, acumulándose hasta 3 veces.<br>REU: 20 s.",
-    "SimplyDescription": "Se transforma en Engendro de Lampilumen para atacar continuamente a los enemigos, causando Daño Gelio. Aumentar el Daño Gelio del personaje actual y el daño de la habilidad de Resonancia.",
+    "DescriptionEx": "Transfórmate en Engendro de Lampilumen. Realizar hasta 3 ataques consecutivos.<br>Soltar un choque congelante realizando golpes consecutivos hacia adelante, con los dos primeros golpes infligiendo un 200.16% y 200.16% de Daño Gelio respectivamente, y el golpe final infligiendo un 266.88% de Daño Gelio. Los enemigos serán congelados al ser golpeados.<br>Cada choque aumenta el Daño Gelio del personaje actual en un 4.00% y el Daño de la Habilidad de resonancia infligido en un 4.00% durante 15 s, acumulándose hasta 3 veces.<br>REU: 20 s.",
+    "SimplyDescription": "Se transforma en Engendro de Lampilumen para atacar continuamente a los enemigos, causando Daño Gelio. Aumentar el Daño Gelio del personaje actual y el daño de la Habilidad de resonancia.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [
       "19",
@@ -161,15 +162,107 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_994_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_994_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_Mstskil_994_UI.T_Mstskil_994_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28000701,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "125.1%",
+          "143.86%",
+          "162.63%",
+          "181.39%",
+          "200.16%"
+        ],
+        "Energy": [
+          3.12
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.251
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28000702,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "125.1%",
+          "143.86%",
+          "162.63%",
+          "181.39%",
+          "200.16%"
+        ],
+        "Energy": [
+          3.12
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.251
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 28000703,
+        "Type": "Habilidad de Eco",
+        "DmgType": "Damage",
+        "PropertyName": "ATQ",
+        "RateLv": [
+          "166.8%",
+          "191.82%",
+          "216.84%",
+          "241.86%",
+          "266.88%"
+        ],
+        "Energy": [
+          4.17
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.668
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp",
   "Element": {
     "Id": 1,
     "Name": "Gelio",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementIce1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -189,8 +282,10 @@
         "FetterGroupName": "Escarcha helada",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 1,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriIce.T_IconElementAttriIce",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice"
       },
       "Fetter": {
         "Id": 1,
@@ -223,6 +318,10 @@
       "DefineDescriptions": [
         "Una Sonata aparentemente tranquila pero poderosa que pertenece a los poderosos que pueden manipular el trueno. Las tormentas no emiten una advertencia, pero nadie puede ignorar su presagio.",
         "Una Sonata enérgica e intensa que pertenece a los guerreros que pueden conquistar el campo de batalla. La llama ardiente es el ritmo de la marcha, los pasos triunfantes sobre la llama con convicciones ardientes."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

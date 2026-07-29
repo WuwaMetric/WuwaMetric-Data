@@ -3,7 +3,7 @@
   "Name": "Coraza del Reactor",
   "RarityId": 3,
   "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.png",
-  "BigIcon": "0",
+  "BigIcon": "/Game/Aki/UI/UIResources/Common/Image/ImgBoss/T_Boss_34022.T_Boss_34022",
   "Tachine": "/Game/Aki/UI/UIResources/UiSingleTower/Image/T_UiSingleTowerMonster1_UI.T_UiSingleTowerMonster1_UI",
   "ElementIdArray": [
     2
@@ -11,7 +11,7 @@
   "MonsterEntityID": "Monster_Branch3.0_006",
   "MonsterPose": "0",
   "UndiscoveredDes": "Componente interno del Motor Reactor encargado de su protección. Cuando las defensas se activan, combate para eliminar a todos los intrusos.",
-  "DiscoveredDes": "Este enemigo presenta una <span style=\"color:#ffd12f;\" class=\"font-bold\">elevada RES</span> a <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br>El ataque a distancia [Tajo explosivo] de la Coraza del Reactor puede devolverse, causándole daño y reduciendo su Fuerza de vibración.<br>Mientras ataca o tras recibir varios contraataques, la Coraza exhibirá el Núcleo vulnerable en el brazo izquierdo. Atacar el Núcleo vulnerable inhabilitará la armadura de la Coraza del Reactor, imposibilitándole que ataque.<br>Infligir efectos negativos expone inmediatamente el Núcleo vulnerable. Si destruyes la armadura de la Coraza del Reactor mientras sufre efectos negativos, el daño final provocado por efectos negativos aumentará en un 100% durante 30 s. Mientras dura este efecto, el Núcleo vulnerable no volverá a exponerse.<br>Desde que el Exotitán colocase el Motor Reactor sobre Lahai-Roi, vigila incansable los movimientos de Aleph-1.<br>Cuando se activan sus defensas, la Coraza del Reactor emerge de las profundidades del pozo energético. Su única misión es eliminar a los intrusos a cualquier precio, sin importar si su propia estructura colapsa.<br>Las investigaciones de la Unión Intergaláctica indican que la Coraza del Reactor formó parte del Exotitán. Comparten la misión de resistir al Trenodiano y salvaguardar la civilización.",
+  "DiscoveredDes": "Este enemigo presenta una <span style=\"color:#ffd12f;\" class=\"font-bold\">elevada RES</span> a <span style=\"color:#fbcaad;\">Daño Fusión</span>.<br>El ataque a distancia [Tajo explosivo] de la Coraza del Reactor puede devolverse, causándole daño y reduciendo su Fuerza de vibración.<br>Mientras ataca o tras recibir varios contraataques, la Coraza exhibirá el Núcleo vulnerable en el brazo izquierdo. Atacar el Núcleo vulnerable inhabilitará la armadura de la Coraza del Reactor, imposibilitándole que ataque.<br>Infligir Efectos Negativos expone inmediatamente el Núcleo vulnerable. Si destruyes la armadura de la Coraza del Reactor mientras sufre Efectos Negativos, el daño final provocado por Efectos Negativos aumentará en un 100% durante 30 s. Mientras dura este efecto, el Núcleo vulnerable no volverá a exponerse.<br>Desde que el Exotitán colocase el Motor Reactor sobre Lahai-Roi, vigila incansable los movimientos de Aleph-1.<br>Cuando se activan sus defensas, la Coraza del Reactor emerge de las profundidades del pozo energético. Su única misión es eliminar a los intrusos a cualquier precio, sin importar si su propia estructura colapsa.<br>Las investigaciones de la Unión Intergaláctica indican que la Coraza del Reactor formó parte del Exotitán. Comparten la misión de resistir al Trenodiano y salvaguardar la civilización.",
   "PerchId": [
     13
   ],
@@ -920,6 +920,35 @@
     }
   },
   "Rarity": "Clase de marea ",
+  "Element": {
+    "Id": 2,
+    "Name": "Fusión",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.png"
+  },
+  "Detection": {
+    "Id": 340000220,
+    "BlueprintType": "Monster_Branch3.0_006",
+    "MarkId": 5041,
+    "Name": "MonsterInfo_340000220_Name",
+    "ShowReward": 7128,
+    "BlueprintTypeList": [
+      "Monster_Branch3.0_006",
+      "Monster_Branch3.0_059"
+    ],
+    "EntityConfigId": 0,
+    "DangerType": 2,
+    "TypeDescription2": 20,
+    "AttributesDescriptionLock": "MonsterInfo_340000220_UndiscoveredDes",
+    "AttributesDescriptionUnlock": "MonsterInfo_340000220_DiscoveredDes",
+    "BigIcon": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.T_IconMonsterHead_34022_UI",
+    "Icon": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.T_IconMonsterHead_34022_UI",
+    "TemporaryIconUnLock": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.T_IconMonsterHead_34022_UI",
+    "TemporaryIconlock": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34022_UI.T_IconMonsterHead_34022_UI",
+    "BeginTimeStamp": 300,
+    "LockCon": 0,
+    "MonsterInfoId": 340000220,
+    "NightMareDetectionId": 0
+  },
   "AttributeComponent": {
     "PropertyId": 390080035,
     "Level": 1,
@@ -948,6 +977,7 @@
         }
       ]
     },
-    "MonsterPropGrowthId": 3001
+    "MonsterPropGrowthId": 3001,
+    "FightMusicBanRadioMusic": true
   }
 }

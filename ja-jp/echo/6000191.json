@@ -2,7 +2,7 @@
   "ItemId": 60001915,
   "MonsterId": 6000191,
   "ParentMonsterId": 0,
-  "MonsterName": "Stay tuned",
+  "MonsterName": "シギルム",
   "ElementType": [
     5
   ],
@@ -32,12 +32,13 @@
     0,
     0
   ],
-  "StandAnim": "/Game/Aki/Character/Monster/Boss/MB1XinjiLemuMd10011/CommonAnim/Stand2_Air.Stand2_Air",
+  "StandAnim": "/Game/Aki/Character/Monster/Boss/MB1XinjiLemuMd10011/CommonAnim/Stand2_Ground_NoMask.Stand2_Ground_NoMask",
   "TypeDescription": "音骸",
   "AttributesDescription": "装備することでステータスにボーナスが入り、音骸スキルも使用可能になりあらゆる能力が強化される。",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34025_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34025_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34025_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34025_0_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_34025_0_UI.T_IconMonsterHead732_34025_0_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_34025_0_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_34025_0_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -59,28 +60,48 @@
     "PhantomSkillId": 280037,
     "BuffIds": [],
     "SettleIds": [
-      28003701
+      28003701,
+      28003702
     ],
     "BuffEffects": [
-      290001035
+      290001035,
+      80034052
     ],
     "ChargeEfficiency": 0,
     "SkillGroupId": 200002,
     "SkillCD": 20,
-    "DescriptionEx": "音骸スキルを発動すると、シギルムを召喚し、敵に1段273.60%と1段25.00%の焦熱ダメージを与える。<br>メイン音骸スロットに装備時、装備キャラがエイメスの場合、自身の共鳴解放ダメージが20アップ。<br>クールタイム：{3}秒",
-    "SimplyDescription": "シギルムを召喚し、敵に焦熱ダメージを与える。\nエイメスがメイン音骸スロットに装備時、自身の共鳴解放ダメージをアップ。",
+    "DescriptionEx": "音骸スキルを発動すると、シギルムを召喚し、敵に1段68.40%と1段205.20%の焦熱ダメージを与える。<br>メイン音骸スロットに装備時、装備キャラがエイメスの場合、自身の共鳴解放ダメージが25.00%アップ。<br>クールタイム：20秒",
+    "SimplyDescription": "シギルムを召喚し、敵に焦熱ダメージを与える。\nエイメスがメイン音骸スロットに装備時、自身の共鳴解放ダメージがアップ。",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
       {
         "ArrayString": [
-          "152.00%",
+          "38.00%",
+          "114.00%",
           "25.00%",
           "20"
         ]
       },
       {
         "ArrayString": [
+          "45.60%",
+          "136.80%",
+          "25.00%",
+          "20"
+        ]
+      },
+      {
+        "ArrayString": [
+          "53.20%",
+          "159.60%",
+          "25.00%",
+          "20"
+        ]
+      },
+      {
+        "ArrayString": [
+          "60.80%",
           "182.40%",
           "25.00%",
           "20"
@@ -88,35 +109,84 @@
       },
       {
         "ArrayString": [
-          "212.80%",
-          "25.00%",
-          "20"
-        ]
-      },
-      {
-        "ArrayString": [
-          "243.20%",
-          "25.00%",
-          "20"
-        ]
-      },
-      {
-        "ArrayString": [
-          "273.60%",
+          "68.40%",
+          "205.20%",
           "25.00%",
           "20"
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.png",
-    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34020_UI.T_MstSkil_34020_UI",
-    "SpecialViewIcon": ""
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34025_UI.webp",
+    "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_34025_UI.T_MstSkil_34025_UI",
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28003701,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "38%",
+          "45.6%",
+          "53.2%",
+          "60.8%",
+          "68.4%"
+        ],
+        "Energy": [
+          0.23
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.38
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28003702,
+        "Type": "音骸スキル",
+        "DmgType": "Damage",
+        "PropertyName": "攻撃力",
+        "RateLv": [
+          "114%",
+          "136.8%",
+          "159.6%",
+          "182.4%",
+          "205.2%"
+        ],
+        "Energy": [
+          2.13
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.14
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp",
   "Element": {
     "Id": 5,
     "Name": "回折",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementLight1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -138,8 +208,8 @@
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
         "SortId": 27,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Ice.T_IconElementAttri128_Ice",
-        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriLight.T_IconElementAttriLight"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA1.T_IconElementAttriFireA1",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_FireA1.T_IconElementAttri128_FireA1"
       },
       "Fetter": null
     }
@@ -148,11 +218,15 @@
     "アストロ・ロード": {
       "EffectDescriptions": [
         "焦熱ダメージが10%アップ",
-        "キャラが敵に【斉爆効果】または【震撃協和・オフセット】を付与時、自身のクリティカル率が20%、焦熱ダメージが20%アップし、8秒間持続。"
+        "キャラが敵に【斉爆効果】または【震撃協和・オフセット】を付与時、自身のクリティカル率が20%、焦熱ダメージが20%アップ、8秒間持続。"
       ],
       "DefineDescriptions": [
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。",
         "一見平静の裏に力が漲っているハーモニー。雷電を司る強者に属する。暴風は警告を与えないが、その前兆を無視できる人はないだろう。"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

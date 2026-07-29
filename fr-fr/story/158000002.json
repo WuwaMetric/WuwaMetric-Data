@@ -1,0 +1,391 @@
+{
+  "Id": 158000002,
+  "Name": "Si tu l'attrapes...",
+  "Description": "Un nouvel indice apparaît. Pour récupérer le mécha de patrouille disparu, Lynae t'invite à enquêter avec elle au laboratoire. Une trace inhabituelle après l'autre mène vers quelque chose de loin d'être ordinaire. Une véritable menace vous attend-elle ? Ou n'est-ce qu'une fausse alerte ?<br>Travaille avec Lynae pour découvrir la vérité.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 158000002,
+  "ShowQuestList": [],
+  "QuestDesc": "Oh-oh… J'ai un mauvais pressentiment. Il faut se dépêcher.",
+  "Conditions": [],
+  "Chapters": [
+    {
+      "Title": "Parler à Lynae"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Lynae",
+          "PlotLineKey": "D'après le journal de données, le signal a été coupé pile dans ce secteur.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Fouillons les environs, voyons ce qu'on peut trouver.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Suivre Lynae pour enquêter"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Des… traces de pneus ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Des pneus à forte adhérence. Hmm, série HWT. Pas étonnant…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Un système de chenilles renforcé comme ça, on le trouve plutôt sur des équipements spéciaux : des méchas de sécurité lourdement armés… ou des modèles conçus pour les secours en zone de tempête.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 1218,
+              "PlotLineKey": "Lourdement armés…",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 1219,
+              "PlotLineKey": "Secours en zone de tempête ?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Pourtant, ça ne figurait pas dans les fichiers qu'il m'a donnés…",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 5,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Ça ne ressemble pas vraiment à un modèle « d'expédition », hein ?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1220,
+              "PlotLineKey": "Il nous cache quelque chose…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Exactement… Tu lis dans mes pensées.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Les séances d'ingénierie du cours préparatoire ne couvrent ni l'exploration des terres givrées ni l'armement lourd. Normalement, il ne devrait pas avoir accès à ce genre de module.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 1221,
+              "PlotLineKey": "Mais toi, tu as l'air de t'y connaître.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Ahem… Enfin, bref, il est temps de trouver d'autres indices !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lynae",
+          "PlotLineKey": "… D'accord. J'ai fait un test en réglant ma moto… vraiment juste un peu… Mais je me suis fait choper par A.E.G.I.S. au bout de quelques mètres à peine…",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Continuer à enquêter"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Regarde la taille du trou qu'il a fait dans le mur…",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Continuer à enquêter"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Ce sont… des pièces de mécha ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Lynae",
+          "PlotLineKey": "… On dirait que ça s'est détaché lors d'un impact à grande vitesse. Attends, ce sont des pièces de canon planeur… ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Il était donc bien armé, mais tout a basculé bien trop facilement. La structure est clairement bancale… Il a sans doute soudé tout ce qu'il a pu récupérer comme pièces de rechange.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Hmm… On dirait que cet étudiant a modifié le mécha de patrouille en douce, au nez et à la barbe des profs…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "…Il a ensuite perdu le contrôle. Quelle surprise.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Si l'académie l'apprend, il risque clairement des sanctions disciplinaires. Ou pire encore, il pourrait se faire exclure.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Lynae",
+          "PlotLineKey": "S'il souhaitait mener ce type de recherches, l'admission dans le département d'Ingénierie lui aurait offert cette possibilité. Pourquoi une telle précipitation…",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 675,
+              "PlotLineKey": "Tu penses qu'il essaie de saboter l'académie ?",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 676,
+              "PlotLineKey": "Ou qu'il cherche juste à faire ses preuves ?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Lynae",
+          "PlotLineKey": "C'est ce que je me suis dit au début. Mais en fouillant dans ses journaux de recherche, j'ai trouvé pas mal d'idées ingénieuses et de concepts vraiment solides. Il lui manque surtout l'expérience nécessaire pour les concrétiser…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Lynae",
+          "PlotLineKey": "S'il avait des intentions douteuses, pourquoi se donner autant de mal…",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 7,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Hmm… Il semble extrêmement déterminé à rejoindre l'équipe de recherche du professeur Anslem. Il a essayé de le convaincre à plusieurs reprises, mais s'est fait recaler à chaque fois.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Lynae",
+          "PlotLineKey": "L'ajout d'armement à un mécha de patrouille est-il réellement le meilleur moyen de se démarquer ? Il y a un truc qui ne colle pas.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Bref, il nous a caché une partie de la vérité. Mais…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lynae",
+          "PlotLineKey": "La façon dont son visage a changé quand il a parlé de cette photo… Ça m'a donné une impression d'obsession… bizarre.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 677,
+              "PlotLineKey": "Tu crois qu'il cache quelque chose de difficile à avouer ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lynae",
+          "PlotLineKey": "… Mmm-hmm.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Ou alors je me fais des films ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 678,
+              "PlotLineKey": "L'indécision, ce n'est pas ton genre.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 679,
+              "PlotLineKey": "Et toi, tu n'es pas censée être la plus expérimentée, justement ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Haha… Je ne suis qu'une étudiante ordinaire qui profite de ses meilleures années.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Le voir paniquer comme ça m'a rappelé qui j'étais avant… couvrir un mensonge par un autre, juste pour rester ici. Ce n'est pas agréable. Je le sais bien.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Peut-être que je suis trop sensible, mais… j'ai vraiment envie de savoir ce qu'il cache. Et si je peux l'aider à affronter ses peurs, j'aimerais le faire.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Tu es de mon côté, alors ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 680,
+              "PlotLineKey": "Bien sûr. On fait équipe.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 681,
+              "PlotLineKey": "Moi aussi, ça m'intrigue.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 682,
+              "PlotLineKey": "Disons que c'est une façon d'éviter une crise potentielle.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Merci beaaaucoup !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Bon… allons-y, partenaire !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Pas de temps à perdre. Il faut retrouver ce mécha au plus vite…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Je vais passer quelques coups de fil pour avoir accès aux caméras de surveillance de l'académie. D'après ce qu'on sait, il n'est pas sur le site de la fête.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Lynae",
+          "PlotLineKey": "… Oh, un instant ! Fais une petite pause ici pour l'instant. Attends mon signal !",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Consulter le message de Lynae"
+    }
+  ]
+}

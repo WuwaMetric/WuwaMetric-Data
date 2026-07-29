@@ -1,0 +1,288 @@
+{
+  "Id": 197800002,
+  "Name": "助けられた研究員",
+  "Description": "野外調査を行っていた研究員が、かつて「巫女様」に助けられたという。桔梗からキャンプの座標を受け取り、あなたはそこで手がかりを探すことにした。",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 197800002,
+  "ShowQuestList": [],
+  "QuestDesc": "野外調査を行っていた研究員が、かつて「巫女様」に助けられたという。桔梗からキャンプの座標を受け取り、あなたはそこで手がかりを探すことにした。",
+  "Conditions": [],
+  "Chapters": [
+    {
+      "Title": "桔梗と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "{PlayerName}さん、調べてみたところ、野外調査を行っていた方たちも、あの巫女を目撃しているようです。もしかしたら、彼らのキャンプ地に手がかりが残っているかもしれません。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "先ほど、その内一箇所の座標を送りました。他の場所については……あなたにばかりご負担をおかけするわけにはいきませんから、私にお任せください。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 79,
+              "PlotLineKey": "じゃあ、また後で。",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 80,
+              "PlotLineKey": "{Male=迷子になるなよ。;Female=迷子にならないでね。}",
+              "PlayVoice": false,
+              "JumpToId": 4
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "はい、また後ほど。どうか、巫女様の手がかりが見つかりますように。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "ふふ、ご安心ください。花持ちの訓練では、複雑な地形への対応も必須科目でしたから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "準備ができましたら、出発しましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "調査キャンプに向かう"
+    },
+    {
+      "Title": "桔梗のもとへ戻り、会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "{PlayerName}さん、こちらの調査は終わりました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "いつもの場所で落ち合いましょう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "来てくださったんですね。では、まず私の方から……正直なところ、あまり進展はありません。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "私が調査したエリアには、様々な情報が混在していて……どれが真に必要な情報なのか、判別が難しい状況でした。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "ですが、一冊の日誌が目に留まったのです。そこに記された生活様式は、故郷である穂波のものと酷似しており、あの巫女様ご本人が書かれた可能性が極めて高いと思われます。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "日誌にはこうありました――「昔に比べて、今日はかなり忙しい一日だった」と。朝昼晩の食事や、装束の手入れについて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "具体的な日付こそありませんでしたが、ある一日のスケジュールが詳細に記されていたのです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "恐らく……その日は穂波で何らかの祭事があったのでしょう。作法にこれほど精通している人物……巫女様ご本人以外にはありえません。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 107,
+              "PlotLineKey": "{Male=巫女という立場も楽じゃないな。;Female=巫女という立場も楽じゃないのね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 108,
+              "PlotLineKey": "{Male=穂波での巫女の地位は高いんだな。;Female=穂波での巫女の地位は高いみたいね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "ええ、その通りです。私たち市民にとって、巫女様は……そうですね、リナシータで言うところの「聖女様」のような存在ですから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "幼い頃は私も憧れましたが、大人になるにつれて、巫女になることが必ずしも幸せではないと知ってしまったのです……いえ、この話はもうやめましょう。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 109,
+              "PlotLineKey": "（調査した情報を彼女に伝える）",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "そうですか……一冊は調査隊員のもので、巫女様に助けられた記録だったのですね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "もう一冊については……誰のものかは不明ですが、その内容は「ある可能性」を示していると思います。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "つまり、「誰かに報告書の提出を要求されている」。そして「行動の自由はあるが、定期連絡は必須である」ということです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "私の推測ですが……巫女様とコレクティブの関係も、これと同じ構造なのではないでしょうか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "コレクティブが彼女の存在を把握していないはずがありません。もしかすると、巫女様は彼らと何らかの「協力関係」を結んでいるのでは……？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "彼女は間違いなく、この学園の「誰か」と、今も定期的に連絡を取り合っているはずです。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 110,
+              "PlotLineKey": "{Male=（……どうやら、俺が会ったあの巫女で間違いなさそうだ）;Female=（……どうやら、私が会ったあの巫女で間違いなさそう）}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "どうされました、{PlayerName}さん？何か思い当たることでも？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=いや、その推測は正しいと思う。実は以前、学園の事件を解決した時に……彼女に会っているんだ。;Female=いえ、その推測は正しいと思う。実は以前、学園の事件を解決した時に……彼女に会っているの。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=あの時も彼女の正体が気になったんだが、同行者に釘を刺されてね。;Female=あの時も彼女の正体が気になったんだけど、同行者に釘を刺されてね。}",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 111,
+              "PlotLineKey": "（ルシラーの口調を真似て）",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "「そういえば、あの巫女の存在が気になるでしょう？」",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "「ただ、まだ話す時ではないわ。これは学園長としての判断でもあり、安全のための配慮でもある。まあ、いずれにせよ、そのうち会うことになるでしょうけど」",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=……そんな期待した目で見ないでくれ。あの学園長を問い詰めたところで、簡単には教えてくれない。;Female=……そんな期待した目で見ないで。あの学園長を問い詰めたところで、簡単には教えてくれないよ。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "……分かりました。ですが、これだけの偶然が重なったのです。彼女はこの学園にいる……そう確信しました。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 22,
+          "Speaker": "桔梗（キキョウ）",
+          "PlotLineKey": "別の方法から彼女の足跡を追ってみます。今日はお疲れ様でした。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "「スキャン」を使い、キャンプの近くで手がかりを探す"
+    }
+  ]
+}

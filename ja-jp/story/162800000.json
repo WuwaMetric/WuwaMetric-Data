@@ -1,0 +1,770 @@
+{
+  "Id": 162800000,
+  "Name": "打ち上がる花火、どこから見る？",
+  "Description": "学園内で、TARD-Eユニットに困らされている一人の学生に出会う……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 162800000,
+  "ShowQuestList": [],
+  "QuestDesc": "学園内で、TARD-Eユニットに困らされている一人の学生に出会う……",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 915000001,
+        "ChildQuestId": 324
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "真面目なTARD-Eユニット",
+          "PlotLineKey": "警告！警告！あなたには、実験器材を無断で持ち出した前例が複数ある。これは学園財産の窃盗に該当する！学園規定に基づき、直ちに確保を行う！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "フランシス",
+          "PlotLineKey": "け、研究のためなんだ……それを窃盗扱いするなんて、ひどいじゃないか！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "真面目なTARD-Eユニット",
+          "PlotLineKey": "申請済みのすべての研究課題を検索したが、該当する関連項目は確認できない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "フランシス",
+          "PlotLineKey": "そ、それは申請が間に合ってないだけだ！この課題は急に立ち上げたもので……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "真面目なTARD-Eユニット",
+          "PlotLineKey": "さらに、あなたには実験室での火災や爆発を引き起こした違反履歴が複数存在する。教育・研究環境の秩序維持、および安全確保のため、本機は校則に従い「一日問責処分」を実施する……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "フランシス",
+          "PlotLineKey": "一日問責処分？！待ってくれ、それだけは勘弁してくれ！明日はどうしても外せない大事な用事があるんだ……！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "真面目なTARD-Eユニット",
+          "PlotLineKey": "信頼できる関係者による証明があれば、再検討は可能……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "フランシス",
+          "PlotLineKey": "……いる！ちゃんといるんだ！この人が、全部本当だって証明してくれる！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 20,
+              "PlotLineKey": "{Male=また何か面倒ごとに巻き込まれたのか？;Female=また何か面倒ごとに巻き込まれたの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 21,
+              "PlotLineKey": "{Male=見ていただけなんだが。;Female=見ていただけなんだけど。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "真面目なTARD-Eユニット",
+          "PlotLineKey": "学生{PlayerName}であることを確認。質問する。学生フランシスの申告内容は事実か。実験器材の使用は、すべて研究課題上の必要によるものか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "横で、フランシスが必死な表情でこちらを見つめ、助けを求めている……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "だが、あなた自身は状況をよく理解できていない。公平無私なTARD-Eユニットも、裏で話をつける時間を与えるつもりはなさそうだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "どうするべきか……今は、自分の直感に従うしかない……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 23,
+              "PlotLineKey": "（かばって事実を伏せる）",
+              "PlayVoice": false,
+              "JumpToId": 13
+            },
+            {
+              "TextId": 24,
+              "PlotLineKey": "（容赦なく事実を明かす）",
+              "PlayVoice": false,
+              "JumpToId": 15
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "真面目なTARD-Eユニット",
+          "PlotLineKey": "了解した。学生フランシス、研究終了後は速やかに実験器材を所定の位置へ返却せよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "フロシス",
+          "PlotLineKey": "了解！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "真面目なTARD-Eユニット",
+          "PlotLineKey": "了解した。学生フランシス、24時間以内に自発的に教務課へ出頭し、問責処分を受けよ。従わない場合、相応の強制措置を執行する！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "フランシス",
+          "PlotLineKey": "わ、わかった……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "フランシスと会話し、事情を聞く"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "フランシス",
+          "PlotLineKey": "助かった、本当にありがとう！{PlayerName}！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 39,
+              "PlotLineKey": "{Male=で、結局どういうことなんだ？;Female=で、結局どういうことなの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "フランシス",
+          "PlotLineKey": "ああ……実は、俺の指導教員のエドガー教授が、明日で学校を退職するんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "フランシス",
+          "PlotLineKey": "教授は「エネルギー蓄積晶質培養学」で随一の優秀な教授なのに、俺は門下生の中でもいちばん才能がなくて、しかも少し不真面目でさ……。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "フランシス",
+          "PlotLineKey": "みんなが「エネルギー容量」を高める研究をしている中で、俺だけはずっと貯蓄結晶の「爆発応用技術」ばかりを研究していた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "フランシス",
+          "PlotLineKey": "在学中も問題ばかり起こして、実験室を燃やしたり爆発させたり……そのたびに、後始末をしてくれたのがエドガー先生だった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "フランシス",
+          "PlotLineKey": "だから、どうにかして先生に感謝を伝えたくて。いろいろ考えたんだけど……盛大な花火で送り出そうと思ってさ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "フランシス",
+          "PlotLineKey": "でも急だったから、機材の使用許可が下りるのを待つ余裕もなくて。先生にも内緒にしたかったから……実験室の材料をこっそり使ったというわけさ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 40,
+              "PlotLineKey": "{Male=気持ちは分かるが、校則違反なのは確かだな。;Female=気持ちは分かるけど、校則違反なのは確かだね。}",
+              "PlayVoice": false,
+              "JumpToId": 8
+            },
+            {
+              "TextId": 41,
+              "PlotLineKey": "{Male=学園内で花火って……打ち上げる許可は取れてるのか？;Female=学園内で花火って……打ち上げる許可は取れてるの？}",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生からは「正直な研究者でいろ」と言われてきた。だから、全部終わったら自分から学園に謝り、処分も受けるつもりだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "フランシス",
+          "PlotLineKey": "ただ、研究内容が特殊なため、花火に関してだけは特別許可がある。「戦術演習場」で行う分には問題ない。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "フランシス",
+          "PlotLineKey": "研究分野が特殊なおかげで、この点だけは特別許可がある。「戦術演習場」なら大丈夫なんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生からは「正直な研究者でいろ」と言われてきた。だから、全部終わったら自分から学園に謝り、処分も受けるつもりだ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "フランシス",
+          "PlotLineKey": "よかったら、明日一緒に「戦術演習場」に来て、送別会に参加してくれないか。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生はにぎやかなのが大好きなんだ。人は多いほどいいんだ！それに、感謝の気持ちも込めて、この花火をぜひ見てほしい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "フランシス",
+          "PlotLineKey": "心配しなくていい。花火の性能は何度もテスト済みだし、安全性も保証する。絶対に事故は起きない！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "フランシスと会話し、事情を聞く"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "フランシス",
+          "PlotLineKey": "はぁ……やっぱり大人しく処分を受けるしかないか……これじゃ、送別会にも出られないな……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "フランシス",
+          "PlotLineKey": "ごめん、{PlayerName}。事情も知らないまま証言を頼むなんて、無茶な話だったよな……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 58,
+              "PlotLineKey": "{Male=で、結局どういうことなんだ？;Female=で、結局どういうことなの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "フランシス",
+          "PlotLineKey": "ああ……実は、俺の指導教員のエドガー教授が、明日で学校を引退するんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "フランシス",
+          "PlotLineKey": "教授は「エネルギー蓄積晶質培養学」で最も優れた教授なのに、俺は門下生の中でも一番才能がなくて、しかも少し不真面目でさ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "フランシス",
+          "PlotLineKey": "みんなが「エネルギー容量」アップの研究をしてる中、俺だけはずっと貯蓄結晶の「爆発応用技術」ばかり研究してた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "フランシス",
+          "PlotLineKey": "在学中も問題ばかり起こして、実験室を燃やしたり爆発させたり……そのたびに、後始末をしてくれたのがエドガー先生だった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "フランシス",
+          "PlotLineKey": "だから、どうにかして先生に感謝を伝えたくてさ。いろいろ考えた結果……盛大な花火で送り出そうって決めたんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "フランシス",
+          "PlotLineKey": "でも急だったし、学園の許可を待つ余裕もなかった。先生にも内緒にしたかったから……実験室の材料をこっそり使ったと言うわけ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 59,
+              "PlotLineKey": "{Male=気持ちは分かるけど、校則違反なのは確かだ。;Female=気持ちは分かるけど、校則違反なのは確かだね。}",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 60,
+              "PlotLineKey": "{Male=学園内で花火って……打ち上げる許可は取れてるのか？;Female=学園内で花火って……打ち上げる許可は取れてるの？}",
+              "PlayVoice": false,
+              "JumpToId": 11
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生からは、正直な研究者でいろって言われてきた。だから全部終わったら、自分から学園に謝って、処分も受けるつもりだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "フランシス",
+          "PlotLineKey": "ただな、研究内容が特殊だから、花火に関してだけは特別許可がある。「戦術演習場」でやる分には問題ない。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 11,
+          "Speaker": "フランシス",
+          "PlotLineKey": "研究分野が特殊なおかげで、この点だけは特別許可がある。「戦術演習場」なら大丈夫なんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生からは、正直な研究者でいろって言われてきた。だから全部終わったら、自分から学園に謝って、処分も受けるつもりだ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "フランシス",
+          "PlotLineKey": "明日、「戦術演習場」での送別会に、俺の代わりに出てくれないか。花火も、持っていってほしい……せめて、先生にこの贈り物だけは届けたいんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "フランシス",
+          "PlotLineKey": "心配しなくていい。花火の性能は何度もテストしてる。安全性は保証する、絶対に事故は起きない！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "フランシス",
+          "PlotLineKey": "それと……俺のことを先生には内緒にしてもらえないか。これ以上、恥をかかせたくないんだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "フランシス",
+          "PlotLineKey": "……すまない！また、無理なことを頼んでしまったな……。さっきの話は忘れてくれ。どう説明するかは、君の気持ちに任せるよ。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "翌日の夜（18:00）に戦術演習場に向かう"
+    },
+    {
+      "Title": "戦術演習場で、エドガー教授と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "フランシス。私がいなくなったら、実験室の火消しをしてやる人間もいなくなる。これからは、実験は慎重にな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "それから、論文は早めに出すように。前回は、TARD-Eユニットに私のところまで催促が来たからな……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "フランシス",
+          "PlotLineKey": "あはは……気をつけます……今まで本当にお世話になりました、エドガー先生！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生、もう一つ、どうしても贈りたいものがあるんです……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "フランシスとエドガー教授の写真を撮る"
+    },
+    {
+      "Title": "翌日の夜（18:00）に戦術演習場に向かう"
+    },
+    {
+      "Title": "戦術演習場で、エドガー教授と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "君は……{PlayerName}君か。噂は兼ね兼ね聞いているよ。学園でも、君の活躍は有名だからね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "「エネルギー貯蓄結晶」について相談かな？悪いが、今日は学園での最終勤務日でね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "このあとネオユニオンへ戻る予定だ。必要があれば、この連絡先を使ってくれ。ウェーブラインで連絡できる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=フランシスの代わりに来た。事情があって、送別会に出られなくなった。;Female=フランシスの代わりに来た。事情があって、送別会に出られなくなったの。}",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 140,
+              "PlotLineKey": "（優しさから嘘をつく）",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 141,
+              "PlotLineKey": "（真実を話す）",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "研究院に成果を評価され、機密部門で極秘研究に携わっている、だって？やはりな。あいつの才能はいずれ見抜かれると思っていたよ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "そうか……一人の誠実な学者であろうとしたんだな。私は彼を誇りに思うよ。悪意があったわけではないし、学園側も大目に見てくれるだろう。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 137,
+              "PlotLineKey": "{Male=フランシスから預かった贈り物がある。;Female=フランシスから預かった贈り物があるの。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "フランシス、エドガー教授と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生……うぅ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "よしよし。今生の別れでもないんだ、泣きじゃくるな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生……必ず立派になって、先生の教えに応えてみせます！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "応えるも何もないさ。あとで問題を起こした時、私の名前を出さなければそれで十分だ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "フランシス",
+          "PlotLineKey": "ははは……はい！先生！約束します！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "エドガー教授と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "次に彼に会ったら、こう伝えてくれ。時間があれば、ぜひ一度、私の家に遊びに来るように……そして――",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "彼は、今も昔も、私の誇りだということを。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "フランシス、エドガー教授と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "エネルギー貯蓄結晶に可塑物質の粉末を混ぜて、爆発の形状や規模、威力を制御する……まったく、君らしい無茶な発想だ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "フランシス",
+          "PlotLineKey": "先生の教え子の中で、僕は研究分野も一番変わっていて、進度も一番遅くて、論文もいつも提出が遅くて……それに、実験室じゃ失敗ばかりで……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "フランシス",
+          "PlotLineKey": "ずっと、自分は先生が教えた中で一番出来の悪い学生だと思っていました……でも、それでも、自分なりのやり方で感謝を伝えたかったんです……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "「エネルギー貯蓄結晶による爆破解析」は、極めて革新的であると同時に、習得も非常に難しい技術だ。研究者に求められる難度も、当然高くなる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "君が選んだ道は、他よりもずっと険しい。正直、私は君が途中で挫けてしまわないか、そればかりを案じていたが……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "……だが、どうやら杞憂だったようだ。この花火を、君の最終論文として受け取ろう。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "時間ができたら、私の家にも顔を出すといい。それと、もう一つ——必ず覚えておきなさい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "君は、私にとってずっと誇りの学生だ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "フランシス",
+          "PlotLineKey": "……先生……うぅ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "よしよし、まだ記念撮影が残っているな……{PlayerName}君、悪いが写真を一枚撮ってもらえるか？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 95,
+              "PlotLineKey": "任せて。",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 96,
+              "PlotLineKey": "{Male=フランシス、「チーズ」だ。;Female=フランシス、「チーズ」よ。}",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "フランシス",
+          "PlotLineKey": "……お願い、{PlayerName}！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "フランシス",
+          "PlotLineKey": "うぅ……チーズ……！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "エドガー教授と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "エネルギー貯蓄結晶に可塑物質の粉末を混ぜて、爆発の形状や規模、威力を制御する……まったく、彼らしい無茶な発想だ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "「エネルギー貯蓄結晶による爆破解析」は、極めて革新的であると同時に、習得も非常に難しい技術だ。研究者に求められる難度も、当然高くなる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "フランシスが選んだ道は、他よりもずっと険しい。正直、彼が途中で挫けてしまわないか、そればかりを案じていたが……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "……だが、どうやら杞憂だったようだ。この花火を、彼の最終論文として受け取ろう。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "次に彼に会ったら、こう伝えてくれ。時間があれば、ぜひ一度、私の家に遊びに来るように……そして――",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "エドガー教授",
+          "PlotLineKey": "彼は、今も昔も、私の誇りだということを。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

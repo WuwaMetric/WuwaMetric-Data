@@ -1,0 +1,629 @@
+{
+  "Id": 182750000,
+  "Name": "Risque potentiel : Fortune tombée du ciel - II",
+  "Description": "Jianji et les fonds qu'il a collectés au nom de la fondation ont soudainement disparu. S'est-il enfui avec l'argent, ou y a-t-il une autre raison ?",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 182750000,
+  "ShowQuestList": [],
+  "QuestDesc": "Jianji et les fonds qu'il a collectés au nom de la fondation ont soudainement disparu. S'est-il enfui avec l'argent, ou y a-t-il une autre raison ?",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 147000006,
+      "PreQuestName": "Risque potentiel : Fortune tombée du ciel - I"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Parler à Jianji pour obtenir les détails de l'investissement"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Jianji",
+          "PlotLineKey": "… Parfait, nous avons réuni assez de fonds.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Je vais contacter le marchand sur-le-champ et lui demander de faire partir la caravane dès que possible. Avec un peu de chance, elle reviendra chargée de provisions en un rien de temps.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 492,
+              "PlotLineKey": "Est-ce que je pourrais le rencontrer ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Mais bien sûr ! Cependant, lui et son équipe sont en plein branle-bas de combat pour les derniers préparatifs. Voyons… peut-être dans deux jours ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Nous organiserons ce jour-là une petite cérémonie de départ pour leur souhaiter bonne route.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Si vous êtes libre, vous êtes plus que {Male=bienvenu;Female=bienvenue} parmi nous, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 493,
+              "PlotLineKey": "Très bien.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 494,
+              "PlotLineKey": "Comptez sur moi.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Parfait. Alors c'est entendu !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Attendre 2 jours"
+    },
+    {
+      "Title": "Cherchez Jianji"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Jianji est introuvable. Aucune trace de la caravane non plus… Quelque chose cloche.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Je dois interroger les gens pour comprendre ce qui s'est passé.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler aux résidents pour savoir où est Jianji"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Fuling",
+          "PlotLineKey": "… Non, c'est impossible ! Jianji ne nous mentirait jamais… jamais !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Homme angoissé",
+          "PlotLineKey": "Je sais que vous avez grandi ensemble, Fuling. Mais regarde autour de toi ! Où est-il ? Où est cette caravane dont il nous a parlé ? Où est notre argent ?!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Peut-être qu'ils ont eu des ennuis en chemin ? Ou peut-être…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 518,
+              "PlotLineKey": "Que se passe-t-il ici ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Fuling",
+          "PlotLineKey": "… Oh, {PlayerName} ! Vous avez vu Jianji ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Il nous a dit il y a quelques jours qu'il organisait aujourd'hui une cérémonie de départ pour les marchands.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Mais cela fait des heures que nous l'attendons ici, et il ne s'est toujours pas montré.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 519,
+              "PlotLineKey": "Il lui est peut-être arrivé quelque chose.",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 520,
+              "PlotLineKey": "Ou alors il a pris l'argent et s'est enfui.",
+              "PlayVoice": false,
+              "JumpToId": 8
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Fuling",
+          "PlotLineKey": "C'est aussi ce que je pense !",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 8,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Impossible ! Jianji ne ferait jamais une chose aussi abjecte !",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 9,
+          "Speaker": "Fuling",
+          "PlotLineKey": "C'est mon voisin. Il a toujours été bon et serviable. Dès que quelqu'un traversait une mauvaise passe, il était le premier à lui tendre la main.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Prétendre qu'il aurait monté toute cette histoire pour voler l'argent de tout le monde… Ce n'est pas seulement mon avis : quiconque le connaît vraiment vous dira que c'est de la pure calomnie !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "… Respirez un grand coup. Avez-vous une idée de l'endroit où il aurait pu aller ? Ou remarqué quoi que ce soit d'inhabituel chez lui, ces derniers temps ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Un truc bizarre ? Ce qui était vraiment étrange, c’était surtout cette caravane de marchands. Ils disaient être coincés ici depuis bien avant la crise, sauf que personne ne les a jamais vus vendre la moindre chose.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Fuling",
+          "PlotLineKey": "J'ai trouvé ça bizarre sur le moment, mais Jianji insistait sur le fait qu'il leur faisait confiance… alors, je n'y ai pas prêté davantage attention.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 521,
+              "PlotLineKey": "C'est effectivement suspect.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 522,
+              "PlotLineKey": "Autre chose ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Laissez-moi réfléchir…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Fuling",
+          "PlotLineKey": "… À vrai dire, ce matin, en passant devant chez lui, je l'ai entendu se disputer avec quelqu'un.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Je n'ai pas réussi à comprendre ce qui se disait. Comme il m'avait demandé de l'aider à préparer la réception de départ, je suis venue m'en occuper en priorité. Depuis, je ne l'ai pas revu.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 523,
+              "PlotLineKey": "Où habite-t-il ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Pas loin d'ici. Attendez… vous ne pensez tout de même pas que la personne avec qui il se disputait était… ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 524,
+              "PlotLineKey": "C'est probable.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 525,
+              "PlotLineKey": "Pour l'instant, nous n'avons aucune autre piste.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "Fuling",
+          "PlotLineKey": "Il n'est pas en danger, au moins ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Fuling",
+          "PlotLineKey": "… S'il vous plaît, {PlayerName} ! Vous devez le ramener !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler aux habitants pour retrouver Jianji"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Homme d'âge mûr excité",
+          "PlotLineKey": "Tu vois ! Qu'est-ce que je t'avais dit ?! Vingt pour cent de dividendes ! VINGT POUR CENT, rien que ça ! En quelques jours seulement !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Jeune homme calme",
+          "PlotLineKey": "... Attends une minute, même Loulou Logistique n'arriverait pas à faire l'aller-retour à Jinzhou en deux jours rien que pour une lettre, alors pour des marchandises, n'en parlons même pas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Homme d'âge mûr excité",
+          "PlotLineKey": "Oh, tu sais quoi ? Je me suis renseigné ! D'après notre voisin, c'est des « contrats à terme ». Même si les marchandises sont encore en route, on touche les dividendes quand même !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Jeune homme calme",
+          "PlotLineKey": "… *soupir* Je file droit au Ministère des Affaires étrangères.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Homme douteux",
+          "PlotLineKey": "Les premiers dividendes ont bien été versés comme promis... Ça ne m'étonne pas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Homme douteux",
+          "PlotLineKey": "Une technique d'amorçage classique. Pour attirer le gros poisson, il faut bien commencer par jeter un peu d'appât.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Homme douteux",
+          "PlotLineKey": "Si les dividendes avaient été étalés sur un mois, on aurait pu croire à une opération calculée et légitime. Mais là ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Homme pensif",
+          "PlotLineKey": "En effet. Verser autant au bout de quelques jours seulement… Ils sont vraiment aux abois…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Homme pensif",
+          "PlotLineKey": "Je connais un peu Jianji. C'est un enfant de Xuanfang, né et élevé ici. Simple, honnête, travailleur. Il n'a pas l'esprit assez retors pour monter une escroquerie pareille.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Homme pensif",
+          "PlotLineKey": "Ce n'est sans doute qu'un pantin… mais qui tire les ficelles ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Homme douteux",
+          "PlotLineKey": "… Intéressant. Si nous voulons attraper le cerveau de l'opération, il va falloir le laisser se passer la corde au cou lui-même.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Femme sérieuse",
+          "PlotLineKey": "Comment va ton frère ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Femme triste",
+          "PlotLineKey": "Il s'en sortira, grâce au ciel, mais quand même… *soupir* Depuis qu'il a rejoint les gardiens de Xuanfang, j'ai toujours su que ce jour pourrait arriver.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Femme triste",
+          "PlotLineKey": "Seulement… hier, il m'a envoyé un message sur Canal de Marée pour me dire que sa convalescence se passait bien, et il n'a pas soufflé mot d'une pénurie de médicaments.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Femme sérieuse",
+          "PlotLineKey": "… C'est étrange. Les prix du marché n'ont pas flambé non plus, alors que ce serait le cas si les stocks étaient aussi bas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Femme triste",
+          "PlotLineKey": "J'ai du mal à imaginer Jianji nous mentir… Peut-être que les Ministères sont intervenus pour éviter un mouvement de panique ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Femme sérieuse",
+          "PlotLineKey": "J'imagine que c'est possible…",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler au gardien Xuanfang"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "Ah, {PlayerName}. Jianji nous a signalé que vous aviez appréhendé les escrocs.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "Ce sont eux, les suspects ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 653,
+              "PlotLineKey": "Ce sont d'anciens Exilés de Jinzhou.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "… Je vois. Ils se sont infiltrés dans la Cité déguisés en marchands. D'après nos vérifications, leurs accréditations étaient entièrement falsifiées.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "Grâce à vous, les fonds volés ont été récupérés. Nous allons évaluer les pertes et restituer l'argent sans délai.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 654,
+              "PlotLineKey": "Comment va Jianji ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "Physiquement, il va bien… mais il est profondément ébranlé.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "Nous avons vu ses parents le ramener chez lui tout à l'heure. Ils avaient l'air bien décidés à lui passer un sacré savon.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "… Ce n'était pas entièrement sa faute, mais il a clairement péché par excès de confiance.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 655,
+              "PlotLineKey": "C'est vrai.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 656,
+              "PlotLineKey": "Au moins, personne n'a été blessé.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "Quoi qu'il en soit, nous allons maintenant placer les suspects en détention.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Conestable concentré",
+          "PlotLineKey": "Merci pour l'aide que vous avez apportée au Ministère. À la prochaine, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Chercher Jianji"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(On dirait que Jianji tient vraiment ses promesses.)",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(Comme tout à l'heure, je devrais d'abord recueillir davantage d'informations.)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Jianji"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Ah, vous revoilà, {Male=M.;Female=Mme} {PlayerName} ! Vous venez toucher votre part des dividendes, je présume ?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 472,
+              "PlotLineKey": "Ma part ? Déjà ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Remarquable, n'est-ce pas ? Le marchand a été très touché de voir avec quelle ferveur chacun s'est rallié à la cause.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Jianji",
+          "PlotLineKey": "D’après lui, l’affaire est sûre à 100 %. Il a donc décidé de puiser dans ses réserves personnelles pour avancer une partie des dividendes.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Ça permet à la fois de rassurer tout le monde et d’inciter à de nouvelles participations. Parce que plus notre cagnotte de départ est grosse, plus on pourra se faire des provisions.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Si vous souhaitez augmenter votre mise, dites-le-moi !",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Ah oui… ce marchand-là a justement livré des marchandises tout à l'heure. On en vend une partie sur place, histoire de renflouer un peu les caisses.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Jianji",
+          "PlotLineKey": "Si cela vous intéresse, jetez donc un œil ! Je vous garantis que les prix vont vous faire tomber à la renverse !",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler aux personnes à proximité pour obtenir d'information"
+    },
+    {
+      "Title": "Enquêter sur le lieu de la dernière apparition"
+    }
+  ]
+}

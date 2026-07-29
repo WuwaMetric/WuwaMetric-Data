@@ -2,7 +2,7 @@
   "ItemId": 60000325,
   "MonsterId": 390080007,
   "ParentMonsterId": 0,
-  "MonsterName": "ผู้ขี่เพลิงนรก",
+  "MonsterName": "Inferno Rider",
   "ElementType": [
     2
   ],
@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1QishiMd00001/CommonAnim/Walk_F_Test.Walk_F_Test",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_321_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_321_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_321_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_321_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_325_UI.T_IconMonsterHead732_325_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_321_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_321_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -56,14 +57,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 390080007,
-    "Name": "ผู้ขี่เพลิงนรก",
+    "Name": "Inferno Rider",
     "TypeDescrtption": "ทาเซ็ตดิสคอร์ด - สายพันธุ์ผิดปกติ",
     "Intensity": "ระดับโอเวอร์ลอร์ด",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [ดาเมจคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจฟิวชัน]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. DMG] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายฟิวชัน]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เปลี่ยนร่างเป็นผู้ขี่เพลิงนรกแล้วฟาดฟันทำดาเมจฟิวชัน กดค้างเพื่อฟาดฟันอีกครั้งแล้วทำให้เกิดการระเบิด การโจมตีแต่ละครั้งจะทำดาเมจฟิวชัน",
+    "Descrtption2": "เปลี่ยนร่างเป็น Inferno Rider แล้วฟาดฟันสร้างความเสียหายฟิวชัน กดค้างเพื่อฟาดฟันอีกครั้งแล้วทำให้เกิดการระเบิด การโจมตีแต่ละครั้งจะสร้างความเสียหายฟิวชัน",
     "Scale": [
       0.699999988079071,
       0.699999988079071,
@@ -161,15 +162,137 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_325_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_325_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_325_UI.T_MstSkil_325_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28000201,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "151.5%",
+          "174.22%",
+          "196.95%",
+          "219.67%",
+          "242.4%"
+        ],
+        "Energy": [
+          3.78
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.515
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28000202,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "176.75%",
+          "203.26%",
+          "229.77%",
+          "256.28%",
+          "282.8%"
+        ],
+        "Energy": [
+          4.41
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.7675
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 3,
+        "Id": 28000203,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "176.75%",
+          "203.26%",
+          "229.77%",
+          "256.28%",
+          "282.8%"
+        ],
+        "Energy": [
+          4.41
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.7675
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 4,
+        "Id": 28000266,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "176.75%",
+          "203.26%",
+          "229.77%",
+          "256.28%",
+          "282.8%"
+        ],
+        "Energy": [
+          4.41
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          1.7675
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.webp",
   "Element": {
     "Id": 2,
     "Name": "ฟิวชัน",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementFire1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -189,8 +312,10 @@
         "FetterGroupName": "รอยแยกหลอมเหลว",
         "AccessId": 202016,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 2,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Fire.T_IconElementAttri128_Fire"
       },
       "Fetter": {
         "Id": 2,
@@ -220,6 +345,10 @@
       "DefineDescriptions": [
         "โซนาตาที่สงบใจและมั่นคง เป็นของผู้มีเมตตาที่ยึดมั่นในตนเองและหลักแห่งความถูกต้อง ระฆังและฆ้องมิใช่เพียงเครื่องดนตรี แต่ยังเป็นสัญลักษณ์แห่งพิธีและระเบียบ ผู้ที่ปฏิบัติตามมารยาทและกฎแห่งธรรม ย่อมหลีกพ้นจากภัยพิบัติทั้งปวง",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

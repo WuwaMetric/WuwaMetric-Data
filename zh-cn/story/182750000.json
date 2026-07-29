@@ -1,0 +1,629 @@
+{
+  "Id": 182750000,
+  "Name": "潜在风险：致富好项目·二",
+  "Description": "简集和他以基金会名义吸纳的资金突然失踪了，是他卷款潜逃了吗？还是另有原因？",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 182750000,
+  "ShowQuestList": [],
+  "QuestDesc": "简集和他以基金会名义吸纳的资金突然失踪了，是他卷款潜逃了吗？还是另有原因？",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 147000006,
+      "PreQuestName": "潜在风险：致富好项目·一"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "向简集了解投资详情"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "简集",
+          "PlotLineKey": "……啊，资金募集得差不多了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "简集",
+          "PlotLineKey": "我这就联系那位行商，让他尽快出发。希望他能早点把物资运回来。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 492,
+              "PlotLineKey": "我能见见他吗？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "简集",
+          "PlotLineKey": "当然没问题。不过他正在和手下的商队做出发前的最后准备，现在忙得很。我想想……两天以后应该可以？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "简集",
+          "PlotLineKey": "正好那天大家也打算一起举办一个送别会之类的小活动，祝愿他们一路顺风。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "简集",
+          "PlotLineKey": "如果有时间的话，也欢迎你来参加，{PlayerName}。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 493,
+              "PlotLineKey": "好。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 494,
+              "PlotLineKey": "我一定会来的。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "简集",
+          "PlotLineKey": "嗯，那么，我们不见不散！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "等待至两天后"
+    },
+    {
+      "Title": "寻找简集"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（简集不在这里，也没看到什么商队……事情好像不太对劲。）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（最好问问附近的人们发生了什么。）",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "向附近的居民打听简集的下落"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "浮绫",
+          "PlotLineKey": "……不、不可能……简集是不会骗大家的……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "焦急的男人",
+          "PlotLineKey": "我知道你和他从小就认识，浮绫。但他和他说的那支商队在哪呢？我们的钱又在哪？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "浮绫",
+          "PlotLineKey": "也许是路上出了什么意外？也许……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 518,
+              "PlotLineKey": "出什么事了？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "浮绫",
+          "PlotLineKey": "……啊，{PlayerName}……你看到简集了吗？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "浮绫",
+          "PlotLineKey": "他前几天就告诉大家，说是要为那些行商举办一个送别会。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "浮绫",
+          "PlotLineKey": "但我们在这里等了很久，都没看到他的身影。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 519,
+              "PlotLineKey": "也许他遇到意外了。",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 520,
+              "PlotLineKey": "他会不会是带着钱逃走了？",
+              "PlayVoice": false,
+              "JumpToId": 8
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "浮绫",
+          "PlotLineKey": "我、我也是这么想的！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 8,
+          "Speaker": "浮绫",
+          "PlotLineKey": "不可能，简集绝对不会做这种事！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 9
+        },
+        {
+          "Id": 9,
+          "Speaker": "浮绫",
+          "PlotLineKey": "简集是我的邻居，他一直都是个热心又善良的人。不管是谁遇到困难，他肯定都会帮一把。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "浮绫",
+          "PlotLineKey": "要说他会为了钱骗大家……不光是我，任何一个和他熟悉的人都绝对不会相信的！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "……冷静一点。关于简集的去向，你有什么线索吗？或者他最近有没有遇到过什么反常的事？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "浮绫",
+          "PlotLineKey": "反常的事……最反常的就是那支商队了！他们说是在玄方城出事前被困在城里的行商，但从来没人见到过他们买卖东西。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "浮绫",
+          "PlotLineKey": "我也觉得很奇怪，但简集说他相信那些人……我也就没怎么在意。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 521,
+              "PlotLineKey": "这确实很可疑。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 522,
+              "PlotLineKey": "还有呢？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "浮绫",
+          "PlotLineKey": "还有……我想想……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "浮绫",
+          "PlotLineKey": "……我今天早上路过他家附近的时候，听到他好像在和什么人争吵。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "浮绫",
+          "PlotLineKey": "我当时没听清楚，因为他之前让我帮他准备送别会的事，所以我就先去忙了。从那之后，我好像就没再见到他。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 523,
+              "PlotLineKey": "……他家在哪里？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "浮绫",
+          "PlotLineKey": "就在不远的地方。你是说……难道是和他争吵的那个人……？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 524,
+              "PlotLineKey": "有这个可能。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 525,
+              "PlotLineKey": "现在也没别的线索了。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "浮绫",
+          "PlotLineKey": "他……他会有危险吗？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "浮绫",
+          "PlotLineKey": "……麻烦你了，{PlayerName}！请你一定要把他找回来！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "前往现场调查"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "激动的中年人",
+          "PlotLineKey": "你、你看，我说什么来着！百分之二十的分红，百分之二十啊！就这么几天！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "冷静的年轻人",
+          "PlotLineKey": "……等等，别说是从今州采购货物的行商了，就算呜呜物流也没法仅用两天就从今州送来邮件吧。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "激动的中年人",
+          "PlotLineKey": "我可是认真研究过的，这就是邻居他们家所说的“期货”！实物当然短时间内运不来，但是分红还是可以的！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "冷静的年轻人",
+          "PlotLineKey": "……唉。我还是向外事府报告一下吧。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "一脸怀疑的男人",
+          "PlotLineKey": "分红如期发放了吗……这倒是一点都不出人意料。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "一脸怀疑的男人",
+          "PlotLineKey": "就像钓客所为一般，凡甩钩入水前，都要先打窝来吸引鱼群。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "一脸怀疑的男人",
+          "PlotLineKey": "倘若分红一月后才会发放，那此事说不定经过了深思熟虑，并非骗局。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "沉思的男人",
+          "PlotLineKey": "是啊，如今不过寥寥数天，就如此急迫……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "沉思的男人",
+          "PlotLineKey": "不过简集此人我有所了解，他乃玄方地界土生土长之人，平时素来勤勉老实。此等行骗方式绝不是他能想出来的。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "沉思的男人",
+          "PlotLineKey": "他应该也只是被利用而已。而组出这个局的，又究竟是谁？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "一脸怀疑的男人",
+          "PlotLineKey": "……有趣。事到如今，只有放长线，方能钓出幕后之人……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "表情严肃的女人",
+          "PlotLineKey": "你弟弟的伤怎么样了？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "表情忧伤的女人",
+          "PlotLineKey": "倒是没生命危险，但还是有点……唉，在他加入定玄卫之前，我就想到早晚会有这天。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "表情忧伤的女人",
+          "PlotLineKey": "不过……我倒是突然想起来，他昨天发的飞讯还说他的伤情恢复良好，并没有提及什么药物紧缺之类的事……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "表情严肃的女人",
+          "PlotLineKey": "……是有点奇怪，城中的物价也并未上涨。按理说，这根本就不像是物资短缺的样子啊。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "表情忧伤的女人",
+          "PlotLineKey": "简集应该不会骗我们吧……也许是军策府和外事府不想让大家担心，所以进行了干预？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "表情严肃的女人",
+          "PlotLineKey": "也不是没这个可能……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "和定玄卫交谈"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "啊，{PlayerName}。我们接到了简集的报案，说你抓住了诈骗犯。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "就是他们吗？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 653,
+              "PlotLineKey": "他们是今州那边来的前流放者。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "……嗯，应该是以行商身份混入城中的。我们调查了一下，他们所持有的证件应该也都是伪造的。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "所幸，你把他们骗走的钱都夺回来了。我们会对大家的损失进行核查，并尽快把钱还回去。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 654,
+              "PlotLineKey": "简集怎么样了？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "他倒是没受伤……虽然确实被吓到了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "我们赶来这里的时候，看到他被他父母拎回家了，说是要好好教训一顿。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "……这事虽然并不都是他的错，但不管怎么说，他未免也有点太轻信了。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 655,
+              "PlotLineKey": "的确如此。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 656,
+              "PlotLineKey": "好在，没出什么事。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "那么，嫌犯我们就先带走了。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "认真的巡方使",
+          "PlotLineKey": "感谢你对外事府工作的支持——下次见，{PlayerName}。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "寻找简集"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（看来那个叫简集的男人并没有失约……）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（和之前一样，最好还是先向人们打听一下情况吧。）",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "和简集交谈"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "简集",
+          "PlotLineKey": "——哦，欢迎欢迎！{PlayerName}{Male=先生;Female=小姐}！您是来拿分红的吗？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 472,
+              "PlotLineKey": "分红？这么快？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "简集",
+          "PlotLineKey": "嗯，是的，那位行商听说大家在踊跃捐款，深受感动。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "简集",
+          "PlotLineKey": "用他的话说，这趟买卖包赚不赔。所以他就用他的资金先垫付了一部分分红。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "简集",
+          "PlotLineKey": "这一来是为了让大家放心，二来，也是希望大家追加一点捐赠。毕竟资金越多，能买到的东西就越多嘛。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "简集",
+          "PlotLineKey": "如果你打算追加更多捐赠的话，随时找我就行！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "简集",
+          "PlotLineKey": "哦，对了……那位行商之前还运来了一批货物，为了筹集资金，我们决定在出发前就地发卖一部分。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "简集",
+          "PlotLineKey": "如果你有兴趣的话，就来看看吧。价格保证让你满意！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "向旁边的人交谈了解情况"
+    },
+    {
+      "Title": "到最后的目击地点调查"
+    }
+  ]
+}

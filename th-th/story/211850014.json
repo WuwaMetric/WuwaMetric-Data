@@ -1,0 +1,427 @@
+{
+  "Id": 211850014,
+  "Name": "ความคืบหน้าสาขาวิชาเมทริกซ์พลังงานแสง",
+  "Description": "ดูเหมือนผลงานวิจัยของ Gardner จะหายไปอย่างไม่คาดคิด...",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850014,
+  "ShowQuestList": [],
+  "QuestDesc": "ดูเหมือนผลงานวิจัยของ Gardner จะหายไปอย่างไม่คาดคิด...",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 211850003,
+      "PreQuestName": "โครงการบ่มเพาะแห่งสเปซเทรค"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "คุยกับ Gardner"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Peep ชอบพืช... ลองไปหาในที่ที่มีพืชรวมตัวอยู่แถวๆ นี้กันเถอะ",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Gardner",
+          "PlotLineKey": "Peep ไปไหนกันแน่เนี่ย? จะทำยังไงดี...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 241,
+              "PlotLineKey": "เกิดอะไรขึ้นเหรอ?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            },
+            {
+              "TextId": 242,
+              "PlotLineKey": "Peep คือใครเหรอ?",
+              "PlayVoice": false,
+              "JumpToId": 3
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Gardner",
+          "PlotLineKey": "Peep หายตัวไปน่ะ...",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 3,
+          "Speaker": "Gardner",
+          "PlotLineKey": "Peep เป็น Soliskin แล้วก็เป็นเป้าหมายการวิจัยของพวกเราด้วย",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Gardner",
+          "PlotLineKey": "มีโอกาสสูงมากที่มันจะชี้ทางใหม่ให้กับศาสตร์การบ่มเพาะผลึกเก็บพลังงาน มันคืออนาคตของสาขาวิชาเมทริกซ์พลังงานแสงเลยนะ!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 243,
+              "PlotLineKey": "ทำไมมันถึงได้สำคัญขนาดนี้ล่ะ?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 244,
+              "PlotLineKey": "ฟังไม่รู้เรื่องเลยสักนิด...",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 245,
+              "PlotLineKey": "ขอแปลไทเป็นไทยจะได้ไหม...",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Gardner",
+          "PlotLineKey": "ขอโทษนะ ฉันพูดพร่ำเพรื่อไปหน่อย...",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "Gardner",
+          "PlotLineKey": "ขอโทษนะ ฉันพูดพร่ำเพรื่อไปหน่อย...",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Gardner",
+          "PlotLineKey": "พูดง่ายๆ ก็คือพวกเราค้นพบวิธีใช้ผลึกเก็บพลังงานมาเพิ่มพลังให้กับ Peep... หรือเรียกอีกอย่างว่าเทคนิคการ \"ชาร์จพลัง\" ให้ Soliskin นั่นแหละ",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Gardner",
+          "PlotLineKey": "เมื่อก่อน Soliskin ต้องดูดซับพลังงานผ่านการส่องแสงของเตาปฏิกรณ์ ซึ่งต้องใช้เวลานานมากกว่าจะมีสถานะเติบโตเต็มที่",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Gardner",
+          "PlotLineKey": "แต่ในที่ราบดิมร์ที่แสงเตาปฏิกรณ์ไม่สามารถเข้าถึงได้นั้น Soliskin จะได้รับพลังงานได้ยังไงกันล่ะ?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Gardner",
+          "PlotLineKey": "จากสถานการณ์นี้ พวกเราจึงลองตั้งสมมติฐานว่า ขณะที่ Soliskin อยู่ในที่ราบดิมร์อาจมีวิธีอื่นในการเพิ่มพลังงานได้",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Gardner",
+          "PlotLineKey": "จากสมมติฐานนี้ พวกเราได้เริ่มพัฒนาแก้ไขผลึกเก็บพลังงาน ซึ่งระหว่างนี้ พวกเราล้มเหลวมาแล้วถึง 19 ครั้ง...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Gardner",
+          "PlotLineKey": "จนในที่สุด พวกเราก็ผลิตผลึกเก็บพลังงานที่สามารถชาร์จพลังให้ Soliskin ได้สำเร็จซะที!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Gardner",
+          "PlotLineKey": "ถึงแม้จะยังไม่สมบูรณ์ก็ตาม... แม้แต่ในห้องทดลอง ปัจจุบันก็ทำได้แค่ให้พลังงานกับ Peep เท่านั้น ยังใช้กับ Soliskin ตัวอื่นไม่ได้เลย...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Gardner",
+          "PlotLineKey": "แต่ก็ต้องยอมรับว่านี่เป็นการก้าวข้ามขีดจำกัดได้จริงๆ! เมื่อก่อนตอน Soliskin อยู่ในป่าบียาร์เตอร์ต้องใช้เวลาหลายปีกว่าจะเติบโตเต็มที่ แต่ Peep ใช้เวลาเพียงแค่สองสัปดาห์!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Gardner",
+          "PlotLineKey": "วันนี้เป็นวันที่ต้องส่งรายงานการวิจัยให้คุณ Ham แล้ว แต่ว่า...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 246,
+              "PlotLineKey": "แต่ว่า Peep หายไปสินะ...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 16,
+          "Speaker": "Gardner",
+          "PlotLineKey": "ใช่แล้วละ... Peep เธออยู่ไหนกันแน่ ถ้าไม่มีเธอ อนาคตของสาขาเราก็ต้องมืดมนแน่ๆ...",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 247,
+              "PlotLineKey": "มันหายไปตอนไหนน่ะ?",
+              "PlayVoice": false,
+              "JumpToId": 19
+            },
+            {
+              "TextId": 248,
+              "PlotLineKey": "มีเบาะแสอะไรไหม?",
+              "PlayVoice": false,
+              "JumpToId": 17
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "Gardner",
+          "PlotLineKey": "Peep ชอบอยู่ตามพุ่มหญ้า มันชอบพืชมาก...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Gardner",
+          "PlotLineKey": "หวังว่าตอนนี้มันจะปลอดภัย ขอให้อย่าไปในที่อันตรายเลยนะ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Gardner",
+          "PlotLineKey": "เมื่อชั่วโมงที่แล้วนี่เอง ตอนที่ฉันเพิ่งเขียนรายงานการทดลองเสร็จ มันก็หายไปแล้ว...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Gardner",
+          "PlotLineKey": "Peep ชอบอยู่ตามพุ่มหญ้า มันชอบพืชมาก...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Gardner",
+          "PlotLineKey": "หวังว่าตอนนี้มันจะปลอดภัย ขอให้อย่าไปในที่อันตรายเลยนะ...",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ตรวจสอบบริเวณที่มีพืชพรรณหนาแน่น"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "นักวิจัยที่ตามหา Peep",
+          "PlotLineKey": "Peep เธออยู่ไหน Peep!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "(ดูเหมือนว่า Peep จะไม่ได้อยู่ที่นี่นะ... ไปดูที่อื่นเถอะ)",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ตรวจสอบบริเวณที่พืชพรรณหนาแน่นอีกแห่งหนึ่ง"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "แสงประกายแบบนี้... เหมือนมีบางอย่างซ่อนอยู่ในพืชพวกนี้",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "บางทีอาจจะใช้เครื่องฉาย Geospider สำรวจดูได้นะ",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ใช้เครื่องฉาย - Geospider S4"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Peep",
+          "PlotLineKey": "จู้ววว?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "เธอคงจะเป็น Peep สินะ",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 306,
+              "PlotLineKey": "มีคนตามหาเธออยู่นานเลยนะ",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 307,
+              "PlotLineKey": "รีบกลับไปเถอะ",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Peep",
+          "PlotLineKey": "จู้วว จู้วว~",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "คุยกับ Gardner"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Gardner",
+          "PlotLineKey": "พระเจ้า Peep! เธอหายไปไหนมา... ฉันตามหาเธอมาตั้งนานรู้ไหม!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Peep",
+          "PlotLineKey": "จู้ววว จู้วว~",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 283,
+              "PlotLineKey": "ฉันก็ตามหาอยู่นานมากเหมือนกัน",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Gardner",
+          "PlotLineKey": "คุณเป็นคนพา Peep กลับมาใช่ไหม ขอบคุณมากเลยนะ",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Gardner",
+          "PlotLineKey": "ฉันมีลางสังหรณ์ว่า Peep ต้องเปลี่ยนแปลงอนาคตของสาขาวิชาเมทริกซ์พลังงานแสงได้แน่ๆ!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Gardner",
+          "PlotLineKey": "วันนี้เราใช้ผลึกเก็บพลังงานเพิ่มพลังงานให้ Peep ได้ ในทางกลับกัน อนาคต Soliskin ก็อาจจะเพิ่มพลังงานให้ผลึกเก็บพลังงานได้เหมือนกัน!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Gardner",
+          "PlotLineKey": "ที่ผ่านมา เราทำได้แค่ใช้อุปกรณ์ขนาดใหญ่อย่างเลนส์สุริยะเพื่อดูดซับแสงเตาปฏิกรณ์ และเก็บไว้ในผลึกเก็บพลังงาน",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Gardner",
+          "PlotLineKey": "แต่ถ้าเราสามารถใช้ประโยชน์จากแสงเตาปฏิกรณ์ที่ Soliskin ดูดซับไว้ได้ ก็เท่ากับพวกเรามีเลนส์สุริยะขนาดเล็กที่เคลื่อนที่ได้นับไม่ถ้วนเลยนะ!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 284,
+              "PlotLineKey": "ใช้ Soliskin เป็นแบตเตอรี่...",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 285,
+              "PlotLineKey": "มันไม่โหดร้ายเกินไปเหรอ...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Gardner",
+          "PlotLineKey": "แค่กๆ ก็แค่ทิศทางการพัฒนาอย่างหนึ่งน่ะ...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Gardner",
+          "PlotLineKey": "เมื่อก้าวขึ้นไปอีกขั้น หากเราสามารถเข้าใจหลักการการแปลงแสงเตาปฏิกรณ์ที่ Soliskin ดูดซับได้เป็นแหล่งพลังงาน เราก็จะสามารถผลิตเลนส์สุริยะขนาดจิ๋วได้",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Gardner",
+          "PlotLineKey": "เมื่อถึงตอนนั้น ลาไฮรอยก็จะมีอิสรภาพด้านพลังงานอย่างแท้จริง!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Gardner",
+          "PlotLineKey": "ฉันได้เขียนความคาดหวังในการพัฒนาเหล่านี้ไว้ในรายงานการทดลองหมดแล้ว หวังว่าฉันจะได้เห็นมันเป็นจริงในสักวันนะ",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

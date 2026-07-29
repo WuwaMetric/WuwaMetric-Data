@@ -1,0 +1,372 @@
+{
+  "Id": 165000001,
+  "Name": "O Tesouro do Marinheiro",
+  "Description": "Nem todos os tesouros do mar foram deixados por piratas, alguns podem ter sido deixados por marinheiros comuns... ou um capitão.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165000001,
+  "ShowQuestList": [],
+  "QuestDesc": "Nem todos os tesouros do mar foram deixados por piratas, alguns podem ter sido deixados por marinheiros comuns... ou um capitão.",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100018,
+      "PreQuestName": "O Velho e a Baleia"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Pergunte ao Toretto sobre o tesouro"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Toretto",
+          "PlotLineKey": "O Acólito? De volta tão cedo?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Sr. Toretto, estamos aqui para saber mais sobre o \"Tesouro do Marinheiro\".",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Toretto",
+          "PlotLineKey": "Desde quando a Ordem se importa com tesouros?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Err. Não, na verdade...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Toretto",
+          "PlotLineKey": "Ah, me poupe dos detalhes! Caçadores de tesouros vêm e vão, vocês são fichinha. De toda forma, vão acabar de mãos vazias como todos os outros.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 25,
+              "PlotLineKey": "Talvez a gente encontre. Nunca se sabe.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Toretto",
+          "PlotLineKey": "Você se acham mesmo, hein? Você sabe há quanto tempo foi a Era das Mil Ilhas. Além daquela lenda antiga, não há nem um pingo de evidência provando que qualquer coisa disso seja verdade.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Toretto",
+          "PlotLineKey": "Sem pistas reais, isso é só uma busca sem sentido. As ilhas já foram reviradas pelos caçadores de tesouros, e nem uma moeda foi encontrada.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 26,
+              "PlotLineKey": "Há outras histórias sobre o marinheiro?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Toretto",
+          "PlotLineKey": "Outras histórias, você diz? Deixe-me ver... tem a da Gôndola Errante. Ou a do Mestre do Rei dos peixes...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 27,
+              "PlotLineKey": "Conte-nos sobre a Gôndola Errante.",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 28,
+              "PlotLineKey": "Conte-nos sobre o Mestre do Rei dos peixes.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 29,
+              "PlotLineKey": "Eu não tenho mais nada para perguntar.",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Toretto",
+          "PlotLineKey": "A lenda diz que um marinheiro chegou aqui em uma Gôndola. Mesmo depois que ele desapareceu, ela ainda navega entre essas ilhas esperando por seu retorno.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 10,
+          "Speaker": "Toretto",
+          "PlotLineKey": "O Rei Peixe é um adversário notório para qualquer pescador. A lenda afirma que certa vez um marinheiro pescou um nessas mesmas águas.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Toretto",
+          "PlotLineKey": "Ninguém conseguiu pescar um desde então. Dizem que um Rei Peixe só atende ao chamado de alguém tão grandioso quanto aquele marinheiro.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 12,
+          "Speaker": "Toretto",
+          "PlotLineKey": "Certo, você já sabe o que precisa saber. Agora vá em frente. Eu vou ficar observando para ver se você consegue encontrar esse tesouro, ha!",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Procure a Gôndola"
+    },
+    {
+      "Title": "Vá até o local do tesouro"
+    },
+    {
+      "Title": "Leve o mapa do tesouro para Ahab"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Ahab",
+          "PlotLineKey": "Ah, que bom encontrá-los, amigos! O que vocês têm aí?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "",
+          "PlotLineKey": "Phoebe conta a Ahab sobre a caça ao tesouro e mostra a ele o baú com as inscrições.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Ahab",
+          "PlotLineKey": "Então vocês estão me dizendo que esse baú aqui é daquele marinheiro lendário?! Deixa eu dar uma olhada.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Ahab",
+          "PlotLineKey": "Hmm... tem um selo cobrindo essas inscrições. Não consigo vê-las direito. Heh, mas olha só!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "",
+          "PlotLineKey": "Ahab examina a área ao redor e retorna com uma planta única. Ele a espreme para extrair sua seiva e a aplica no baú. Quase imediatamente, as inscrições ficam nítidas.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Ahab",
+          "PlotLineKey": "Viu isso? É um truque antigo que usávamos para escrever mensagens ocultas. Agora conseguimos ler o que está escrito.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Ahab",
+          "PlotLineKey": "\"Nenhuma vitória é instantânea. A verdade deve ser reunida pedaço por pedaço.\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Parece que... precisamos reunir o resto deste mapa para encontrar o tesouro.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Vamos ficar de olhos bem abertos daqui em diante, {PlayerName}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Ahab",
+          "PlotLineKey": "Eu me pergunto o que aquele marinheiro deixou para trás. Riquezas infinitas? Relíquias antigas?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Ou talvez... Um Rei Peixe?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Ahab",
+          "PlotLineKey": "Hã? Hahaha. Nunca pensei que eu ouviria isso de um Acólito!",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 53,
+              "PlotLineKey": "Obrigado, Ahab. Vamos fazer questão de dividir o tesouro com você quando encontrarmos.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "Ahab",
+          "PlotLineKey": "Isso é muito generoso, mas eu estou satisfeito com minha vida. O que vocês encontrarem, fiquem com tudo!",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Investigue o local do tesouro"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 0,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "...",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 1,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Eu não esperava de fato encontrar alguma coisa... isso parece ser...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 38,
+              "PlotLineKey": "Parece um mapa do tesouro. Ou pelo menos parte de um.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Parece ter algo inscrito dentro do baú. Hmm... é difícil de decifrar. A escrita não me é familiar.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 39,
+              "PlotLineKey": "Vamos pedir conselho a um morador local confiável.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Fale com Phoebe"
+    },
+    {
+      "Title": "Use o Sensor para procurar o tesouro"
+    },
+    {
+      "Title": "Leve o mapa do tesouro para Ahab"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Bilhete de Ahab",
+          "PlotLineKey": "\"Alguém certamente já encontrou o tesouro daquele marinheiro lendário.\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Bilhete de Ahab",
+          "PlotLineKey": "\"Se você não conseguir enxergar o tesouro, tente espremer um pouco de suco de alga marinha nele.\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Bilhete de Ahab",
+          "PlotLineKey": "\"O quê? Qualquer alga marinha serve. Você acha que um marinheiro tem tempo para ser exigente?\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Bilhete de Ahab",
+          "PlotLineKey": "\"Nenhuma vitória é instantânea. A verdade deve ser reunida pedaço por pedaço.\"",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Bilhete de Ahab",
+          "PlotLineKey": "\"Procure por todos os fragmentos desse mapa do tesouro. Junte as peças e quem sabe o que você pode descobrir?\"",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "O que você acha das pistas, {PlayerName}?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Encontrar aquela Gôndola pode ser um bom começo.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Phoebe",
+          "PlotLineKey": "Boa ideia. O marinheiro pode ter desaparecido, mas se a Gôndola ainda está aqui, talvez possamos encontrar algumas pistas.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

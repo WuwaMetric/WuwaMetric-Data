@@ -1,17 +1,17 @@
 {
   "Id": 340000260,
-  "Name": "Stay tuned",
+  "Name": "Nameless Explorer",
   "RarityId": 3,
   "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34026_UI.png",
-  "BigIcon": "0",
+  "BigIcon": "/Game/Aki/UI/UIResources/Common/Image/ImgBoss/T_Boss_34260_1.T_Boss_34260_1",
   "Tachine": "/Game/Aki/UI/UIResources/UiSingleTower/Image/T_UiSingleTowerMonster1_UI.T_UiSingleTowerMonster1_UI",
   "ElementIdArray": [
     4
   ],
   "MonsterEntityID": "branch3.1_670_Monster_Branch3.1_003",
   "MonsterPose": "0",
-  "UndiscoveredDes": "Stay tuned",
-  "DiscoveredDes": "Stay tuned",
+  "UndiscoveredDes": "เศษซากจากวันวานที่ถูกผนึกไว้ใต้ดินเยือกแข็ง ดั่งนักโทษที่ขังตัวเองไว้",
+  "DiscoveredDes": "ศัตรูตัวนี้มี<span style=\"color:#ffd12f;\" class=\"font-bold\">ความต้านทาน</span>ต่อ<span style=\"color:#c7ffed\";>ความเสียหายแอโร</span>เพิ่มขึ้น <br>ขีดจำกัดจำนวนชั้นของเอฟเฟกต์ [เสียงบีบกด: ก่อกวน] ที่ Nameless Explorer ได้รับจะเพิ่มขึ้น 2 ชั้น <br>เมื่อ Nameless Explorer อยู่ในสถานะเสียงบีบกด: เบี่ยงเบน และถูกทำลายเสียงประสานจะได้รับ [เสียงบีบกด: ก่อกวน] เพิ่มอีก 1 ชั้น <br>[เสียงบีบกด: ก่อกวน] แต่ละชั้นจะทำให้ Nameless Explorer ได้รับความเสียหายสุดท้ายเพิ่มขึ้น 4% <br>สถานีอวกาศร่วงหล่นลงไปราวกับดาวตก ฝังกลบความฝันของยุคสมัยนั้นไปพร้อมกับผืนดิน <br>Nameless Explorer ก็เป็นหนึ่งในผู้ที่แบกรับความฝันนั้น เขาเคยย่างก้าวออกไปเหนือท้องนภา ท่องเที่ยวไปในทะเลดวงดาว ทว่าบัดนี้กลับถูกกัดกินด้วยสสารสุญตา และต้องอาศัยอยู่ในความมืด <br>ก่อนที่พลังและสติปัญญาเฮือกสุดท้ายจะสูญสิ้น เขาใช้มือที่สั่นเทานั้น ปิดผนึกห้องโดยสารไว้ตลอดกาล",
   "PerchId": [
     13
   ],
@@ -38,7 +38,7 @@
     },
     "RageMax": {
       "Value": 155890,
-      "Name": "Stay tuned",
+      "Name": "PropertyIndex_127_Name",
       "Icon": ""
     },
     "DamageResistancePhys": {
@@ -920,14 +920,19 @@
     }
   },
   "Rarity": "ระดับโอเวอร์ลอร์ด ",
+  "Element": {
+    "Id": 4,
+    "Name": "แอโร",
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementWind1_UI.png"
+  },
   "Detection": {
     "Id": 340000260,
-    "BlueprintType": "branch3.1_670_Monster_Branch3.1_003",
-    "MarkId": 380102,
+    "BlueprintType": "branch3.1_670_Monster_Branch3.1_004",
+    "MarkId": 5042,
     "Name": "MonsterInfo_340000260_Name",
     "ShowReward": 7130,
     "BlueprintTypeList": [
-      "branch3.1_670_Monster_Branch3.1_003"
+      "branch3.1_670_Monster_Branch3.1_004"
     ],
     "EntityConfigId": 0,
     "DangerType": 2,
@@ -954,6 +959,20 @@
       "WorldLevelBonusId": 201001
     },
     "MonsterPropExtraRateId": 0,
-    "MonsterPropGrowthId": 3001
+    "MonsterPropGrowthId": 3001,
+    "FightMusics": {
+      "Type": "SwitchByTag",
+      "Element": [
+        {
+          "FightMusic": "boss_spaceman_p1",
+          "ActivateTag": "怪物.c230fb21.a64d95de"
+        },
+        {
+          "FightMusic": "boss_spaceman_p2",
+          "ActivateTag": "怪物.c230fb21.c123e67f"
+        }
+      ]
+    },
+    "FightMusicBanRadioMusic": true
   }
 }

@@ -1,0 +1,671 @@
+{
+  "Id": 880000031,
+  "Name": "Razão para Lutar",
+  "Description": "Jiyan envia uma mensagem de seu posto distante na vanguarda, que parece se referir a algo importante…\n\nDesbloqueie um novo companheiro após concluir esta missão.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 880000031,
+  "ShowQuestList": [],
+  "QuestDesc": "Jiyan envia uma mensagem de seu posto distante na vanguarda, que parece se referir a algo importante…\n\nDesbloqueie um novo companheiro após concluir esta missão.",
+  "Conditions": [
+    {
+      "Type": "SystemState",
+      "Config": {
+        "Type": "TrackMoonBuilding",
+        "BuildingId": 5,
+        "IsBuilt": true
+      }
+    },
+    {
+      "Type": "OpenDate",
+      "DateId": 1810,
+      "OpenType": "InTimeRange"
+    },
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100009,
+      "PreQuestName": "Guerra em Tormenta: Parte II"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Fale com o ancião"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Velho Bondoso",
+          "PlotLineKey": "Ah, é você, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1007,
+              "PlotLineKey": "Você está aqui para \"Nade, Baiagul, nade\"?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Velho Bondoso",
+          "PlotLineKey": "Oi? Ah, não exatamente… Então este é o estande para aquele jogo do Baiagul? Minhas desculpas. Meus olhos não são tão aguçados como costumavam ser.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Velho Bondoso",
+          "PlotLineKey": "Meu filho é ressonante. Ele pode gostar disso, eu acho…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1008,
+              "PlotLineKey": "Seu filho?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Velho Bondoso",
+          "PlotLineKey": "Sim. Ele é um Patrulheiro da Meia-Noite. Deram-lhe alguns dias de folga. Quando ele voltar, planejo visitar a Feira Enluarada com ele.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Velho Bondoso",
+          "PlotLineKey": "Haha, tenho certeza de que ele vai se divertir muito.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Encontre o primeiro soldado"
+    },
+    {
+      "Title": "Encontre o segundo soldado"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1035,
+              "PlotLineKey": "…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Olá, {PlayerName}. Veio visitar alguém em específico?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1036,
+              "PlotLineKey": "Estou aqui por outra razão.",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 1037,
+              "PlotLineKey": "Não, não conheço nenhum deles.",
+              "PlayVoice": false,
+              "JumpToId": 4
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Entendo… Estas sepulturas guardam soldados caídos de antes da sua chegada em Jinzhou. Você provavelmente não os conhece.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 5
+        },
+        {
+          "Id": 4,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Todos eles são soldados que deram a vida em batalha para proteger Jinzhou.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 5
+        },
+        {
+          "Id": 5,
+          "Speaker": "",
+          "PlotLineKey": "O nome na lápide em frente a Ke Ni chama sua atenção — esse sobrenome é o mesmo que o dela.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1038,
+              "PlotLineKey": "Esse é…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "É o túmulo do meu irmão. Ele serviu na retaguarda. Durante uma missão de transporte, sua equipe… caiu em uma emboscada.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Eles cumpriram seu dever, formando uma barricada humana para proteger os carros daqueles monstros.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Quando os reforços chegaram… já era tarde demais. Nenhum deles sobreviveu.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1039,
+              "PlotLineKey": "Eles foram heróis.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Obrigado. Tenho certeza de que ele ficaria feliz em ouvir isso do salvador de Jinzhou.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "A propósito… O que te trouxe aqui hoje?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "",
+          "PlotLineKey": "Você explica para Ke Ni.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Ah, entendo. Isso realmente soa como algo que o General Jiyan diria. Obrigado por se oferecer para ajudar. Hmm, deixe-me pensar…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Se não se importa, poderia buscar um pouco de capim-limão para mim? Meu irmão adorava o cheiro, apesar de não ser fã de flores.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1040,
+              "PlotLineKey": "Sem problema.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Ke Ni",
+          "PlotLineKey": "Obrigada, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Entregue o capim-limão para Keni"
+    },
+    {
+      "Title": "Encontre o terceiro soldado"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Você está aqui para fazer turismo também, {PlayerName}?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Bem, eu sei que você não está. Ninguém tem tanto tempo livre quanto eu em dias como este.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1399,
+              "PlotLineKey": "Seu rosto… Você se feriu?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Ah, não se preocupe. Apenas um arranhão de alguns dias atrás. Já está tudo remendado agora.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1400,
+              "PlotLineKey": "Você não parece estar aproveitando sua licença.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Licença… Se eu fosse um novato, estaria nas nuvens.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Pense nisso. Licença tem a ver com comida, amigos e reuniões de família para a maioria das pessoas.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1401,
+              "PlotLineKey": "Sim, é o que todo mundo faz.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 1402,
+              "PlotLineKey": "Você pode fazer tudo isso também.",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Haha, TODO MUNDO…",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Eu posso, você diz…",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Minha aldeia foi engolida pelo erosionda, afundou direto no chão.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Como uma pedra quicando na água, algumas ondulações e puff, sumiu para sempre.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Amigos, família, tudo que eu já amei… desapareceu num piscar de olhos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Não fazia ideia do que fazer, mas queria viver.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Então apareceu Jiyan.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Haha, você sabe o que aquele tolo… quero dizer, o General Jiyan fez? Tentou me recrutar! Perguntou se eu queria ajudar a combater as Dissonâncias Transgressoras. Engraçado, não é?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Como se isso fosse fazer alguma diferença… Dissonâncias Transgressoras e erosionda são desastres naturais. Eles simplesmente acontecem. O que eu posso fazer sobre isso?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Mas eu disse sim de qualquer forma. Ele fez soar muito bem. Achei que morrer no campo de batalha seria melhor do que morrer de fome na selva.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Certo, você ouviu tudo. Você deve saber minha resposta agora.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Como eu sei o que você vai perguntar? Bem, Jiyan tem nos feito a mesma maldita pergunta toda licença!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "E minha resposta continua a mesma — obrigado, mas não, obrigado! Estou bem sozinho. Enquanto ainda houver Dissonâncias Transgressoras para combater. Mantém meus punhos ocupados.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1403,
+              "PlotLineKey": "Eu vou dizer isso a ele.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Claro, agora vá. Ah, e leve isso com você.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Jiyan nunca parece parar de trabalhar. Ele mal se alimenta, quando está ocupado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Eu e os rapazes fizemos este ensopado com o que coletamos. Ele pode comer um pouco.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1404,
+              "PlotLineKey": "Cheira bem…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Ningwei",
+          "PlotLineKey": "Ei, nada de mordidas sorrateiras! Bem, talvez uma mordidinha, mas deixe um pouco para o Jiyan, sim?",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Fale com Jiyan"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "A Dissonância Transgressora permanece contida nos Ermos de Quedanorte. Devemos considerar colocar nossas posições de posto avançado mais ao norte.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Desloque os novos postos de observação dos arredores. Isso nos dará avisos antecipados e tempo para nos prepararmos para futuros surtos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Mensageiro",
+          "PlotLineKey": "Entendido!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "O mensageiro acena e se apressa para sair.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "{PlayerName}, o que te traz aqui? Você não deveria estar no Vale Taoyuan?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1243,
+              "PlotLineKey": "Estive com um dos soldados que você mencionou. Queria ver como você está também.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Entendo. Deve ser Ningwei e sua equipe.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Eu disse a eles para aproveitarem ao máximo sua licença… Mas eles não se afastam muito do acampamento, mesmo após anos na linha de frente.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1244,
+              "PlotLineKey": "Porque eles já consideram como um lar.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 1245,
+              "PlotLineKey": "Agora entendo por quê.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Eles devem ter te contado muita coisa, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1246,
+              "PlotLineKey": "Eles têm um presente para você também.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Um presente? Será que é…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Você coloca a tigela de ensopado na frente de Jiyan.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Rá, sabia. Foi o Ningwei que fez, certo?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Ele provavelmente mencionou como eu o recrutei, mas aposto que ele não contou a história toda.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1247,
+              "PlotLineKey": "Continue.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 1248,
+              "PlotLineKey": "Eu adoro histórias. Conte-me mais.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 13,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Eu não era general naquela época. Apenas mais um médico de plantão, retornando à base após o anoitecer.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Fiz um ensopado para mim com o que eu tinha. Foi quando vi Ningwei vagando sozinho na selva.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Ele perdeu tudo em um erosionda. Ele estava completamente sozinho, não sabia o que fazer.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Compartilhei meu ensopado e ouvi enquanto ele falava sobre suas dificuldades. Sobre o que aconteceu depois que sua cidade natal desapareceu.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Seus olhos estavam cheios de desespero. Ele queria viver, mas não conseguia encontrar uma razão para continuar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Você já sabe o que aconteceu depois. Perguntei se ele gostaria de se alistar no exército. Ele disse que sim.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Depois disso, Ningwei frequentemente faz ensopados para compartilhar comigo durante suas folgas. Talvez para me retribuir pelo ensopado daquela noite.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Deixa pra lá, ele provavelmente está apenas exibindo suas habilidades culinárias. As minhas são incipientes, para dizer o mínimo.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1249,
+              "PlotLineKey": "Boa história. Mas o seu ensopado está esfriando.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 21,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Ah, obrigado pelo lembrete.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 22,
+          "Speaker": "Jiyan",
+          "PlotLineKey": "Vamos comer juntos, {PlayerName}? Você deve estar com fome, tendo caminhado até aqui.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1250,
+              "PlotLineKey": "Um pouco…",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 1251,
+              "PlotLineKey": "Já que você insiste!",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "Vá para “Nade, Baiagul, Nade”"
+    }
+  ]
+}

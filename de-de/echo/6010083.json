@@ -35,9 +35,10 @@
   "StandAnim": "/Game/Aki/Character/Monster/Lord/ML1ShiXiangGuiMd00201/CommonAnim/Stand3_1.Stand3_1",
   "TypeDescription": "Phantomerscheinung",
   "AttributesDescription": "Schaltet die Phantomerscheinung des entsprechenden Echos frei.",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33009_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_33009_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_33009_UI.png",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_33009_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_SG_33009_UI.T_IconMonsterHead732_SG_33009_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_33009_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_33009_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04BS.SM_Pro_Roc_04BS",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -73,8 +74,8 @@
     "ChargeEfficiency": 0,
     "SkillGroupId": 200001,
     "SkillCD": 25,
-    "DescriptionEx": "Verwandle dich in ein Wächterkonstrukt und greife die Feinde vor dir an, wodurch 405.00% Glacio-Schaden verursacht wird. Jedes Mal, wenn der Resonator mit diesem Echo die Resonanzbefreiung einsetzt, wird der Stoßkondensator verstärkt.<br>Sobald der Stoßkondensator sein Maximum erreicht, wird die Abklingzeit des Echo-Skills zurückgesetzt. Du kannst dich in ein Wächterkonstrukt verwandeln und dich aus der Luft auf die Feinde stürzen, wodurch 405.00% Glacio-Schaden verursacht wird und das Ziel eingefroren wird.<br>Resonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten 12.00% Glacio-Schaden-Bonus und 12.00% Resonanz-Skill-Schaden-Bonus<br>Abklingzeit: 25 s.",
-    "SimplyDescription": "Verwandle dich in ein Wächterkonstrukt und greife die Feinde vor dir an, wodurch Glacio-Schaden verursacht wird. Jedes Mal, wenn der Resonator mit diesem Echo die Resonanzbefreiung einsetzt, wird der Stoßkondensator verstärkt.\nSobald der Stoßkondensator sein Maximum erreicht, verwandle dich in ein Wächterkonstrukt und stürze dich aus der Luft auf die Feinde, wodurch Glacio-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen Glacio-Schaden-Bonus und einen Resonanz-Skill-Schaden-Bonus.",
+    "DescriptionEx": "Verwandle dich in ein Wächterkonstrukt und greife die Feinde vor dir an, wodurch 405.00% Glacio-Schaden verursacht wird. Jedes Mal, wenn der Resonator mit diesem Echo die Resonanzbefreiung einsetzt, wird der Stoßkondensator verstärkt.<br>Sobald der Stoßkondensator sein Maximum erreicht, wird die Abklingzeit des Echo-Skills zurückgesetzt. Du kannst dich in ein Wächterkonstrukt verwandeln und dich aus der Luft auf die Feinde stürzen, wodurch 405.00% Glacio-Schaden verursacht wird und das Ziel eingefroren wird.<br>Resonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten 12.00% Glacio-Schaden-Bonus und 12.00% Resonanzskill-Schaden-Bonus<br>Abklingzeit: 25 s.",
+    "SimplyDescription": "Verwandle dich in ein Wächterkonstrukt und greife die Feinde vor dir an, wodurch Glacio-Schaden verursacht wird. Jedes Mal, wenn der Resonator mit diesem Echo die Resonanzbefreiung einsetzt, wird der Stoßkondensator verstärkt.\nSobald der Stoßkondensator sein Maximum erreicht, verwandle dich in ein Wächterkonstrukt und stürze dich aus der Luft auf die Feinde, wodurch Glacio-Schaden verursacht wird.\nResonatoren, die diesen Echo-Skill im Hauptslot ausrüsten, erhalten einen Glacio-Schaden-Bonus und einen Resonanzskill-Schaden-Bonus.",
     "IfCounterSkill": false,
     "CurLevelDescriptionEx": [],
     "LevelDescStrArray": [
@@ -124,15 +125,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_33012_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_33012_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/MstSkil_33012_UI.MstSkil_33012_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 28001401,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          5.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 28001402,
+        "Type": "Echo-Skill",
+        "DmgType": "Damage",
+        "PropertyName": "ANG",
+        "RateLv": [
+          "225%",
+          "270%",
+          "315%",
+          "360%",
+          "405%"
+        ],
+        "Energy": [
+          5.62
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          2.25
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "Electro",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -152,8 +215,10 @@
         "FetterGroupName": "Leerdonner",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -181,11 +246,15 @@
     "Leerdonner": {
       "EffectDescriptions": [
         "Electro-SCH wird um 10 % erhöht.",
-        "Beim Einsatz vom Schweren Angriff oder Resonanz-Skill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal."
+        "Beim Einsatz vom Schweren Angriff oder Resonanzskill wird Electro-SCH um 15 % für 15s erhöht, stapelbar bis zu zweimal."
       ],
       "DefineDescriptions": [
         "Eine Sonate aus einem verlorenen Zeitalter, die dem ungekrönten König gehört. Einige Stimmen scheinen vergessen zu sein, aber ihr Erwachen erfordert oft nur einen kurzen Abschnitt einer vertrauten Melodie.",
         "Eine laute, wilde, aber lebendige Sonate, die dem immer blühenden Leben gehört. Diejenigen, die behaupten, außergewöhnlich zu sein, zeigen oft wenig Geduld, um dem Ruf der Wildnis zu lauschen, bis diese Stimme nahe an ihrem Ohr ist."
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

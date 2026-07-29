@@ -1,0 +1,1826 @@
+{
+  "Id": 211850007,
+  "Name": "光に埋もれた旧い知らせ",
+  "Description": "ヴォイドマター学部のレナートが、崖際の木の上に取り残され身動きが取れなくなっているようだ。彼は今、救助の手が差し伸べられるのを待ちわびている……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850007,
+  "ShowQuestList": [],
+  "QuestDesc": "ヴォイドマター学部のレナートが、崖際の木の上に取り残され身動きが取れなくなっているようだ。彼は今、救助の手が差し伸べられるのを待ちわびている……",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 100040,
+      "PreQuestName": "昨夜を照らす星々"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "奇妙なメッセージを確認する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=発信者は救助隊に連絡したかったようだが、宛先を間違えたみたいだ……;Female=発信者は救助隊に連絡したかったようだけど、宛先を間違えたみたいね……}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=罠の可能性も排除できないが、もし本当なら、この「レナート」は今まさに危険な状況にある。;Female=罠の可能性も排除できないけど、もし本当なら、この「レナート」は今まさに危険な状況にある。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "本当に救助を待っているのかもしれない……行ってみよう。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "1人目の「被害者」を訪ねる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "こんにちは、パミーさん。俺はレナートで、こいつは相棒の{PlayerName}です。前に連絡しましたよね！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "パミー",
+          "PlotLineKey": "レナートさん……ええ、覚えているわ。たしか課題のために、「サルベージ」で回収したネックレスの話が聞きたいのよね？何が知りたいの？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "そうそう！なんでそのネックレスを回収しようと思ったんですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "パミー",
+          "PlotLineKey": "ネックレスは……姉の形見なの。昔、姉がパパニちゃんに残すって言ってたから……今はあの子の保護者は私だし、母親からのプレゼントをちゃんと届けてあげたくて。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "えっ……形見……それは悪いことを聞いてしまいました……。え、えっと、次の質問なんですが、サルベージ代はいくらくらい払ったんですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "パミー",
+          "PlotLineKey": "かなり高かったわ。たしか16,000シェルコインよ。この金額なら同じネックレスが数百本は買えるわね。でも私とパパニちゃんにとって……意味があるのはあのネックレスだけなの。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "レナート",
+          "PlotLineKey": "わかりました。最後にひとつだけ、サルベージ屋がネックレスを渡してきた時の状況を思い出してくれませんか？場所とか、相手の見た目とか……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "パミー",
+          "PlotLineKey": "……今回の質問って……本当に課題のためなの？……あのネックレスに何か問題でも？それとも取引そのものに？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "レナート",
+          "PlotLineKey": "俺たち、課題の……研究を……してるから、その……{PlayerName}も何か言ってくれ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 448,
+              "PlotLineKey": "ネックレスが模造品の可能性が……",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 449,
+              "PlotLineKey": "サルベージ業務で不法な収益を得ている疑いが……",
+              "PlayVoice": false,
+              "JumpToId": 12
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "ネックレスが偽物である可能性があります。まだ調査中ですが、もしそうなら必ずけじめをつけさせます。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "パミー",
+          "PlotLineKey": "偽物……それなら辻褄が合うわ。なぜだか全く意外じゃないのよね……むしろ少しほっとしたくらい。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "サルベージ屋が提示した金額は異常です。まだ調べている最中で結論は出ていません。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "パミー",
+          "PlotLineKey": "そう言われてもね……ネックレスだって……まあでも、偽物だと言われても驚かないわ……「お金さえ払えばヴォイドストームに呑み込まれた物を回収できる」なんて、できない方がむしろ普通よ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 14
+        },
+        {
+          "Id": 14,
+          "Speaker": "パミー",
+          "PlotLineKey": "さっきの質問に戻るけど……取引場所は封印の地よ。そう遠くないはず。見た目は……青白い顔をしたロイ一族の女子学生だったわ。腕に刻印もあった。覚えているのはそれだけ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "パミー",
+          "PlotLineKey": "ねえ……払った費用はまだ取り返せるのかしら？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "レナート",
+          "PlotLineKey": "大丈夫！{PlayerName}は調査の経験がすごく豊富なんです！必ず突き止めて、騙し取られた金は返してもらいます！ただ……その前にネックレスを見せてもらえないですか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "パミー",
+          "PlotLineKey": "ネックレスならパパニちゃんがつけているわ。あそこでエクソストライダーのパーツを調べているけど……その……あの子にはネックレスのことは話さないでほしいの。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "パミー",
+          "PlotLineKey": "あの子、最近ご機嫌なのよ。子供は……信じやすいものでしょう？ネックレスがあれば、両親がそばにいるみたいに思えるから、がっかりさせたくないの……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "レナート",
+          "PlotLineKey": "安心してください。もう口は滑らせないので！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "（任意）レナートと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "{PlayerName}、準備はいいか？そんじゃ出発だ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 97,
+              "PlotLineKey": "そういえば、この間はなんで木の上なんかに……？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "あー、あはは……前回の取引場所があの辺りだったから、いい位置に録画機器を設置して証拠を集めようと思ったんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "登ったはいいものの、降り方がまったくわからなくなって、仕方なく救助を呼んだってわけだよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "一人目の被害者は封印の地の近くにいるはずだ。行こうぜ。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "レナートを救出する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "やっと降りられたよ！ありがとな！それにしても、あんたバイクの運転が上手いんだな。まるでヴォイドワームライダーだぜ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 417,
+              "PlotLineKey": "{Male=ヴォイドワームライダーだが。;Female=ヴォイドワームライダーだけど。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "は！？ヴォイドワームライダー？どれどれ……黒い髪に金色の瞳、雷のような速さ、バイクと一体化したようなあの技術……って、マジじゃねぇか！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "ってことは、伝説の瑝瓏からの客人にしてラグーナの戴冠せし者、セブン・ヒルズのチャンピオンにして黒き雷光、最強の新入生にしてスタートーチ学園の九つ目の不思議が俺の目の前に！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "まさか救助隊に入ってたとはな！あんたに頼って大正解だったぜ！ただ……この件はちょっと内緒にしてもらいたいんだが……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 418,
+              "PlotLineKey": "{Male=……やっぱり話が長くなるな。;Female=……やっぱり話が長くなるのね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 419,
+              "PlotLineKey": "{Male=いや、俺は救助隊のメンバーじゃない。;Female=ううん、私は救助隊のメンバーじゃない。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 420,
+              "PlotLineKey": "知られたくないことでも？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=俺は救助隊のメンバーじゃない。ただ、学生に何かあったらまずいと思って、安否を確かめに来ただけだ。ここで何をしてたんだ？なぜそう秘密にしたがるんだ？;Female=私は救助隊のメンバーじゃない。ただ、学生に何かあったらいけないと思って、安否を確かめに来ただけ。ここで何をしてたの？どうしてそんなに秘密にしたがるの？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "レナート",
+          "PlotLineKey": "は！？宛先間違えてたのか？間違ってたのを覚えてたみたいだ……迷惑かけてごめん！でも助けに来てくれたのは本当にありがたい！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "レナート",
+          "PlotLineKey": "内緒にしたい理由は……へへ、実は最近、密かに調査をしてるんだ。こんな理由じゃ、指導教員にも調査隊の隊長にも休暇の申請なんてできないだろ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "レナート",
+          "PlotLineKey": "わかるだろ？サボるなら、知ってる人は少なければ少ないほどいい……でもあんたに聞かれた以上、命の恩人に嘘はつきたくないからさ。へへっ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "レナート",
+          "PlotLineKey": "それに……どうしても頼みたいことがあるんだ！今の調査には、あんたの力が絶対に必要なんだよ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 421,
+              "PlotLineKey": "{Male=何を調査してるんだ？;Female=何を調査してるの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "レナート",
+          "PlotLineKey": "俺は<ano=光なき平野>ディマー・プレーンズ</ano>に詐欺師がいると睨んでるんだ！そいつは「ヴォイドストームの紛失物」……つまりは犠牲者の遺留品だと称して模造品を作り、親しい人たちに売りつけて金を騙し取ってるみてーだ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 422,
+              "PlotLineKey": "ヴォイドストームの紛失物？",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 423,
+              "PlotLineKey": "詐欺師？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "レナート",
+          "PlotLineKey": "ヴォイドストームに呑み込まれて、ここ最近<ano=光なき平野>ディマー・プレーンズ</ano>で見つかったもののことだ……小包や物資、大型の機材。それに……犠牲者の身に着けていたものも含まれる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "レナート",
+          "PlotLineKey": "自称「サルベージ屋」のやつが、掲示板で「捜索サービス受付中」ってスレッドを立ててたから頼んでみたんだ。そしたら模造品だったんだよ！20,000シェルコインも払って手に入れたのが、粗悪な模造品だぜ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "レナート",
+          "PlotLineKey": "メッセージで問いただそうとしたら、ブロックされたんだ！黙って泣き寝入りしてたまるかよ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "レナート",
+          "PlotLineKey": "超常現象同好会のメンバーのみんなが、あんたは調査の達人だって言うからさ……こうして助けに来てくれたのも何かの縁だし、その詐欺師を捕まえるのに力を貸してほしいんだ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 424,
+              "PlotLineKey": "{Male=なんで模造品だと言い切れるんだ？;Female=どうして模造品だと言い切れるの？}",
+              "PlayVoice": false,
+              "JumpToId": 15
+            },
+            {
+              "TextId": 425,
+              "PlotLineKey": "調査に協力するよ。",
+              "PlayVoice": false,
+              "JumpToId": 19
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "レナート",
+          "PlotLineKey": "俺の指導教員は「ヴォイドストームの流れ、周波数の復元、紛失物の位置特定」ってテーマをずっと研究してるんだ。それで最近、実践課題を出されたんだが……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "レナート",
+          "PlotLineKey": "それってのが、過去のヴォイドストームと<ano=光なき平野>ディマー・プレーンズ</ano>の探索データを参考にしてアルゴリズムを最適化するため、先生が昔ヴォイドストームの活発エリアに置いてきた位置特定用のウキの回収なんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "レナート",
+          "PlotLineKey": "退屈で創造性に欠ける宿題だなと思ってたところ、ちょうどあのスレッドを見かけて、つい……結局、手に入れたウキはコードがまるっきりデタラメだったけどな。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 426,
+              "PlotLineKey": "{Male=研究倫理に背いたやり方だな。;Female=研究倫理に背いたやり方ね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 427,
+              "PlotLineKey": "{Male=身から出た錆だな……;Female=身から出た錆ね……}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "レナート",
+          "PlotLineKey": "それは……確かに俺が間違ってた。実践課題は一人でちゃんと完成させるし、処分も甘んじて受ける。でも、あの詐欺師にはきっちり落とし前をつけてもらう！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 428,
+              "PlotLineKey": "わかった、調査に協力するよ。",
+              "PlayVoice": false,
+              "JumpToId": 19
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "レナート",
+          "PlotLineKey": "サンキュー！調査費用は必ず口座に振り込んどくからな！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "レナート",
+          "PlotLineKey": "恥ずかしい話だが、前回取引した時は、少し後ろめたくて、相手の顔をろくに見てなかったんだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "レナート",
+          "PlotLineKey": "この数日で、掲示板から被害者と思しき人の情報を集めた。みんなから話を聞いて、詐欺師の正体を暴いてやるぜ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "なんやかんやで、歯をガチガチに鳴らしながら、ほとんど口もきけなくなっている哀れなレナートを助け出した……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "メッセージに記された場所へ向かう"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "た……助けてくれ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "誰か……助けてくれ……降りられないんだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "よりによってこんなときに……周波数レコーダーが壊れるなんて……ううう……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "パパニに会いに行く"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "パパニ",
+          "PlotLineKey": "あ、{Male=お兄ちゃんたち;Female=お兄ちゃんとお姉ちゃん}！パパニが氷を割るの、手伝いに来てくれたの？ありがとう～",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "いや、そうじゃ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "パパニ",
+          "PlotLineKey": "まあまあ、{Male=お兄ちゃんたち;Female=お兄ちゃんとお姉ちゃん}の頼み事なら、パパニ、断らないよ～",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "パパニ",
+          "PlotLineKey": "でもね、パパニは自分と約束したの。氷の中に何があるのか確かめてから、他のことをするって。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "パパニ",
+          "PlotLineKey": "それでどうしようかなって困ってたところに、{Male=お兄ちゃんたち;Female=お兄ちゃんとお姉ちゃん}がカッコよく登場してくれたの。可愛いパパニががっかりするとこなんて、見たくないよね！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "パパニ",
+          "PlotLineKey": "つまりつまり、パパニのお手伝いをしに来てくれたってことだよね～",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "レナート",
+          "PlotLineKey": "あのなぁ……わかったよ。でも、俺もこういうのは得意じゃないんだ。{PlayerName}、よろしくな。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "「音骸顕現」で氷を破壊する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "パパニ",
+          "PlotLineKey": "わー！秘蔵だ！{Male=お兄ちゃん;Female=お姉ちゃん}！早く開けて！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "パパニと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "パパニ",
+          "PlotLineKey": "{Male=お兄ちゃん;Female=お姉ちゃん}すごい！<ano=日隠れの六席>ヘリオディック・シックス</ano>に、ママにパパ、そしてシグリカお姉ちゃん……うん、知ってる人の中で十番目に賢い人だよ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "パパニ",
+          "PlotLineKey": "{Male=お兄ちゃん;Female=お姉ちゃん}、パパニは何をすればいいの？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "俺たち、ネックレスが見たいんだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "パパニ",
+          "PlotLineKey": "ネックレス？こういうネックレスなら、ロイ人はみんな持ってるよ。そんな珍しくないけど……もしかして……ママの物じゃないってわかっちゃった？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 126,
+              "PlotLineKey": "{Male=とっくに知ってたのか？;Female=とっくに知ってたの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "パパニ",
+          "PlotLineKey": "もちろん！パミーおばちゃんはママの形見だって言ってるけど、そんなのありえないよ。だって、ママはとっくにネックレスを渡してくれてるんだから。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "パパニ",
+          "PlotLineKey": "あの日、出発する前にね……ネックレスをくれたの。誕生日プレゼントだって。おばちゃんはそれを知らないし、パパニもずっとつけてなかったから、勘違いしてるんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "パパニ",
+          "PlotLineKey": "はあ、大人もおっちょこちょいな時があるんだね。なんでこのネックレスをママのだって勘違いしたのかな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "レナート",
+          "PlotLineKey": "え？それならなんで、受け取ったあと嬉しそうにしてたんだ？本物もずっとつけてないし！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "パパニ",
+          "PlotLineKey": "お兄ちゃんまでそんなこと言って！ママが残してくれたネックレスを見ると悲しくなるもん。つけない方が普通でしょ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "パパニ",
+          "PlotLineKey": "それに、このネックレスはおばちゃんからのプレゼントだよ。喜んでつけたっておかしくないでしょ！ママのネックレスもおばちゃんのネックレスも、パパニ、すっごく気に入ってるの！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "パパニ",
+          "PlotLineKey": "でもパミーおばちゃんには内緒だよ！私たちだけの秘密だから！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "レナート",
+          "PlotLineKey": "な、なんでだ……？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "パパニ",
+          "PlotLineKey": "はあ、お兄ちゃんったら……パパニが知ってるって知ったら、おばちゃんはこんなふうに喜んでくれないよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "レナート",
+          "PlotLineKey": "……ややこしいな……でもパパニの言う通りだ。内緒にするよ……俺も、{PlayerName}も、パミーさんには言わない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "パパニ",
+          "PlotLineKey": "ありがとう、{Male=お兄ちゃんたち;Female=お兄ちゃん、お姉ちゃん}！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "パパニはあなたたちに向かってにこっと笑うと、ぴょんぴょん飛び跳ねながら走っていった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "レナート",
+          "PlotLineKey": "パミーさんもパパニも、それぞれ「秘密」を抱えてるけど……模造品のネックレスのおかげで、二人はより幸せになったみたいだ……予想と違ったな。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 127,
+              "PlotLineKey": "幸せを作り出したのは模造品じゃない。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 128,
+              "PlotLineKey": "パミーさんは16000シェルコインを騙し取られた。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=幸せを作り出したのは模造品じゃなくて、彼女たちの思いだ。それに、パミーさんは16000シェルコインを騙し取られた。プレゼントの代償としては高すぎる。;Female=幸せを作り出したのは模造品じゃなくて、彼女たちの思いだよ。それに、パミーさんは16000シェルコインを騙し取られてる。プレゼントの代償としては高すぎる。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "レナート",
+          "PlotLineKey": "あんたの言う通りだ！互いに思い合い、支え合ってるのはパミーさんとパパニであって、偽物を作って売りつけたやつが善意でやったわけじゃないよな！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 129,
+              "PlotLineKey": "これからどうする？",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "レナート",
+          "PlotLineKey": "パミーさんの話だと、ロイ人の女子学生に会ったらしい……それに青白い顔って……俺と会ったのもおそらくそいつで間違いないが……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "レナート",
+          "PlotLineKey": "手がかりが少ない。次の被害者に会いに行こう。その人はサイレント・イスカープメントで野外探知用の設備を点検してるから、そこで待ち合わせる約束だ。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "2人目の「被害者」を訪ねる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "……時間になったのに、誰もいねーな……掲示板のコメントにもリプライがない。急用でもできたんかな？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "{PlayerName}、探知用設備のところに行ってみようぜ。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "用務員を探す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "{PlayerName}！前に用務員がいるぞ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "用務員と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "怪我した用務員",
+          "PlotLineKey": "ゲホッ、ゲホッ。エクソスウォームが暴走してるんだ。この先は危ない、一般の学生は近寄るな。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 135,
+              "PlotLineKey": "協力するよ。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "そうそう、{PlayerName}はヴォイドワームライダーだから、エクソスウォームくらい楽勝だぜ！俺だって多少は役に立てるはずだ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "ジョスって人がどこにいるか知らないか？待ち合わせの約束をしてたんだけど……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ジョス",
+          "PlotLineKey": "俺がジョスだ……君がレナートか？手を貸してくれるならありがたい！探知設備を守れるかもしれない！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "任せとけ！学園の設備を守るのは、学生の務めだからな！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "点検所へ向かう"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "ジョスさん、見つかった遺留品を見せてくれないか？ヴォイドストームと環境の影響による摩耗を分析したいんだ……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "ジョス",
+          "PlotLineKey": "気を付けて扱ってくれるなら構わない。たしかポケットに……あれ、どこにもない！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "ジョス",
+          "PlotLineKey": "き……きっと点検所の中だ……あのエクソスウォームたちめ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ジョス",
+          "PlotLineKey": "イミナ……今度は……今度こそ、失くしたりしないからな！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "ジョスさん！お、落ち着いてくれ。一緒に探すから。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "暴走したエクソスウォームを倒す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "{PlayerName}、危ねー！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ジョス",
+          "PlotLineKey": "誰にも……イミナは渡さない！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ジョスを落ち着かせる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ジョス",
+          "PlotLineKey": "イミナ……こんな所に置いて行ってしまってごめん……ごめん、本当にごめん……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "（ジョスは顔を真っ赤にし、ボロボロの懐中時計に何度も謝っている……周りで起きた戦闘も破壊も、まるで自分とは無関係であるかのように）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "（数分後、ジョスはようやく現実に戻ってきたようだった……だが懐中時計は力強く握りしめたままだ）",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 155,
+              "PlotLineKey": "{Male=その懐中時計の話、聞かせてもらえるか？;Female=その懐中時計の話、聞かせてもらえる？}",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 156,
+              "PlotLineKey": "さっきの様子って……",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 157,
+              "PlotLineKey": "{Male=懐中時計を見せてくれるか？;Female=懐中時計を見せてくれる？}",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "ジョスさん……その……まず懐中時計について話してくれないか？イミナさんっていうのは……その懐中時計の持ち主なのか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "ジョス",
+          "PlotLineKey": "ありきたりな話だ……氷原の調査拠点で、若い用務員と調査隊員が互いに惹かれ合っていた……あの日の調査まではな……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "ジョス",
+          "PlotLineKey": "あいつらは、彼女がルートから外れたからヴォイドストームに遭ったと言った……ふん、彼女は誰よりも几帳面で真面目だった……ルートから外れるなんてありえない……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "ジョス",
+          "PlotLineKey": "俺のせいだ……帰ったらサプライズがあると伝えてた……吹雪で帰りが遅れるから、彼女は別のルートに変えたんだ……俺に会うために……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "ジョス",
+          "PlotLineKey": "カセットが1つ残っただけだ……他には、何も……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "レナート",
+          "PlotLineKey": "でも、今は懐中時計がある。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 10,
+          "Speaker": "レナート",
+          "PlotLineKey": "ジョスさん……さっきの様子は……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "ジョス",
+          "PlotLineKey": "<ano=せんえんせいひたんしょう>遷延性悲嘆症</ano>だ。イミナのことがあった後に、診断されたんだ……最近は落ち着いてきたがな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "ジョス",
+          "PlotLineKey": "この懐中時計を取り戻してからも、かなり落ち着いてきた……見ての通り、休暇を終えて勤務に復帰してる。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 3
+        },
+        {
+          "Id": 13,
+          "Speaker": "ジョス",
+          "PlotLineKey": "そうだ、懐中時計……すまない、忘れてた。摩耗の程度を確認するんだったな……貸すよ。大丈夫、丁寧に扱ってくれれば問題ない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "レナート",
+          "PlotLineKey": "ジョスさん……懐中時計を渡してきたのがどんな人だったか覚えてるか？ロイ人の女子学生だったか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "ジョス",
+          "PlotLineKey": "女子学生？いや、中年の男だったぞ。がっしりした体格で、外見からすると用務員らしかったが、顔には覚えがなかった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "レナート",
+          "PlotLineKey": "男……一人だけじゃないってことか……取引の中で、他に何か気になったことはあったか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "ジョス",
+          "PlotLineKey": "取引自体はごく普通だ。代金と引き換えの形だった。強いて言うなら……わけのわからない合言葉だな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "ジョス",
+          "PlotLineKey": "「7195、ファルコン1羽」、「5535、エナガ3羽」ってやつでな……何でも大人気のサービスで受けられる数に限りがあるから、この内部の合言葉を知って初めて注文できるらしい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "レナート",
+          "PlotLineKey": "合言葉……ありがとう、ジョスさん！すごく有益な情報だ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ジョスについてレナートと話す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "さっきジョスに取引の時のことしか聞かなかったのは……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "……ああ。ジョスさんに疑いを抱かせたくないんだ……懐中時計が偽物だとわかったら、あの人は絶対に受け入れられない。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 172,
+              "PlotLineKey": "つまり、その懐中時計は……",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 173,
+              "PlotLineKey": "{Male=これからどうするつもりだ？;Female=これからどうするつもり？}",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "たぶん偽物だ。中の小さなスクリーンは完全に壊れてる。でも蓋の内側はそこまで傷んでいない……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "ヴォイドストームでも自然の摩耗でも、金属の蓋が無事でスクリーンだけ壊れるなんて考えにくい。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "俺の勘だが、分解すればチップもメモリーも壊れてるだろう。つまり……どうやってもイミナさんの写真は確認できない。すべてが偶然って可能性は……低すぎる。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 174,
+              "PlotLineKey": "{Male=少し凹んでるように見えるな。;Female=少し凹んでるように見えるね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "レナート",
+          "PlotLineKey": "鋭いな、{PlayerName}。ただ……ちょっと考えちまってさ。ジョスさんのように、物に思いを託して悲しみを和らげなきゃいけないのなら……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "レナート",
+          "PlotLineKey": "「本物」が見つからない時は……たとえ偽物でも、「託す」ことのできる物があるだけましなんじゃないかって……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "レナート",
+          "PlotLineKey": "やつらのやり方に賛成してるわけじゃない。何しろぼったくりだしな……でも、つい考えちまうんだ……本当に何もなかったら、ジョスさんはどうなってんだろうなって。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=希望は偽りから生まれるもんじゃない。それに、あなたが持ってる知識は、もともとヴォイドストームが残した悲しみを癒やすためのものだろ。;Female=希望は偽りから生まれるものじゃない。それに、あなたが持ってる知識は、もともとヴォイドストームが残した悲しみを癒やすためのもの。}",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 10
+        },
+        {
+          "Id": 10,
+          "Speaker": "レナート",
+          "PlotLineKey": "そうだな……ひとつ思いついた……「サルベージ屋」のやつらは隠れるのが上手いし、これ以上聞き込みしても大した収穫はないだろう……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "レナート",
+          "PlotLineKey": "調査を続けるよりも、ジョスさんからもらった合言葉で、こっちから仕掛けるってのはどうだ？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 175,
+              "PlotLineKey": "{Male=サルベージ屋をおびき出すつもりか？;Female=サルベージ屋をおびき出すつもり？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "レナート",
+          "PlotLineKey": "その通りだ！さすがは{PlayerName}だな！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "レナート",
+          "PlotLineKey": "計画はシンプルで、たった4ステップだ。依頼するふりをして、手渡しの取引に持ち込み、アジトまで尾行して、最後に一網打尽！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "レナート",
+          "PlotLineKey": "合言葉は……「7195、ファルコン1羽」でいこう。依頼品は……位置特定用のウキだ！やつらは前に作ったことがあるから、納品まで時間はかからないはず……段取りはあんたに任せたぜ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "約束の時間に指定の場所へ向かう"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "連絡人",
+          "PlotLineKey": "例のブツだ。金は持ってきたか。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 368,
+              "PlotLineKey": "（金を渡す）",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "連絡人",
+          "PlotLineKey": "ああ、確かに受け取った……過去は覆せない、あまり悲しむな。……では、毎度。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "連絡人はしわがれた声であなたを慰めた。まるで無念さと悲しみを分かち合おうとするかのようだった。<br>連絡人が遠くまで行った後、レナートが現れた。体をこわばらせ、目に怒りの炎を燃やしている。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "まさかあんな偽善者ぶったことまで言うんだな……まるで胃の中に「開けたら逃げろ」缶詰をぶち込まれた気分だぜ！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 369,
+              "PlotLineKey": "彼らにはもうすぐ報いが来る。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 370,
+              "PlotLineKey": "ついていこう。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "連絡人の跡を追う"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "そうそう、こっちだ。ついていくぞ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "「サルベージ屋」にメッセージを送信する"
+    },
+    {
+      "Title": "翌日の指定された時間まで待つ"
+    },
+    {
+      "Title": "連絡人のアジトまで追跡する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "男性の流れ者",
+          "PlotLineKey": "よっ、戻ってきたか。今回の「カモ」はどうだった？リピーターになりそうか？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "連絡人",
+          "PlotLineKey": "学生だったよ。たぶん課題を適当に済ませたいだけだ。俺の弔いの言葉にも何の反応もなかった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "男性の流れ者",
+          "PlotLineKey": "じゃあ、深追いする必要はねぇな。ジョスみたいに悲しみで頭がいっぱいの「カモ」の方が稼ぎになるぜ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "女性の流れ者",
+          "PlotLineKey": "ふふ、あいつは断トツでちょろかったね。どこにでもある安物を適当に古ぼけさせただけで、30000シェルコインも出したんだから！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "ジョスさんをあんな風に嘲笑うなんて……奴らの心は腐りきっている。矜持も慈悲もあったもんじゃない",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "レナート",
+          "PlotLineKey": "{PlayerName}、行くぞ！やつらの鼻をへし折ってやる！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "流れ者を倒す"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "{PlayerName}、やつらをボコボコにしてやれ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "誰が「カモ」だって？誰がちょろいってんだ！言えよ！笑えよ！なんで笑わないんだ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "男性の流れ者",
+          "PlotLineKey": "参った、お前らには敵わねぇ。降参する。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "使ってたデバイスを渡せ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "流れ者たち",
+          "PlotLineKey": "……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "流れ者たちは黙り込んだ。探し回ったが、レナートは何も見つけられなかった。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "レナート",
+          "PlotLineKey": "だんまりか……こんな狭い場所だ、探し出せないわけがない！{PlayerName}、俺たちなら……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "（レナートが目であなたに問いかけている。これ以上厳しい手段に出るつもりはないようだ）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "（「スキャン」を使えば見つけ出せるはず）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=俺に任せろ。;Female=私に任せて。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "デバイスを調べる"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "{PlayerName}……うう……この子の気持ちを考えると……会って話してみたいな（ズルッ）。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "でも、ジェカモのぱちんこがない……会ったとしても、何してやれねぇ……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 479,
+              "PlotLineKey": "（善意ある嘘をつく）",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 480,
+              "PlotLineKey": "（偽りのない希望をもたらす）",
+              "PlayVoice": false,
+              "JumpToId": 5
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=材料は十分ある。この子の説明通りにぱちんこを作ってやったらどうだ？;Female=材料は十分ある。この子の説明通りにぱちんこを作ってあげたらどう？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "善意ある嘘か……わかった、ジョスさんみたいにだな！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=ぱちんこを見つけるためにシェルコインを貯める必要はないと、伝えてやるんだ。それに……今はまだ無理でも、見つけ出せるように頑張ることはできる。;Female=ぱちんこを見つけるためにシェルコインを貯める必要はないって、伝えてあげて。それに……今はまだ無理でも、見つけ出せるように頑張ることはできる。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "レナート",
+          "PlotLineKey": "そういや前に、希望は偽りから生まれるもんじゃないって言ったよな……俺が学んできたことは、ヴォイドストームが残した悲しみを癒やせるんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "レナート",
+          "PlotLineKey": "わかった気がする……今すぐモージェロに会いに行こうぜ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "奥の方に隠してやがったな……口座の残高と支払い明細を見てみよう……よし、まだかなり残ってる。少し足せば十分だ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "これなら被害者全員に返せるぜ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "ん？何だこれ？手紙で依頼してくるやつもいるのか……昔ながらだな。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "モージェロと約束した場所へ向かう"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "レナートは無理やり流れ者たちに作り方を教えさせ、ぱちんこを作った。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "やあ、モージェロ。俺は……サルベージ屋のレナートだ。こいつは友人の{PlayerName}。実はな、ぱちんこを持ってきたんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "モージェロ",
+          "PlotLineKey": "ジェカモのぱちんこだ！ありがとう！今140シェルコイン貯まってるから、全部あげる！石とスパイラルコイルも、全部持って行って！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "えっと……いいんだ。これは無料のサルベージサービスだから、今後もお金は取らないよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "モージェロ",
+          "PlotLineKey": "本当？ジェカモの他のものは？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "……それも回収できる……頑張って見つけてやるから、もう少し時間をくれ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "モージェロ",
+          "PlotLineKey": "わかった！{Male=お兄ちゃんたち;Female=お兄ちゃんとお姉ちゃん}はすごいことをしてるんだよね！すごいことはどれも難しいから、すごく時間がかかる。僕、ちゃんと待てるよ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "レナート",
+          "PlotLineKey": "ああ……まだ俺にはちょっと難しいけど、約束した以上、最後までやるよ。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "モージェロと約束した場所へ向かう"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "やあ、モージェロ。俺は……サルベージ屋のレナートだ。こいつは友人の{PlayerName}。すまない……ジェカモのぱちんこはまだ見つかってないんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "モージェロ",
+          "PlotLineKey": "シェルコインが足りないから？今140コイン貯まってるから、全部あげる！石とスパイラルコイルも、全部持って行って！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "い、いや、これからサルベージは無料サービスになるんだ……ただ、ジェカモのぱちんこを探すには、もうちょっと時間がいる。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "モージェロ",
+          "PlotLineKey": "そっか……わかった。{Male=お兄ちゃんたち;Female=お兄ちゃんとお姉ちゃん}はすごいことをしてるんだよね。すごいことはどれも難しいから、すごく時間がかかる。そうでしょ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "確かに難題だけど、頑張ってもっと多くの答えを見つけてみせる。約束だ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "レナート",
+          "PlotLineKey": "やっと終わった……{PlayerName}、さっきの俺、どうだった？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 648,
+              "PlotLineKey": "{Male=まあまあだな。口を滑らせてなかった。;Female=まあまあかな。口を滑らせてなかったよ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 649,
+              "PlotLineKey": "{Male=いい感じだ。モージェロ、完全にあんたを信じ込んでた。;Female=いい感じ。モージェロは完全にあなたを信じ込んでた。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "はは、ありがとな。言葉だけじゃない。今日のこの一連のこと、お前がいたからなんとかなったんだ！学園に戻ったらいっぱいおごるぜ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "でも……うん……この先のことでちょっと考えてることがあるんだ。お前の意見も聞きたい。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 650,
+              "PlotLineKey": "{Male=指導教員に打ち明けるつもりか？;Female=指導教員に打ち明けるつもり？}",
+              "PlayVoice": false,
+              "JumpToId": 4
+            },
+            {
+              "TextId": 651,
+              "PlotLineKey": "{Male=さっきモージェロに言ってた「無料サルベージ」のことか。;Female=さっきモージェロに言ってた「無料サルベージ」のこと？}",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "はは、そういうことを言いたかったわけじゃないけど……確かに、先生には話さないとな。研究倫理を守れてなかった以上、対価はちゃんと払うべきだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "それに、実はあのサルベージ屋のアカウント……引き継いで運営していきたいんだ。もちろん、モージェロに言った通り、全部無料でさ！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 6,
+          "Speaker": "レナート",
+          "PlotLineKey": "やっぱり一発で見抜くんだな。その通りだ。このサルベージ屋のアカウント、引き継いで運営していきたいんだ。もちろん、これから提供するのは無料サービスのみだ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 7
+        },
+        {
+          "Id": 7,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 652,
+              "PlotLineKey": "{Male=あいつらの使ってたアカウントじゃなくてもいいんじゃないか？;Female=あいつらの使ってたアカウントじゃなくてもいいんじゃない？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 653,
+              "PlotLineKey": "{Male=引き継ぐのはちょっと厄介だぞ。;Female=引き継ぐのは少し厄介よ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "レナート",
+          "PlotLineKey": "わかってる！流れ者たちはきっと不正な手段でこの周波数レコーダーを手に入れたに違いない。高額の取引も偽造も問題だし……新しいアカウントを作る方が手っ取り早いのもわかってる……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "レナート",
+          "PlotLineKey": "でも、いきなりアカウントを消したら、ジョスさんが疑うだろ？嘘に気づいた時どう受け止めるか、想像もつかないんだ……でも俺がその前に、本物のイミナさんの形見を見つけられれば話は変わる……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "レナート",
+          "PlotLineKey": "「あの懐中時計」を見つけるには、誰かが動かなきゃならない。仮に見つからなくても、そのために全力を尽くせば後悔はしないだろ……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 654,
+              "PlotLineKey": "そこまで考えてるなら……",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 655,
+              "PlotLineKey": "とことんやればいい！",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "レナート",
+          "PlotLineKey": "ああ！成果が出たら知らせるよ！ありがとな！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "「スキャン」を使用して、隠されたデバイスを探す"
+    },
+    {
+      "Title": "「スキャン」を使用して、連絡人の痕跡を探る"
+    },
+    {
+      "Title": "（任意）レナートと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=それにしても、パパニを探しに行くなんて、何を考えてるんだ？;Female=それにしても、パパニちゃんを探しに行くなんて、何を考えてるの？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "レナート",
+          "PlotLineKey": "ああ……さっきの質問はやばかったよな……何も知らない被害者にはできるだけ悟られたくなかったのに……二言目ですぐバレちまう。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "レナート",
+          "PlotLineKey": "パミーさんがネックレスの異変に気づいた時の様子、見たか……俺、慌てちまってさ。あんたがいてくれて助かったぜ。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 104,
+              "PlotLineKey": "{Male=不正な金は返してもらうって言ってたが……;Female=不正なお金は返してもらうって言ってたけど……}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "レナート",
+          "PlotLineKey": "やるに決まってるだろ？俺のはいいとしても、16000シェルコインはパミーさんにとって大金のはずだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "レナート",
+          "PlotLineKey": "もし取り戻せなかったらよー、こっそり自腹で補填しようと思うんだが、パミーさんにバレるかな？バレたら絶対受け取ってくれないだろうな……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=そう悲観になることはないんじゃないか？早く突き止めれば、不正な金を取り戻せる可能性も高くなる。;Female=そう悲観になることはないんじゃない？早く突き止めれば、不正なお金を取り戻せる可能性も高くなる。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "ItemId": 60000035,
   "MonsterId": 390070053,
   "ParentMonsterId": 0,
-  "MonsterName": "นักล่าอิเล็กโทร",
+  "MonsterName": "Electro Predator",
   "ElementType": [
     3
   ],
@@ -34,10 +34,11 @@
   ],
   "StandAnim": "/Game/Aki/Character/Monster/Ordinary/MO1LeilieMd00301/CommonAnim/Stand2.Stand2",
   "TypeDescription": "เอคโค่",
-  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทิฟและเอฟเฟกต์เฉพาะได้",
-  "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_031_UI.png",
-  "IconMiddle": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_031_UI.png",
-  "IconSmall": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_031_UI.png",
+  "AttributesDescription": "หลังจากเปิดใช้งานแล้ว สามารถรับโบนัสค่าสถานะ สกิลแอ็กทีฟและเอฟเฟกต์เฉพาะได้",
+  "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_031_UI.webp",
+  "IconBig": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead732/T_IconMonsterHead732_035_UI.T_IconMonsterHead732_035_UI",
+  "IconMiddle": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_031_UI.webp",
+  "IconSmall": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_031_UI.webp",
   "Mesh": "/Game/Aki/Scene/Assets/Common/Interaction/Mesh/SM_Pro_Roc_04ES.SM_Pro_Roc_04ES",
   "QualityId": 5,
   "MaxCapcity": 999999999,
@@ -57,14 +58,14 @@
   "PhantomType": 1,
   "Handbook": {
     "Id": 390070053,
-    "Name": "นักล่าอิเล็กโทร",
+    "Name": "Electro Predator",
     "TypeDescrtption": "ทาเซ็ตดิสคอร์ด - สายพันธุ์ผิดปกติ",
-    "Intensity": "ระดับคอมมอน",
+    "Intensity": "ระดับทั่วไป",
     "Place": "หวงหลง",
     "Title1": "ค่าสถานะหลัก",
-    "Descrtption1": "[ATK] [HP] [DEF] [ดาเมจคริติคัล] [ฟื้นฟูพลังงาน] [โบนัสดาเมจอิเล็กโทร]",
+    "Descrtption1": "[ATK] [HP] [DEF] [Crit. DMG] [ฟื้นฟูพลังงาน] [โบนัสความเสียหายอิเล็กโทร]",
     "Title2": "เอฟเฟกต์สกิล",
-    "Descrtption2": "เรียกนักล่าอิเล็กโทรออกมายิงห่าฝนธนู แต่ละดอกจะทำดาเมจอิเล็กโทร",
+    "Descrtption2": "เรียก Electro Predator ออกมายิงห่าฝนธนู แต่ละดอกจะสร้างความเสียหายอิเล็กโทร",
     "Scale": [
       1,
       1,
@@ -138,15 +139,77 @@
         ]
       }
     ],
-    "BattleViewIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_Z1_UI.png",
+    "BattleViewIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_Z1_UI.webp",
     "SpecialBattleViewIcon": "/Game/Aki/UI/UIResources/Common/Image/MstSkill/T_MstSkil_Z_Z1_UI.T_MstSkil_Z_Z1_UI",
-    "SpecialViewIcon": ""
+    "SpecialViewIcon": "",
+    "DamageList": [
+      {
+        "EntryNumber": 1,
+        "Id": 20001501,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "10.8%",
+          "12.42%",
+          "14.04%",
+          "15.66%",
+          "17.28%"
+        ],
+        "Energy": [
+          0.27
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.108
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      },
+      {
+        "EntryNumber": 2,
+        "Id": 20001502,
+        "Type": "สกิลเอคโค่",
+        "DmgType": "Damage",
+        "PropertyName": "ATK",
+        "RateLv": [
+          "28.8%",
+          "33.12%",
+          "37.44%",
+          "41.76%",
+          "46.08%"
+        ],
+        "Energy": [
+          0.72
+        ],
+        "ElementPower": [
+          0
+        ],
+        "HardnessLv": [
+          1
+        ],
+        "ToughLv": [
+          0.288
+        ],
+        "WeaknessLvl": [
+          0
+        ],
+        "SubType": ""
+      }
+    ]
   },
-  "ElementIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png",
+  "ElementIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp",
   "Element": {
     "Id": 3,
     "Name": "อิเล็กโทร",
-    "Icon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.png"
+    "Icon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconElementRound/T_IconElementThunder1_UI.webp"
   },
   "FetterGroupDetails": [
     {
@@ -166,8 +229,10 @@
         "FetterGroupName": "รอยแยกหลอมเหลว",
         "AccessId": 202016,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 2,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFire.T_IconElementAttriFire",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Fire.T_IconElementAttri128_Fire"
       },
       "Fetter": {
         "Id": 2,
@@ -204,8 +269,10 @@
         "FetterGroupName": "อสนีสุญญากาศ",
         "AccessId": 202013,
         "FetterGroupDesc": "PrefabTextItem_Empty_Text",
+        "SortId": 3,
         "FetterElementColor": "FFFFFF00",
-        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder"
+        "FetterElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriThunder.T_IconElementAttriThunder",
+        "AimModelElementPath": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri128/T_IconElementAttri128_Thunder.T_IconElementAttri128_Thunder"
       },
       "Fetter": {
         "Id": 3,
@@ -238,6 +305,10 @@
       "DefineDescriptions": [
         "โซนาตาที่สงบใจและมั่นคง เป็นของผู้มีเมตตาที่ยึดมั่นในตนเองและหลักแห่งความถูกต้อง ระฆังและฆ้องมิใช่เพียงเครื่องดนตรี แต่ยังเป็นสัญลักษณ์แห่งพิธีและระเบียบ ผู้ที่ปฏิบัติตามมารยาทและกฎแห่งธรรม ย่อมหลีกพ้นจากภัยพิบัติทั้งปวง",
         "???"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     },
     "อสนีสุญญากาศ": {
@@ -248,6 +319,10 @@
       "DefineDescriptions": [
         "โซนาตาจากยุคสมัยที่เลือนหายไป เป็นของราชันที่ยังไม่ทันได้สวมมงกุฎ เสียงบางเสียงดูราวกับถูกลืมเลือนไปแล้ว แต่หากต้องการปลุกให้ตื่นอีกครั้ง บางทีก็เพียงแค่ท่วงทำนองที่คุ้นเคย",
         "โซนาตาที่ป่าเถื่อนและดุดัน เป็นของชีวิตที่คงอยู่และสืบต่อไม่รู้จบ ผู้ที่หลงคิดว่าตนสูงส่งมักไร้ความอดทนต่อเสียงจากผืนป่า จนกว่าจะรู้ตัวว่าเสียงนั้นอยู่ใกล้เพียงปลายหู"
+      ],
+      "EffectKeys": [
+        2,
+        5
       ]
     }
   }

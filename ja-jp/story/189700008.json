@@ -169,26 +169,122 @@
       ]
     },
     {
+      "Title": "全員を見つけ出し、子供たちの「宝物」を手に入れる"
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
+          "Speaker": "ピピ",
+          "PlotLineKey": "イエぇぇ～！ヒイロの無敗伝説、ついに終わったぁ！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
           "Speaker": "ヒイロ",
-          "PlotLineKey": "準備できた？じゃあ5分数え始めちゃうね！",
+          "PlotLineKey": "ちょ、なんでそんなに喜んでんだよ！？僕たち仲間だろ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "ユード",
+          "PlotLineKey": "でもゲームはもう終わったし、今は同じチームじゃないでしょ？イエーイ！ヒイロの負け～！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "……まあいいや。{Male=お兄ちゃん;Female=お姉ちゃん}が勝ったし、約束通り渡さないとな。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "これが、僕たちの宝物。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "ヒイロはポケットの中をガサガサと探り、ようやく機械のパーツらしきものを取り出してあなたに渡した。",
           "PlayVoice": false,
           "Options": [
             {
-              "TextId": 24,
-              "PlotLineKey": "ゲーム開始。",
+              "TextId": 60,
+              "PlotLineKey": "これが宝物？",
               "PlayVoice": false,
-              "JumpToId": null
+              "JumpToId": 7
             },
             {
-              "TextId": 25,
-              "PlotLineKey": "まだ準備できてない。",
+              "TextId": 61,
+              "PlotLineKey": "ロイ人の慣習とか？",
+              "PlayVoice": false,
+              "JumpToId": 9
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "うん。これは、この3人しか知らない宝物。今は一人、仲間が増えたけどね。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "このパーツはエクソストライダーのものとは違うみたいなんだ。変な数字も彫ってあるし、なんか特別そうだから大事にしてたんだよ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 9,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "慣習とかと関係ないよ。前に外で冒険してた時に見つけたんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "このパーツはエクソストライダーのものとは違うみたいなんだ。変な数字も彫ってあるし、なんか特別そうだから大事にしてたんだよ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 11
+        },
+        {
+          "Id": 11,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "あれ？ちょっとがっかりしてない？",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 62,
+              "PlotLineKey": "（やっぱり、宝物には期待しすぎないほうが…）",
               "PlayVoice": false,
               "JumpToId": null
             }
           ]
+        },
+        {
+          "Id": 12,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "そんな顔しないでよ。このパーツが、本当の宝物を見つける手がかりかもしれないし。ほら、変な数字も書いてあるでしょ？",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "そろそろ帰らなくちゃ！次のかくれんぼ用に、新しい隠れ場所も考えないと。また遊びたくなったら、いつでも呼んでね！{Male=お兄ちゃん;Female=お姉ちゃん}、バイバイ！",
+          "PlayVoice": false,
+          "Options": []
         }
       ]
     },
@@ -229,6 +325,39 @@
           ]
         }
       ]
+    },
+    {
+      "Title": "ヒイロと話し、かくれんぼの準備をする"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ヒイロ",
+          "PlotLineKey": "準備できた？じゃあ5分数え始めちゃうね！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 24,
+              "PlotLineKey": "ゲーム開始。",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 25,
+              "PlotLineKey": "まだ準備できてない。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Title": "制限時間内に全員を見つける"
+    },
+    {
+      "Title": "ヒイロと話し、かくれんぼの準備をする"
     },
     {
       "Dialogues": [

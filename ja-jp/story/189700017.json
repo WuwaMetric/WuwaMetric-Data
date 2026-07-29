@@ -63,6 +63,9 @@
       ]
     },
     {
+      "Title": "草むらを調べる"
+    },
+    {
       "Dialogues": [
         {
           "Id": 1,
@@ -72,6 +75,9 @@
           "Options": []
         }
       ]
+    },
+    {
+      "Title": "見つけたモノを拾う"
     },
     {
       "Dialogues": [
@@ -170,6 +176,122 @@
           "Id": 13,
           "Speaker": "Speaker_83",
           "PlotLineKey": "その沈黙は、悲鳴よりも恐ろしかった。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "静寂の中、突然、真夜の声が響いた。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "{PlayerName}。キャサリンって子……事件に巻き込まれたわね。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 108,
+              "PlotLineKey": "{Male=どうして知っている？;Female=どうして知っているの？}",
+              "PlayVoice": false,
+              "JumpToId": 3
+            },
+            {
+              "TextId": 109,
+              "PlotLineKey": "{Male=あなたは……彼女の失踪に関係しているのか？;Female=あなたは……彼女の失踪に関係しているの？}",
+              "PlayVoice": false,
+              "JumpToId": 4
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "失礼ね。私たち超常現象同好会の情報網をなめないで。怪異に関する情報なら、誰よりも早くリーチしてるのよ。",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 4,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "……真実を追求する姿勢はいいけど、なんで私を疑うのよ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "素晴らしい推理かもしれないけど、次からはなしよ！",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 6
+        },
+        {
+          "Id": 6,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "怪異のプロ集団として、独自の情報網を使って、真っ先に調査するのが私たちの務め。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "だから知ってるの、彼女のこと……そして「裏学園」には、もっと暗い秘密があるってこともね。",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 110,
+              "PlotLineKey": "{Male=あっさり言っちゃうんだな。;Female=あっさり言っちゃうのね。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 111,
+              "PlotLineKey": "{Male=その名前……口にして大丈夫なのか？;Female=その名前……口にして大丈夫なの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 8,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "裏学園は実在する。でも、あれに関する噂は一つだけじゃない。君がどんな噂を聞いたかは知らないけど、これだけは確かよ。私たちの探索は、まだ学園の許容範囲内にある。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "科学も怪異も、未知を示す言葉に過ぎないわ。存在している以上、口にしてはいけない道理なんてない。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "同好会に臆病者はいらない。私は、裏学園、そしてすべての超常現象を「未知への扉」だと思いたいの。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "聞こえる？扉の向こうの風の音が――",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "真夜（通信中）",
+          "PlotLineKey": "同好会はいつでも歓迎するわ、{PlayerName}。……君はもう、「殻」の中にいるんだから。",
           "PlayVoice": false,
           "Options": []
         }

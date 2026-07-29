@@ -1,0 +1,302 @@
+{
+  "Id": 165800003,
+  "Name": "Rapport d'essai du complément énergétique",
+  "Description": "Alors que les étudiants profitent de la fête, le corps professoral est épuisé à force d'essayer de maintenir les rouages en marche. Même avec treize projets différents qui sollicitent toute son attention, Mornye trouve encore le temps de t'envoyer un message pour prendre de tes nouvelles.<br>Pour lui rendre la pareille et aider l'infatigable Mornye à enfin reprendre son souffle, apporte-lui le plat spécifique qu'elle a demandé.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800003,
+  "ShowQuestList": [],
+  "QuestDesc": "Une nouvelle saveur de complément énergétique… Les premiers retours de l'équipe de test restent conformes aux attentes.",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 166
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Trouver le bureau de Mornye à l'Aile d'agro"
+    },
+    {
+      "Title": "Prendre le « Supplément énergétique Super Cube »"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Supplément énergétique Super Cube : échantillons expérimentaux.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Ça doit être le nouvel arôme dont parlait Mornye.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 43,
+              "PlotLineKey": "Prendre.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 3,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Pourquoi y a-t-il un poisson tranché sur l'illustration ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Peu importe. J'en prendrai deux lots, comme elle me l'a demandé.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Parler à Mornye"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Tiens, voici ton supplément énergétique Super Cube.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Merci.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Elle termine le premier lot rapidement et hésite à enchaîner avec le deuxième.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Tu as faim ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 73,
+              "PlotLineKey": "Oui.",
+              "PlayVoice": false,
+              "JumpToId": 5
+            },
+            {
+              "TextId": 74,
+              "PlotLineKey": "Pas pour le moment.",
+              "PlayVoice": false,
+              "JumpToId": 6
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Super. Tu veux goûter ?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 6,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Je vois…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Ce n'est pas grave de manger un peu entre les repas.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Mornye",
+          "PlotLineKey": "L'aile d'agronomie a développé ce nouveau produit. Comme j'en mange régulièrement, j'ai consulté ses ingrédients nutritifs.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Son arôme est plus complexe, son efficacité métabolique est accrue et il contient des ingrédients qui renforcent les capacités cognitives. Idéal pour contrer la fatigue au travail.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Mornye",
+          "PlotLineKey": "L'arôme, c'est « Squelettacanthe au miel du crépuscule ». Tu veux que je te l'ouvre ?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 75,
+              "PlotLineKey": "NON MERCI !",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 76,
+              "PlotLineKey": "Avec plaisir.",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Oh, tu… n'aimes pas ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Ce n'est pas grave. S'il y a d'autres arômes que tu veux goûter plus tard, dis-le-moi. Je ferai mon possible pour les créer.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Vous buvez le supplément. Le liquide ambré, légèrement irisé, vous glisse dans la gorge.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Le goût est fumé, sucré avant de laisser place à un arôme brut de poisson qui emplit votre bouche. Instinctivement, vous essayez de mâcher, mais le liquide froid a déjà laissé sur votre palais un goût de Squelettacanthe.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "C'est étonnamment bon.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Mornye",
+          "PlotLineKey": "C'est comment ?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Au début, c'est sucré comme du miel du crépuscule. Ensuite, c'est fumé et ça a un goût de poisson pour finir sur l'immanquable arôme du Squelettacanthe. C'est unique, c'est sûr !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Quel soulagement !",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Pardon si je me suis emportée. Mais si ça te plaît, je peux te mettre une boîte de côté quand la recette sera au point.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 20
+        },
+        {
+          "Id": 20,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Merci pour ton avis. Maintenant que j'ai refait le plein d'énergie, mon esprit est plus affûté.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Et je suis plus détendue. Je devrais être plus productive dans mon travail, à présent.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 77,
+              "PlotLineKey": "C'est génial !",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Je retourne travailler alors.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Je devrais avancer sur la conception du plan pour Sylphe…",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 78,
+              "PlotLineKey": "Sylphe ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 79,
+              "PlotLineKey": "C'est le nom d'un projet, comme Hélios ?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Mornye",
+          "PlotLineKey": "Oh, je t'en dirai plus quand j'en serai arrivée à un stade plus présentable.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 25,
+          "Speaker": "Mornye",
+          "PlotLineKey": "À la prochaine.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Consulter le message de Mornye"
+    }
+  ]
+}

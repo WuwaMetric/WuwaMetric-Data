@@ -1,52 +1,553 @@
 {
   "Id": 100032,
-  "Name": "Stay tuned",
-  "Description": "Stay tuned",
-  "MaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "FemaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "AreaIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.png",
-  "QuestId": "",
+  "Name": "未知の予感",
+  "Description": "第三章序幕",
+  "MaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "FemaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "AreaIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.webp",
   "ShowQuestList": [
     915700000
   ],
-  "QuestDesc": "",
-  "Unlock": [],
+  "QuestDesc": "ラハイロイへ続くトンネルはすでに開かれ、その氷原の下に灯るトーチが、あなたの「帰り」を静かに待っている。",
+  "Unlock": [
+    {
+      "Id": 100033,
+      "Name": "氷原の下に灯るトーチ",
+      "Type": 1
+    }
+  ],
   "Chapters": [
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_26"
+      "Title": "穂波市から離れ、ショアキーパーの返事を待つ"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_4"
+      "Title": "ブラックショアの裂け目から穂波市に向かう"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_5"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "{PlayerName}……元気にしていた？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "ラハイロイに続く空間トンネルは安定しつつある。出発の準備は整った。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "準備ができたら、車掌カフェに来て。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "……いつでも大丈夫だから。",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_13"
+      "Title": "ブラックショアの裂け目から穂波市に向かう"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_14"
+      "Title": "ショアキーパーと会話する"
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_16"
+      "Title": "ショアキーパーと会話する"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_6"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "{PlayerName}、待っていた。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2415,
+              "PlotLineKey": "{Male=もうラハイロイに行けるんだよな？;Female=もうラハイロイに行けるんだよね？}",
+              "PlayVoice": false,
+              "JumpToId": 2
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "ええ。ナミポンのおかげで、<te href=700030>ラハイロイ</te>と穂波の相対座標を特定できた。現状、一方通行にはなるけどトンネルは安定している。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "あなたが望むのなら、いつでも出発できる。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=どうした？;Female=どうしたの？}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "これ？千咲が作り方を教えてくれたの。レシピよりも牛乳と砂糖の割合を増やしたら、もっと美味しくなることに気づいて……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "作ったばかりだから……試してみる？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2416,
+              "PlotLineKey": "{Male=……ああ。;Female=……ええ。}",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 2417,
+              "PlotLineKey": "いや……何か悩んでるんじゃないかと思って。",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "はい……どうぞ。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "（芳醇な香りが口の中に広がる……しかし、ほとんどコーヒーの味はしない）",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=それで、心配事でもあるのか？;Female=それで、心配事でもあるの？}",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "……ええ。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "私の見る限り、あなたの周波数には今も<ano=びさい>微細</ano>な揺らぎがある。そこまで大きな問題ではないけど心配。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "ラハイロイについて、覚えておいてほしい……今回の「<te href=700029>ヴォイドストーム</te>」の継続時間は、過去の周期よりも長くなっている。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "これは異常事態……でも、裂け目を通して向こうの状況を探知できそうにない。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2418,
+              "PlotLineKey": "{Male=不測の事態が起きているかもしれないのか？;Female=不測の事態が起きているかもしれないの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "他の地域とは異なって、ラハイロイには文明を導く<ano=さいしゅ>歳主</ano>が存在しない。国際科学研究組織「<te href=851071>スペーストレック・コレクティブ</te>」が到着するまで、無人の氷原だと思われていた場所……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "あの氷原の下では、<ano=めいしき>鳴式</ano>が常に「ヴォイドストーム」という海蝕現象を生み出している。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "一度でもヴォイドストームに触れると、人の周波数は減衰していき、やがて消滅してしまう……私の推測に過ぎないけど、あなたの身に起きている周波数の流出は、ヴォイドストームの周期異常と関係があるかもしれない。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "……「スペーストレック・コレクティブ」の周波数安定化に関する研究は世界トップレベル。そこへ行けば、精密な検査と処置を受けられるはず。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=問題の源も、解決策も……ラハイロイにあるのか。;Female=問題の源も、解決策も……ラハイロイにあるんだね。}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "そう。そして今、ラハイロイに通ずる道は開かれた。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2419,
+              "PlotLineKey": "これは……",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "<te href=700031>スタートーチ学園</te>に入学するための書類。通常、厳格な審査を通過しなければラハイロイには入れない。そこでブラックショアは、あなたを「学生」として送り込むことにした。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "この入学許可書は、かつてのあなたが遺した物。これは今なお、ラハイロイの扉を開ける鍵として有効。だから、大切に保管して。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2420,
+              "PlotLineKey": "色々と準備してくれて、ありがとう。",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=どうやら今回の旅は、キャンパスライフの復帰になりそうだな。;Female=どうやら今回の旅は、キャンパスライフの復帰になりそうね。}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "ラハイロイに着いたら、しばらく通信できなくなるはず。でも、私はあなたを見守っている。いつか新しい物語を持ち帰って話してくれる日を、ずっと待っているから。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2421,
+              "PlotLineKey": "{Male=大丈夫だ、きっとうまくいくさ。;Female=大丈夫、きっとうまくいくよ。}",
+              "PlayVoice": false,
+              "JumpToId": 24
+            },
+            {
+              "TextId": 2422,
+              "PlotLineKey": "{Male=もしかしたら、瞬間移動で戻ってくるかもな。;Female=もしかしたら、瞬間移動で戻ってくるかもしれないよ。}",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "ええ……どうか、気をつけて。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "え……？帰ってきてくれるなら嬉しい。",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "千咲（ちさ）",
+          "PlotLineKey": "すみません、遅くなりました……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "……そろそろ出発しましょう。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 36,
+          "Speaker": "Narrator",
+          "PlotLineKey": "ショアキーパーは、ラハイロイにおける状況をあなたに説明した。そこには文明を導く「歳主」は存在せず、あなたの周波数の流出は、鳴式によって引き起こされた海蝕現象「ヴォイドストーム」と関係しているかもしれないと。また、「スペーストレック・コレクティブ」は、周波数安定化の研究において世界最前線にあり、あなたの症状もそこで改善できる可能性が高いという。そして最後に、彼女は一通の「入学許可書」をあなたに手渡す——今回、あなたは学生としてスタートーチ学園へ向かうことになった。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_9"
+      "Title": "ショアキーパーと空間トンネルに向かう"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_27"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "ナミポン",
+          "PlotLineKey": "いやぁ……とうとうこの日が来たねぇ。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "ナミポン",
+          "PlotLineKey": "座標の調整は終わってるよ。ぜ～ったい、安全に着地させるからね。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "トンネルの準備も完了したけれど、この幅だと一度に一人しか通れない。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "千咲（ちさ）",
+          "PlotLineKey": "では……私が先に。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "千咲（ちさ）",
+          "PlotLineKey": "ナミポン、それにショアキーパーさん……お世話になりました。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "ナミポン",
+          "PlotLineKey": "もう、堅苦しいねぇ。時間ができたら、いつでも会いに来ていいんだよ。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "千咲（ちさ）",
+          "PlotLineKey": "……はい、約束します。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "千咲（ちさ）",
+          "PlotLineKey": "……{PlayerName}さん、学園で会いましょう。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2462,
+              "PlotLineKey": "{Male=ああ。;Female=ええ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "トンネルの状態に問題はない……無事に到着するはず。",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2463,
+              "PlotLineKey": "{Male=俺も準備はできた。;Female=私も準備はできた。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "分かった、それじゃあ……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "ショアキーパー",
+          "PlotLineKey": "いってらっしゃい、{PlayerName}。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=ああ、行ってくる。;Female=ええ、行ってくる。}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 15,
+          "Speaker": "Narrator",
+          "PlotLineKey": "空間トンネルは一人ずつしか通れないため、千咲はナミポンとショアキーパーに礼を言った後、先に出発した。あなたはショアキーパーと別れの言葉を交わし、彼女に見送られながら千咲の後に続いた。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_10"
+      "Title": "ラハイロイに向かう"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_11"
+      "Title": "ヴォイドワームの追撃を振り払う"
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_16"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "？？？",
+          "PlotLineKey": "どうにかして足止めしないと……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=あそこはどうだ？;Female=あそこはどう？}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "？？？",
+          "PlotLineKey": "おっ！いーじゃん、ナイス！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "？？？",
+          "PlotLineKey": "……チャンス、ここっ！！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "？？？",
+          "PlotLineKey": "ふふっ、楽勝じゃん！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "あの建物は……",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "？？？",
+          "PlotLineKey": "ん？あれがあたしたちの目的地、スタートーチ学園だよ。どう、すごいでしょ？",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=確かに……想像を超えてたな。;Female=確かに……想像を超えてたよ。}",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "リンネー",
+          "PlotLineKey": "そうだ、自己紹介できてなかったっけ。あたしはリンネー！",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "リンネー",
+          "PlotLineKey": "さっき、入学許可書が見えたし……新入生だよね？名前、教えてくれる？",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2511,
+              "PlotLineKey": "{PlayerName}{Male=だ。;Female=。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "リンネー",
+          "PlotLineKey": "{PlayerName}{Male=君;Female=ちゃん}ね。うん、覚えたよ。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "リンネー",
+          "PlotLineKey": "まだ安全とは言い切れないし、移動しながら話そっか。",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 14,
+          "Speaker": "Narrator",
+          "PlotLineKey": "ヴォイドワームに追われる中、あなたは先程現れた金髪の少女と協力して、砕けた落石でヴォイドワームの動きを止め、振り切ることに成功した。<br>バイクが洞窟を抜けると視界が一気に開け、広大なラハイロイが目の前に広がる。微笑む少女は「リンネー」と名乗り、あなたも自分の名を告げ、二人は共にスタートーチ学園へと向かった。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ラハイロイに向かう"
     }
   ]
 }

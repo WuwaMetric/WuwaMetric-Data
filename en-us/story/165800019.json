@@ -1,0 +1,349 @@
+{
+  "Id": 165800019,
+  "Name": "Waffle Therapy",
+  "Description": "To match the warmth and wonder of the New Solar Celebration, Luuk Herssen has baked a fresh batch of waffles. A message arrives at your Terminal riding a beam of sunlight—an invitation as soft as a waffle and as rich as a latte.<br>It's such a sunny day. While you have a moment, head to the infirmary to try Luuk Herssen's latest creation.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 165800019,
+  "ShowQuestList": [],
+  "QuestDesc": "Remember to take breaks when you can. A little afternoon tea goes a long way.",
+  "Conditions": [
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 209
+      }
+    },
+    {
+      "Type": "PreChildQuest",
+      "PreChildQuest": {
+        "QuestId": 168800009,
+        "ChildQuestId": 304
+      }
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Read Luuk's WavesLine message"
+    },
+    {
+      "Title": "Find Luuk Herssen at the infirmary"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "You're here, {PlayerName}.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Was the campus filled with people on your way here? I heard the Student Council set up a huge balloon arch, then the whole string got blown away by the wind, and the kids chased it halfway across campus. Oh, to be young…",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "The infirmary's been busy these past few days as well. I've been seeing a steady stream of patients with collapses, cuts, and bruises. I'd probably skip lunch if I didn't make some snacks this morning.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Here, freshly made waffles.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "I tweaked the recipe to make it a bit more refreshing—a little less sugar and a touch more lemon zest and butter. Care to taste one?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "Luuk Herssen places the waffles and a cup of latte in front of you. You can see the golden grid lines of the waffles slightly gleaming. Powdered sugar slowly melts in the heat along the crispy edges, releasing a faint caramel aroma.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 730,
+              "PlotLineKey": "Tastes great!",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 731,
+              "PlotLineKey": "Feels like... there's room for improvement.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Is that so? I'm glad to hear that. It seems my little experiment worked out.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "I was quite confident about the lemon juice. After all, that golden shade is the one I know too well. You can tell the balance of sweet and sour at a glance.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Hmm, maybe I can try this approach with other desserts and dishes. Would you be my official taste tester?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 10,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "...Oh, really?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "It seems the low-sugar route isn't really for me. I'll just consider this a fun experiment.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Next time, I'll try a different approach. If you don't mind being my taste tester again, I'm sure you'll notice a real improvement.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 732,
+              "PlotLineKey": "But…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 733,
+              "PlotLineKey": "Don't you still have work to finish?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Of course. The Academy has been turned upside down with all the celebration preparations. I had a line of students waiting with bumps and bruises that reached the staircase...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "And then there are those who are perfectly fine. They just pop in for a chat, a snack, or a bit of pep talk. So here I am, bandaging patients on one side and gently coaxing the others back to class.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Even N.A.N.A. has been so busy that her reactions have gotten a little slow. I have to step in and recalibrate her system occasionally. Come to think of it, if I hadn't become a doctor, I might have made a pretty good engineer.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "But being busy like this for a change does make things interesting.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "I've been busy before; the kind of busy where you'd need a formal appointment to even see me. Back when work and chasing the Fractisdus took over every waking hour... That's no longer the case anymore, you know.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "...After all, I am in your debt. If you hadn't introduced me to Lahai-Roi, I may still be standing outside a sterile operating room, yawning at cold reports.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "What's that look for? Wondering if I've been completely won over by life at the Academy?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 734,
+              "PlotLineKey": "You seem to fit in just perfectly.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Definitely. Oh, I have to tell you about the student who came by yesterday. He swore he was possessed by a floating spirit, and he could hear someone singing all night long, sometimes distant and sometimes near. He just couldn't escape the sound...",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 735,
+              "PlotLineKey": "...Are there really ghosts in the Academy?",
+              "PlayVoice": false,
+              "JumpToId": 23
+            },
+            {
+              "TextId": 736,
+              "PlotLineKey": "That can't be real.",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 23,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Who knows? The kid claimed he also heard the song near the broadcast tower outside the dorms. He was too scared to make a sound all night and even came to me seeking an exorcism the next day. Sadly, pills are the only thing I have, not talismans...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 24,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Well, as it turned out, he simply left his bedtime music on, and it had woven its way into his dreams.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Ah, there it goes again. Can't manage to spook you even for a little. Turned out he simply left his bedtime music on, and it had woven its way into his dreams.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "All right, that's enough ghost stories for today. Anything else you'd like to eat? Steak? Grilled cod? Or a dish from Huanglong perhaps?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "You know, I'd really love to learn more about Huanglong's cooking. Since you spent so much time there, you must be quite familiar with the local cuisine.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 737,
+              "PlotLineKey": "A little bit.",
+              "PlayVoice": false,
+              "JumpToId": 28
+            },
+            {
+              "TextId": 738,
+              "PlotLineKey": "You're turning the infirmary into a restaurant!",
+              "PlayVoice": false,
+              "JumpToId": 29
+            }
+          ]
+        },
+        {
+          "Id": 28,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "That's perfect. Care to give me some advice? I'm trying to branch out with my cooking. After all, I'd much rather have people visit for a good meal than for a bandage.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 30
+        },
+        {
+          "Id": 29,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "That might not be too bad, actually. I'd rather have everyone come here just for a good meal.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 30
+        },
+        {
+          "Id": 30,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Anyway, I'll keep improving these waffles. Maybe make them a little sweeter and crispier, then add a drizzle of maple syrup and some freshly diced fruit on top. I have a feeling this would make it better. Next time you can...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 31,
+          "Speaker": "Student Volunteer",
+          "PlotLineKey": "Dr. Herssen! Someone just fainted at the celebration!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 32,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Seems like we'll have to cut our tea time short today. I'm so sorry about that, especially since I was the one who invited you.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 739,
+              "PlotLineKey": "You should take care of the students first.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 740,
+              "PlotLineKey": "There's always next time.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 33,
+          "Speaker": "Luuk Herssen",
+          "PlotLineKey": "Mm-hmm. Then until next time. Once I'm done, I'll treat you to a proper dinner.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

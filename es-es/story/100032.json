@@ -1,52 +1,553 @@
 {
   "Id": 100032,
-  "Name": "Stay tuned",
-  "Description": "Stay tuned",
-  "MaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "FemaleTexture": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.png",
-  "AreaIcon": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.png",
-  "QuestId": "",
+  "Name": "Cuando resuena lo desconocido",
+  "Description": "Capítulo III Prólogo",
+  "MaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "FemaleTexture": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/ArchiveView/T_ArchiveView_28.webp",
+  "AreaIcon": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/UiArchive/Atlas/SP_ArchiveAreaLahailuo.webp",
   "ShowQuestList": [
     915700000
   ],
-  "QuestDesc": "",
-  "Unlock": [],
+  "QuestDesc": "¡El túnel hacia Lahai-Roi ya está abierto! La antorcha encendida bajo el Páramo Helado te espera para tu regreso.",
+  "Unlock": [
+    {
+      "Id": 100033,
+      "Name": "Fuego estelar bajo el páramo",
+      "Type": 1
+    }
+  ],
   "Chapters": [
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_26"
+      "Title": "Sal de ciudad de Honami y espera la respuesta de Guardacostas."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_4"
+      "Title": "Dirígete a la fisura en Costa Negra y entra en la ciudad de Honami."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_5"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "{PlayerName}... ¿Cómo te encuentras?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "El túnel espacial hacia Lahai-Roi ya es estable. Puedes partir cuando quieras.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Una vez tengas todo preparado, podrás encontrarme en el Café Shashou.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Yo te esperaré aquí.",
+          "PlayVoice": true,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_13"
+      "Title": "Dirígete a la fisura en Costa Negra y entra en la ciudad de Honami."
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_14"
+      "Title": "Habla con Guardacostas."
     },
     {
-      "Title": "LevelPlay_915000004_ChildQuestTip_915_16"
+      "Title": "Habla con Guardacostas."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_6"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "{PlayerName}, has venido.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2415,
+              "PlotLineKey": "¿Se puede ir ya a Lahai-Roi?",
+              "PlayVoice": false,
+              "JumpToId": 2
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Sí. Gracias a los esfuerzos de Namipón, Costa Negra ha confirmado las coordenadas de <te href=700030>Lahai-Roi</te> con respecto a Honami y ha estabilizado un túnel unidireccional.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Puedes partir cuando quieras.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 4
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "¿Qué te traes entre manos?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Esto... Chisa me enseñó a prepararlo, pero a mí me gusta con más leche y azúcar...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Acabo de prepararlo. ¿Querrías... probarlo?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2416,
+              "PlotLineKey": "¿Por qué no?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            },
+            {
+              "TextId": 2417,
+              "PlotLineKey": "Me refería a que pareces preocupada.",
+              "PlayVoice": false,
+              "JumpToId": 10
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Ah... muy bien.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_83",
+          "PlotLineKey": "(El aroma es muy intenso... pero no sabe nada a café).",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "¿Hay algo que te preocupe?",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 10,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "... Sí.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Tu frecuencia todavía fluctúa. Apenas es detectable, pero... me tiene intranquila.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 12
+        },
+        {
+          "Id": 12,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Sobre Lahai-Roi... está pasando una <te href=700029>Tormenta de Vacío</te> que ya dura más de lo normal.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Es poco habitual. Por ahora, Costa Negra no puede captar mucho de lo que hay más allá de la fisura.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2418,
+              "PlotLineKey": "¿Crees que ha pasado algo allí?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "A diferencia de otras regiones de Solaris, Lahai-Roi no tiene un Centinela que guíe su civilización. Se considera poco más que una tierra helada y yerma, pues permaneció oculta hasta que la descubrió la <te href=851071>Unión Intergaláctica</te>, una organización de investigación internacional.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Sin embargo, el Trenodiano siempre ha acechado entre las sombras de ese Páramo Helado, causando fenómenos de Erosionda como las Tormentas de Vacío.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "La exposición a una Tormenta de Vacío drena las frecuencias humanas hasta hacerlas desaparecer. Sospecho que tu propia pérdida de frecuencia está relacionada con esta anomalía.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "La Unión Intergaláctica está en primera línea de investigación sobre la estabilización de frecuencias. Una vez allí, te someterás a un examen completo y recibirás tratamiento.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Así que tanto el origen como la solución del problema... se encuentran allí.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 19,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Sí. El camino a Lahai-Roi está abierto. Es hora de volver.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2419,
+              "PlotLineKey": "Eso es...",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Documentación para inscribirte en la <te href=700031>Academia Fuegostelar</te>. El acceso a Lahai-Roi requiere de una autorización estricta, así que Costa Negra lo organizó todo para que entrases como «{Male=alumno;Female=alumna}».",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 21,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Esta carta de aceptación pertenece a tu yo del pasado. Todavía es válida y te concederá acceso. Por favor, no la pierdas.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2420,
+              "PlotLineKey": "Gracias por prepararlo todo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Así que el tema de este viaje es «vuelta al cole», ¿eh?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Cuando entres en Lahai-Roi, perderé el contacto contigo, pero estaré aquí como siempre, esperando que vuelvas con nuevas historias para mí.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2421,
+              "PlotLineKey": "No te preocupes. Todo saldrá bien.",
+              "PlayVoice": false,
+              "JumpToId": 24
+            },
+            {
+              "TextId": 2422,
+              "PlotLineKey": "Quizás pueda teletransportarme de vuelta.",
+              "PlayVoice": false,
+              "JumpToId": 25
+            }
+          ]
+        },
+        {
+          "Id": 24,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Sí... cuídate.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 25,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "¿Sí? Ojalá puedas.",
+          "PlayVoice": true,
+          "Options": [],
+          "JumpToId": 26
+        },
+        {
+          "Id": 26,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Perdón. Llego tarde...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 27,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Es hora de partir.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 36,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Guardacostas te informa sobre Lahai-Roi. Es una región sin Centinela que guíe su civilización. Además, tu pérdida de frecuencia podría tener relación con un fenómeno de Erosionda inducido por trenodianos, conocido como «tormenta de vacío». Te explica que la Unión Intergaláctica es líder mundial en investigación de estabilización de frecuencias, y quizás puedas encontrar una solución a tu problema allí. Antes de partir, te entrega una carta de aceptación: esta vez, ingresarás a la Academia Fuegostelar como {Male=alumno;Female=alumna}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_9"
+      "Title": "Sigue a Guardacostas hacia el túnel espacial."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_27"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Namipón",
+          "PlotLineKey": "Vaya, vaya... ¡por fin llegó el día!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Namipón",
+          "PlotLineKey": "Coordenadas, calibradas. Climatología, comprobada. ¡Aterrizaje suave, garantizado!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "El túnel es estable... pero solo es lo suficientemente ancho para una persona cada vez.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Ya veo. Entonces, por favor, permíteme ir primera.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Namipón, Guardacostas... gracias por cuidarme este tiempo.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Namipón",
+          "PlotLineKey": "¡Oh, no te pongas tan solemne! Puedes visitarnos durante las vacaciones.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Vale, prometo visitaros a menudo.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Chisa",
+          "PlotLineKey": "Muy bien, {PlayerName}, te veo en la Academia.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2462,
+              "PlotLineKey": "Allí nos vemos.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "El túnel es estable. Llegará sin problemas.",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2463,
+              "PlotLineKey": "Yo también estoy {Male=listo;Female=lista}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "Estás {Male=preparado;Female=preparada}, por lo que veo.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Guardacostas",
+          "PlotLineKey": "{PlayerName}, buen viaje.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Muy bien. Es hora de marchar.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 15,
+          "Speaker": "Narrator",
+          "PlotLineKey": "El túnel espacial hacia Lahai-Roi solo permite el paso de una persona a la vez. Después de dar las gracias a Namipón y Guardacostas, Chisa se va. Tú te despides de Guardacostas y, bajo su atenta mirada, te marchas también.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_10"
+      "Title": "Dirígete a Lahai-Roi."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_11"
+      "Title": "Deshazte de la Sierpe de Vacío que te persigue."
     },
     {
-      "Title": "Quest_915700000_ChildQuestTip_915_16"
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "¿?",
+          "PlotLineKey": "Necesito espacio para usar el terreno en su contra...",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "¿Qué tal allí?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "¿?",
+          "PlotLineKey": "¡Ja, ja, facilito! Déjamelo a mí.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "¿?",
+          "PlotLineKey": "¡Perfecto! ¡Listo!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "¿?",
+          "PlotLineKey": "Uf... ¡{Male=Sanos y salvos;Female=Sanas y salvas}!",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "¿Ese edificio de allí...?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "¿?",
+          "PlotLineKey": "¿Eh? Ah, es la Academia Fuegostelar, adonde vamos. Flipante, ¿verdad?",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "Es... mucho más de lo que había imaginado.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Ah, por cierto, soy Lynae, que con todo el jaleo no me había presentado.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Por tu carta de aceptación... ¿Eres {Male=novatillo;Female=novatilla}? ¿Cómo te llamas?",
+          "PlayVoice": true,
+          "Options": [
+            {
+              "TextId": 2511,
+              "PlotLineKey": "{PlayerName}.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Ah, vale... {PlayerName}, perfecto.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Lynae",
+          "PlotLineKey": "Aún no estamos totalmente a salvo. Mejor movernos mientras hablamos.",
+          "PlayVoice": true,
+          "Options": []
+        },
+        {
+          "Type": "Outline",
+          "Id": 14,
+          "Speaker": "Narrator",
+          "PlotLineKey": "Mientras una Sierpe de Vacío te persigue sin descanso, aparece una chica rubia. Trabajando de forma conjunta, derribáis unas rocas para ralentizar a la criatura y escapar.<br>Tu moto sale disparada de la cueva hacia la inmensa y despejada Lahai-Roi. La chica se presenta como Lynae, y {Male=juntos;Female=juntas} continuáis hacia la Academia Fuegostelar.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Dirígete a Lahai-Roi."
     }
   ]
 }

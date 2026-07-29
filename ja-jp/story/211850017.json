@@ -1,0 +1,170 @@
+{
+  "Id": 211850017,
+  "Name": "ロイ人の学生の研究状況を確認する",
+  "Description": "ロイ人の学生は研究設備の輸送中にトラブルに見舞われたようだ……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 211850017,
+  "ShowQuestList": [],
+  "QuestDesc": "ロイ人の学生は研究設備の輸送中にトラブルに見舞われたようだ……",
+  "Conditions": [
+    {
+      "Type": "PreQuest",
+      "PreQuest": 211850003,
+      "PreQuestName": "スペーストレック育成プロジェクト"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "ロイ人の学生と会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "1番演者",
+          "PlotLineKey": "私が壊しちゃったんじゃないよね……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "どうしよう……私が壊しちゃったんじゃないよね……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 159,
+              "PlotLineKey": "{Male=何か問題でもあったのか？;Female=何か問題でもあった？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "指導教員から、ディマー・プレーンズにも太陽の精霊やエクソスウォームがいるって聞いて、自分からここの生態調査に志願したんだ。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "研究設備が多いから、運搬用にスペーストレック重機を一台借りられたんだけど。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "さっき突然途中で止まって、こんなふうに倒れちゃったの……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 160,
+              "PlotLineKey": "{Male=充電が切れたんじゃないか？;Female=充電が切れたんじゃない？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 5,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "エネルギーの表示は正常なのに、どうしても動かないの……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 161,
+              "PlotLineKey": "{Male=俺が見てみるよ。;Female=私が見てみるよ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "本当？お願い……！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "スペーストレック重機の状況を確認する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=見たところ壊れてはいないな……前にも似たような状況があった気がする。;Female=見たところ壊れてはいないみたい……前にも似たようなことがあった気がする。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=あの時は確か、音骸顕現でビリリを呼んで直したんだったか。;Female=あの時は確か、音骸顕現でビリリを呼んで直したんだよね。}",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "音骸顕現・ビリリで重機を修理する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "すごい、一瞬で立ち上がった！どうやったの！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 301,
+              "PlotLineKey": "{Male=回路がちょっと不調だったんだ。;Female=回路がちょっと不調だったんだよ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 302,
+              "PlotLineKey": "{Male=ビリリで修理したんだ。;Female=ビリリで修理したんだよ。}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "そうだったんだ、自分が壊したんじゃないかってずっとヒヤヒヤしてたの。こんな大きな機械、絶対に弁償できないから……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "助かったよ。スペーストレック重機なしじゃ、設備を運べなくて調査が続けられないところだったから！",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "心配しているロイ人",
+          "PlotLineKey": "ありがとう、これでディマー・プレーンズの精霊とエクソスウォームの生態研究を続けられるよ！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

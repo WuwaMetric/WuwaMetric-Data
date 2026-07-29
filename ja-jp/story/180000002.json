@@ -1,0 +1,243 @@
+{
+  "Id": 180000002,
+  "Name": "スモールサイズ・ビッグトラブル",
+  "Description": "アインは撮影クルーの予備物資の管理を任されていたが、それらはひどく損壊していた……",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 180000002,
+  "ShowQuestList": [],
+  "QuestDesc": "アインは撮影クルーの予備物資の管理を任されていたが、それらはひどく損壊していた……",
+  "Conditions": [
+    {
+      "Type": "PreLevelPlay",
+      "PreLevelPlay": 686750035
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "アインと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "アイン",
+          "PlotLineKey": "まさか……犯人は鱗巻き甲だったんですね……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "アイン",
+          "PlotLineKey": "あんな小さいのに、こんなにたくさんの箱を壊すなんて。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "アイン",
+          "PlotLineKey": "……まあでも、残像でもなかったし、ドキュメンタリー撮影の邪魔をする悪霊でもなかった……みんなが危険な目に遭ったわけではないので、良かったです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "アイン",
+          "PlotLineKey": "ご協力ありがとうございました、{PlayerName}さん。この件を監督に伝えて、ついでに残ってる資材も安全な場所へ移動させます。",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "ここの状況を調べる"
+    },
+    {
+      "Title": "アインと会話する"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "1番演者",
+          "PlotLineKey": "ど、どうしてこんな……誰がこんなことを……",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "アイン",
+          "PlotLineKey": "ど、どうしてこんな……誰がこんなことを……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 59,
+              "PlotLineKey": "{Male=何があったんだ？;Female=何があったの？}",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "アイン",
+          "PlotLineKey": "私にもわからないんです。私たち制作チームは玄方城でドキュメンタリーを撮影していて、私はここで荷物の見張りを任されていたんです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "アイン",
+          "PlotLineKey": "少し食事に行っただけなのに……戻ってきたら、こんなことになってて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=被害は大きいのか？;Female=被害は大きいの？}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "アイン",
+          "PlotLineKey": "そこまでではありません。……実は、大半の撮影機材は監督たちが持って行っていて、ここには空の輸送用の箱しか残ってなかったんです。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "アイン",
+          "PlotLineKey": "フィルムなどの予備の消耗品や照明スタンドはいくつか壊されていましたが、撮影にはそこまで影響はないと思います。",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "アイン",
+          "PlotLineKey": "ただ……監督から「玄方城は危険な場所だから、絶対にその場を離れるな」と言われていたんです。だ、だから本当ならここをずっと見張って、一歩も離れてはいけませんでした……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "アイン",
+          "PlotLineKey": "でも近くの定玄衛の人たちが、「ここに残像は出ない」と言っていた上に、お腹も限界だったので、つい……",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 60,
+              "PlotLineKey": "{Male=これは確かに、残像の仕業には見えないな。;Female=これは確かに、残像の仕業には見えないね。}",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 61,
+              "PlotLineKey": "{Male=多分ただの事故だ。;Female=多分ただの事故だね。}",
+              "PlayVoice": false,
+              "JumpToId": 10
+            },
+            {
+              "TextId": 62,
+              "PlotLineKey": "けが人がいないなら良かった。",
+              "PlayVoice": false,
+              "JumpToId": 11
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "アイン",
+          "PlotLineKey": "本当ですか……？じゃあ、これは一体誰の仕業なんでしょうか？",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 10,
+          "Speaker": "アイン",
+          "PlotLineKey": "事故……ですか。はぁ……慰めてくれてありがとうございます。でも、一体誰がこんなことを……",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 11,
+          "Speaker": "アイン",
+          "PlotLineKey": "確かに。私も玄方城に来ることになって、残像に襲われる覚悟はしてたんです。でも、まさか先に箱のほうが被害に遭うなんて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "アイン",
+          "PlotLineKey": "はぁ……一体誰がこんなことを……",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 13
+        },
+        {
+          "Id": 13,
+          "Speaker": "{PlayerName}",
+          "PlotLineKey": "{Male=ひとつ考えがある。うまくいけば、ここで何が起きたのかわかるかもしれない。;Female=ひとつ考えがある。うまくいけば、ここで何が起きたのかわかるかもしれない。}",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "アイン",
+          "PlotLineKey": "本当ですか……！？よかった……監督になんて説明すればいいのかわからなくて……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "アイン",
+          "PlotLineKey": "それにもし本当に危険なものだったら……例えばホラー映画の定番の、「ドキュメンタリーの撮影隊を狙う悪霊」みたいなのだったら……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "アイン",
+          "PlotLineKey": "……は、早く他のみんなにも知らせておかないと……！",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 63,
+              "PlotLineKey": "{Male=俺に任せろ。;Female=私に任せて。}",
+              "PlayVoice": false,
+              "JumpToId": 17
+            },
+            {
+              "TextId": 64,
+              "PlotLineKey": "{Male=今はだめだ。少し待ってくれ。;Female=今はだめだから、少し待ってて。}",
+              "PlayVoice": false,
+              "JumpToId": 18
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "アイン",
+          "PlotLineKey": "わかりました。お願いします……",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "アイン",
+          "PlotLineKey": "わかりました。ここで待ってます、{PlayerName}さん！",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}

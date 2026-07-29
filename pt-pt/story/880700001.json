@@ -1,0 +1,706 @@
+{
+  "Id": 880700001,
+  "Name": "Operação: Dupla Lunar",
+  "Description": "Imponha justiça e acabe com os crimes que se escondem nas sombras antes que o Festival da Caça da Lua chegue, agora!\n\nDesbloqueie um novo companheiro após concluir esta missão.",
+  "MaleTexture": "",
+  "FemaleTexture": "",
+  "AreaIcon": "",
+  "QuestId": 880700001,
+  "ShowQuestList": [],
+  "QuestDesc": "Imponha justiça e acabe com os crimes que se escondem nas sombras antes que o Festival da Caça da Lua chegue, agora!\n\nDesbloqueie um novo companheiro após concluir esta missão.",
+  "Conditions": [
+    {
+      "Type": "SystemState",
+      "Config": {
+        "Type": "TrackMoonBuilding",
+        "BuildingId": 6,
+        "IsBuilt": true
+      }
+    },
+    {
+      "Type": "OpenDate",
+      "DateId": 1810,
+      "OpenType": "InTimeRange"
+    }
+  ],
+  "Chapters": [
+    {
+      "Title": "Vá para o “Teatro de Marionetes”"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "{PlayerName}… O que você precisa de mim?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1083,
+              "PlotLineKey": "Nada demais.",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 1084,
+              "PlotLineKey": "Tenho um favor a pedir.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Entendi, o artista do show de títeres não conseguiu chegar à Feira Enluarada e agora você precisa que eu salve o show.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Claro, não tenho muito em minha agenda agora, então posso substitui-lo por alguns dias — se você puder pagar meus honorários, é claro.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Mas para nos apresentar na Feira Enluarada, precisaremos de alguns títeres que combinem com o clima.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Alguma ideia, {PlayerName}?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1085,
+              "PlotLineKey": "Uma raposa perseguindo um coelho?",
+              "PlayVoice": false,
+              "JumpToId": 6
+            },
+            {
+              "TextId": 1086,
+              "PlotLineKey": "Rover\n e trenodiano recriando a batalha lendária?",
+              "PlayVoice": false,
+              "JumpToId": 7
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Como aquele conto de fadas tradicional? Boa ideia. Títeres de animais fofos devem ser populares com as crianças.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 7,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Como aqueles Dramas de Herói? Pode funcionar. A batalha entre o bem e o mal pode ser um grande sucesso…",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 8
+        },
+        {
+          "Id": 8,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Para começar do zero, provavelmente seja tarde demais. Felizmente, conheço um lugar que vende títeres prontos.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1087,
+              "PlotLineKey": "Sério?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Sim. Em Jinzhou, você pode comprar QUALQUER COISA com as conexões certas…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1088,
+              "PlotLineKey": "É um mercado clandestino ou algo assim?",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 1089,
+              "PlotLineKey": "Ugh, parece perigoso…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Estou brincando. Vamos embora.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Compre os títeres prontos"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Ganxue",
+          "PlotLineKey": "Boas-vindas à loja da Associação dos Pioneiros! Olá, {PlayerName} e Srta. Yinlin! O que posso conseguir para vocês hoje?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Gostaríamos de alguns títeres.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Ganxue",
+          "PlotLineKey": "Com certeza! Acabamos de receber um novo lote.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 547,
+              "PlotLineKey": "Vocês vendem títeres aqui?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 4,
+          "Speaker": "Ganxue",
+          "PlotLineKey": "Nossa Associação dos Pioneiros tem fabricantes de títeres altamente qualificados que confiam em nós para vender suas criações.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Ganxue",
+          "PlotLineKey": "Mas não muitos clientes vêm até nós procurando comprar seus próprios títeres, então só os exibimos quando solicitado.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 6,
+          "Speaker": "Ganxue",
+          "PlotLineKey": "Mas felizmente, ainda há interesse de colecionadores e profissionais como a Srta. Yinlin aqui, que compram esses títeres.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 548,
+              "PlotLineKey": "Entendo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Ganxue",
+          "PlotLineKey": "Vou verificar nosso estoque rapidamente. Um momento, já volto…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Em pouco tempo, Ganxue localiza os títeres de que Yinlin precisa e os traz para você.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Ganxue",
+          "PlotLineKey": "Muito obrigado! Espero ver vocês dois novamente em breve!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 549,
+              "PlotLineKey": "Pronto! Vamos voltar para o Vale Taoyuan.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 10,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Espere. Acho que acabei de ver alguém que conheço.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 550,
+              "PlotLineKey": "Alguém que você conhece?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 11,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Interessante… Ele não deveria estar aqui. Vamos segui-lo e ver o que ele está fazendo, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Escute a conversa do alvo"
+    },
+    {
+      "Title": "Apareça no local de encontro entre 2 e 4 da manhã"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Exilado",
+          "PlotLineKey": "Grande Lei, quando ele vai aparecer?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 2,
+          "Speaker": "Lei",
+          "PlotLineKey": "Aguarde! Os figurões sempre chegam atrasados!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Lei",
+          "PlotLineKey": "Oh, ele chegou! Endireite-se e o cumprimente!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "Uma figura familiar emerge de trás da árvore e se aproxima de Lei. É alguém que você conhece muito bem.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Espere. É aquele…",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 600,
+              "PlotLineKey": "Não pode ser…",
+              "PlayVoice": false,
+              "JumpToId": null
+            },
+            {
+              "TextId": 601,
+              "PlotLineKey": "Como poderia ser…",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Tio Li…? Fique parado. Vamos ouvir primeiro.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 7,
+          "Speaker": "Tio Li",
+          "PlotLineKey": "Desculpe te fazer esperar, Lei.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Lei",
+          "PlotLineKey": "Sem problema. Acabamos de chegar. Vamos, cumprimente nosso chefe, Tio Li!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 9,
+          "Speaker": "Exilado",
+          "PlotLineKey": "Estamos prontos, chefe!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Tio Li",
+          "PlotLineKey": "Hehe, a juventude. Se eu fosse algumas décadas mais jovem, não precisaria incomodar vocês.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 11,
+          "Speaker": "Lei",
+          "PlotLineKey": "Sem problema, chefe. Estamos apenas correndo atrás de dinheiro!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Tio Li",
+          "PlotLineKey": "Bem, eu não estou nisso pelo dinheiro… você não acreditaria em mim se eu te contasse. Onde estão minhas coisas, Lei?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 13,
+          "Speaker": "Lei",
+          "PlotLineKey": "Ali na caixa. Eu andei com as Feras Selvagens por um tempo, então sei uma coisa ou duas… Mas sinta-se à vontade para dar uma olhada você mesmo, se quiser.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 14,
+          "Speaker": "Tio Li",
+          "PlotLineKey": "Sim. Dada a importância, é melhor eu…",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 15,
+          "Speaker": "",
+          "PlotLineKey": "Tio Li estava prestes a falar quando os rugidos das Dissonâncias Transgressoras o interrompem.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Lei",
+          "PlotLineKey": "Esse som… Droga, é um costalança! Deve ter sentido o cheiro das nossas mercadorias!",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 17,
+          "Speaker": "Exilado",
+          "PlotLineKey": "Sr. Li, já que você é o chefe, você precisa nos proteger, certo…?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 18,
+          "Speaker": "Tio Li",
+          "PlotLineKey": "Se eu pudesse ser vinte anos mais jovem, nem suaria para lidar com isso! Mas agora… Cof, cof!",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 602,
+              "PlotLineKey": "Eles estão sendo atacados pelas Dissonâncias Transgressoras.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 19,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Interessante… Pelo que eu sei, o Tio Li não é uma má pessoa. Se ele estava realmente escondendo sua verdadeira natureza esse tempo todo, tenho que dar crédito a ele por me enganar.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 20,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Vamos cuidar dos monstros primeiro. Depois podemos ter uma conversa com ele.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    },
+    {
+      "Title": "Aprenda mais sobre Lei e Tio Li"
+    },
+    {
+      "Title": "Derrote as DTs atacantes"
+    },
+    {
+      "Dialogues": [
+        {
+          "Id": 1,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Os títeres estão prontos. Estou preparado para a apresentação de hoje à noite, {PlayerName}.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 658,
+              "PlotLineKey": "Você parece feliz.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 2,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Claro. Tenho passado a maior parte do meu tempo lidando com criminosos.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 3,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Muitos deles perderam todos os resquícios de humanidade. Enquanto estiverem vivos, continuarão a fazer mal. Eu parei alguns, mas sempre há mais por aí.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 4,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Lei costumava roubar, mas ele não é um caso perdido. Ele carece de coragem e é muito orgulhoso, mas sabe que há outras maneiras de sobreviver.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 5,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Agora ele mudou de vida e eu, como alguém que combate o crime, fico feliz em ver essa mudança.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 659,
+              "PlotLineKey": "Esta não é a única razão, certo?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 6,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "O que você quer dizer…?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 660,
+              "PlotLineKey": "Você descobriu a verdade há muito tempo.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 7,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Claro que você veria através das minhas mentiras, {PlayerName}. Certo, eu também não achei que esse nível de desempenho te enganaria.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 8,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Mas estou curioso. Como você descobriu?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 661,
+              "PlotLineKey": "Pela identidade de Lei.",
+              "PlayVoice": false,
+              "JumpToId": 9
+            },
+            {
+              "TextId": 662,
+              "PlotLineKey": "Pelo que o Tio Li comprou.",
+              "PlayVoice": false,
+              "JumpToId": 11
+            },
+            {
+              "TextId": 663,
+              "PlotLineKey": "Com meu instinto.",
+              "PlayVoice": false,
+              "JumpToId": 13
+            }
+          ]
+        },
+        {
+          "Id": 9,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "De fato. Lei era meu informante. Eu tinha que ficar de olho nele para garantir que ele não me delatasse.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 10,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Então, não fazia sentido eu não saber que ele tinha se endireitado… Foi uma falha gritante nas minhas palavras, sim.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 24
+        },
+        {
+          "Id": 11,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Sua teoria faz sentido — tio Li é conhecido por seu gosto requintado e os itens que ele comprou acabaram atraindo a atenção de Dissonâncias Transgressoras gananciosas como Costalança.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 12,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Além disso, o passado de Lei com as Feras Selvagens sugere que ele tenha fortes habilidades de caça. Seria fácil presumir coisas agora.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 24
+        },
+        {
+          "Id": 13,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Seu instinto é realmente afiado. Notei isso desde a primeira vez que nos encontramos.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 24
+        },
+        {
+          "Id": 24,
+          "Speaker": "Speaker_undefined",
+          "PlotLineKey": "",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 1492,
+              "PlotLineKey": "Mas esse não é o principal motivo por trás da minha conclusão.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 14,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Oh? O que é então?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 665,
+              "PlotLineKey": "Você é um ótimo agente secreto. Muito experiente.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 15,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Então, você acredita que eu não estragaria um caso tão simples?",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 16,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Entendi. Então {PlayerName} realmente confia muito em mim, hein?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 666,
+              "PlotLineKey": "Eu me diverti muito hoje.",
+              "PlayVoice": false,
+              "JumpToId": 17
+            },
+            {
+              "TextId": 667,
+              "PlotLineKey": "Agradeço, Yinlin.",
+              "PlayVoice": false,
+              "JumpToId": 18
+            }
+          ]
+        },
+        {
+          "Id": 17,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Digo o mesmo. Não me sinto feliz assim há muito tempo.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 19
+        },
+        {
+          "Id": 18,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Eu é que devo agradecer a você, {PlayerName}. Não me sinto feliz assim há muito tempo.",
+          "PlayVoice": false,
+          "Options": [],
+          "JumpToId": 19
+        },
+        {
+          "Id": 19,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Você me faz sentir que posso ser eu mesma, sem máscaras ou fingimentos. Posso fazer o que quiser. Você é… o único.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 668,
+              "PlotLineKey": "\"Então Yinlin realmente confia muito em mim, hein?\"",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 20,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Claro que sim. Mas ganhar minha confiança não é uma tarefa fácil.",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 669,
+              "PlotLineKey": "É uma honra para mim.",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 21,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Você pode fazer algo por mim, {PlayerName}?",
+          "PlayVoice": false,
+          "Options": [
+            {
+              "TextId": 670,
+              "PlotLineKey": "O que é?",
+              "PlayVoice": false,
+              "JumpToId": null
+            }
+          ]
+        },
+        {
+          "Id": 22,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Não se preocupe. Não vou pedir nada absurdo. É simples.",
+          "PlayVoice": false,
+          "Options": []
+        },
+        {
+          "Id": 23,
+          "Speaker": "Yinlin",
+          "PlotLineKey": "Não importa o quão ocupado você esteja, lembre-se de vir assistir à minha apresentação. Estarei esperando até você aparecer.",
+          "PlayVoice": false,
+          "Options": []
+        }
+      ]
+    }
+  ]
+}
